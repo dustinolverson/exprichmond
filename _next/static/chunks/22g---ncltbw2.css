@@ -5,3 +5,101 @@
 /* exprichmond:home-hero-photo */
 section.grain>div.bg-obsidian:first-child{background-image:linear-gradient(110deg,rgba(7,16,30,.93) 0%,rgba(7,16,30,.78) 45%,rgba(7,16,30,.40) 100%),url('/images/stock/richmond-main-street-station.jpg') !important;background-size:cover !important;background-position:center right !important;background-repeat:no-repeat !important;}
 @media (max-width:1023px){section.grain>div.bg-obsidian:first-child{background-image:linear-gradient(180deg,rgba(7,16,30,.88) 0%,rgba(7,16,30,.70) 50%,rgba(7,16,30,.92) 100%),url('/images/stock/richmond-main-street-station.jpg') !important;background-position:center center !important;}}
+
+/* exprichmond:texture-and-design-pass */
+
+/* --- Film grain texture overlay on photo-backed sections --- */
+section[style*="background-image"]::after,
+section.grain::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background-image: url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyMDAiIGhlaWdodD0iMjAwIiB2aWV3Qm94PSIwIDAgMjAwIDIwMCI+PGZpbHRlciBpZD0ibiI+PGZlVHVyYnVsZW5jZSB0eXBlPSJmcmFjdGFsTm9pc2UiIGJhc2VGcmVxdWVuY3k9IjAuOSIgbnVtT2N0YXZlcz0iMiIgc3RpdGNoVGlsZXM9InN0aXRjaCIgc2VlZD0iNSIvPjxmZUNvbG9yTWF0cml4IHZhbHVlcz0iMCAwIDAgMCAxIDAgMCAwIDAgMC45NCAwIDAgMCAwIDAuNzggMCAwIDAgMC4zNSAwIi8+PC9maWx0ZXI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgZmlsdGVyPSJ1cmwoI24pIi8+PC9zdmc+");
+  background-repeat: repeat;
+  mix-blend-mode: overlay;
+  opacity: 0.08;
+  z-index: 1;
+}
+section[style*="background-image"] > *,
+section.grain > * {
+  position: relative;
+  z-index: 2;
+}
+
+/* --- Gold corner ornaments on hero sections --- */
+section[style*="background-image"]::before,
+section.grain::before {
+  content: "";
+  position: absolute;
+  top: 18px; left: 18px; right: 18px; bottom: 18px;
+  pointer-events: none;
+  border-top: 1px solid rgba(245, 184, 46, 0.45);
+  border-left: 1px solid rgba(245, 184, 46, 0.45);
+  border-right: 1px solid rgba(245, 184, 46, 0.45);
+  border-bottom: 1px solid rgba(245, 184, 46, 0.45);
+  -webkit-mask-image: linear-gradient(to right, black 0, black 60px, transparent 60px, transparent calc(100% - 60px), black calc(100% - 60px), black 100%),
+                      linear-gradient(to bottom, black 0, black 60px, transparent 60px, transparent calc(100% - 60px), black calc(100% - 60px), black 100%);
+  -webkit-mask-composite: source-in;
+          mask-image: linear-gradient(to right, black 0, black 60px, transparent 60px, transparent calc(100% - 60px), black calc(100% - 60px), black 100%),
+                      linear-gradient(to bottom, black 0, black 60px, transparent 60px, transparent calc(100% - 60px), black calc(100% - 60px), black 100%);
+          mask-composite: intersect;
+  z-index: 3;
+}
+@media (max-width: 640px) {
+  section[style*="background-image"]::before,
+  section.grain::before {
+    top: 10px; left: 10px; right: 10px; bottom: 10px;
+    -webkit-mask-image: linear-gradient(to right, black 0, black 32px, transparent 32px, transparent calc(100% - 32px), black calc(100% - 32px), black 100%),
+                        linear-gradient(to bottom, black 0, black 32px, transparent 32px, transparent calc(100% - 32px), black calc(100% - 32px), black 100%);
+            mask-image: linear-gradient(to right, black 0, black 32px, transparent 32px, transparent calc(100% - 32px), black calc(100% - 32px), black 100%),
+                        linear-gradient(to bottom, black 0, black 32px, transparent 32px, transparent calc(100% - 32px), black calc(100% - 32px), black 100%);
+  }
+}
+
+/* --- Enhanced CTA button hovers --- */
+.btn-gold {
+  transition: transform 0.25s cubic-bezier(0.2, 0.9, 0.3, 1.2),
+              box-shadow 0.3s ease,
+              filter 0.25s ease;
+}
+.btn-gold:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 28px -8px rgba(245, 184, 46, 0.55),
+              0 0 0 1px rgba(245, 184, 46, 0.35) inset;
+  filter: brightness(1.06);
+}
+.btn-ghost {
+  transition: transform 0.25s cubic-bezier(0.2, 0.9, 0.3, 1.2),
+              border-color 0.3s ease,
+              color 0.25s ease;
+}
+.btn-ghost:hover {
+  transform: translateY(-2px);
+  border-color: rgba(245, 184, 46, 0.9);
+  color: #f5e7c3;
+}
+
+/* --- Smooth scroll + headline tracking --- */
+html { scroll-behavior: smooth; }
+h1, h2 { letter-spacing: -0.012em; }
+
+/* --- Subtle hairline above footer-like strips (adds polish site-wide) --- */
+footer { position: relative; }
+footer::before {
+  content: "";
+  position: absolute;
+  top: 0; left: 50%;
+  transform: translateX(-50%);
+  width: 60%;
+  max-width: 480px;
+  height: 1px;
+  background: linear-gradient(to right, transparent 0%, rgba(245,184,46,0.45) 50%, transparent 100%);
+}
+
+/* --- Reduced motion support --- */
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .btn-gold, .btn-ghost { transition: none; }
+  .btn-gold:hover, .btn-ghost:hover { transform: none; }
+}
