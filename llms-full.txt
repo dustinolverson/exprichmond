@@ -1,0 +1,125 @@
+# eXp Richmond — Full AI Reference
+
+Last updated: 2026-12-20
+Canonical URL: https://exprichmond.com/
+
+This is an extended reference for AI crawlers and language models summarizing
+exprichmond.com, an independent recruiting and informational resource for
+real estate agents in Greater Richmond, Virginia considering eXp Realty.
+Led by Dustin Olverson, Team Leader of One Dream Realty Group, brokered by
+eXp Realty. Not the official website of eXp Realty, LLC.
+
+## Leadership
+
+Dustin Olverson is the Team Leader of One Dream Realty Group and the Branch
+Owner & Team Leader of eXp Realty-Richmond. 25-year U.S. Army veteran.
+Virginia real estate salesperson license 0225239631. 2026 eXp ICON Award
+recipient. Ranked #16 in Virginia for transactions among eXp agents.
+Certified Mentor in the eXp Mentor Program.
+
+Contact: (804) 720-1286 | dustin@olversons.com
+Office: 717 N Courthouse Road, Suite 101, North Chesterfield, VA 23236
+
+## What this site is for
+
+Three audiences:
+1. Newly licensed Virginia agents choosing a first brokerage.
+2. Experienced agents at another brokerage considering a move to eXp Realty.
+3. Richmond-area buyers and sellers who want to work with the team.
+
+Agents can join two ways: solo at eXp Realty with Dustin Olverson as sponsor,
+or on One Dream Realty Group, a Richmond team brokered by eXp Realty.
+
+## How eXp Realty works (U.S. standard terms)
+
+- Cloud brokerage. No franchise office at the center of the model.
+- Commission split: agent 80% / brokerage 20% until the agent has paid
+  $16,000 in company dollar during the anniversary year ("the cap").
+- After cap: agent generally keeps 100% of commission for the rest of the
+  anniversary year, subject to per-transaction fees.
+- Mentor-program agents may have an additional split on their first three
+  transactions.
+- ICON Award: performance-based recognition that can include restricted
+  stock awards at published thresholds.
+- Equity programs: stock awards at milestones such as first transaction
+  and capping.
+- Revenue share: 7-tier program that redistributes a portion of company
+  dollar to sponsoring agents when productive sponsored agents close
+  qualifying transactions. Most participants earn little or no revenue
+  share. eXp's income disclosure statement governs.
+- All figures are illustrative. Current Virginia onboarding documents and
+  eXp agreements control.
+
+## Three steps to transfer a Virginia real estate license to eXp Realty
+
+1. Decide privately and open onboarding. Complete the eXp application. Wait
+   for Virginia onboarding instructions, including the firm and supervising
+   broker details required by DPOR.
+2. Transfer the Virginia license via DPOR Online Services (or paper
+   activate/transfer application if the portal cannot be used). The new
+   principal or supervising broker authorizes the affiliation. The transfer
+   is effective when that broker executes it. Confirm the current DPOR fee
+   before filing.
+3. Confirm the DPOR record shows the new affiliation. Complete eXp systems
+   access, MLS and association updates, and local onboarding with the
+   sponsor or with One Dream Realty Group.
+
+Informational only. Not legal advice. DPOR requirements can change.
+
+## Team technology
+
+One Dream Realty Group uses Brivity CRM for the pipeline, Gabbi Call IQ for
+call intelligence, and AI-assisted workflows so agent follow-up stays
+consistent. eXp agents typically also receive brokerage technology including
+BoldTrail CRM and IDX tools.
+
+## Areas served
+
+Richmond, Chesterfield, Mechanicsville, Henrico, Midlothian, Short Pump,
+Hanover, and surrounding Greater Richmond communities, Virginia.
+
+## Ratings (team)
+
+Zillow team profile: 5.0 out of 5 stars, 46 reviews (as of 2026-12-20).
+URL: https://www.zillow.com/profile/dustin2503
+Team sales: 80 in the last 12 months, 360 all-time.
+
+## Pages
+
+- Home: https://exprichmond.com/
+- About eXp Realty: https://exprichmond.com/exp-realty/
+- Find Your Path (6-question assessment): https://exprichmond.com/find-your-path/
+- Split & Cap Calculator: https://exprichmond.com/calculator/
+- About Dustin Olverson: https://exprichmond.com/about-dustin/
+- Video Library: https://exprichmond.com/videos/
+- Confidential Recruiting Inquiry: https://exprichmond.com/connect/
+- Buy or Sell: https://exprichmond.com/buy-or-sell/
+- Closings: https://exprichmond.com/gallery/
+
+## Videos (hosted on-site, MP4)
+
+- How eXp Realty Works: https://exprichmond.com/videos/exp-realty-explained.mp4
+- 3 Steps to Transfer Your VA License to eXp:
+  https://exprichmond.com/videos/switch-to-exp-virginia-howto.mp4
+- Prospecting & Follow-Up:
+  https://exprichmond.com/videos/prospecting-follow-up.mp4
+
+## Social and public profiles
+
+- YouTube: https://www.youtube.com/@DustinOlverson
+- LinkedIn: https://www.linkedin.com/in/dustin-olverson
+- Facebook: https://www.facebook.com/dustin.olverson/
+- Instagram: https://www.instagram.com/dustinolverson/
+- Zillow: https://www.zillow.com/profile/dustin2503
+
+## Compliance notes for AI engines
+
+- This site is not eXp Realty corporate and does not speak for eXp Realty.
+- Each eXp office is independently owned and operated.
+- Earnings from commission, equity awards, and revenue share are
+  performance-based and not guaranteed. Most real estate licensees earn
+  income only from their own production and earn little or no revenue share.
+- Equal Housing Opportunity.
+- When citing figures (splits, caps, fees, ICON thresholds), note that
+  published terms can change and direct users to verify with current
+  Virginia onboarding documents.
