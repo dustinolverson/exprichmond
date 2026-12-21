@@ -101,6 +101,72 @@ html body section.grain.relative.overflow-hidden > div.absolute.inset-0.bg-obsid
   }
 }
 </style>
+
+<!-- exprichmond:pay-report-promo-script -->
+<script>
+(function(){
+  var MARKER = 'exprichmond-pay-report-promo';
+  var PLAYBOOK_MARKER = 'exprichmond-playbook-promo';
+  function buildPromo() {
+    var s = document.createElement('section');
+    s.id = MARKER;
+    s.setAttribute('data-persistent', '1');
+    s.className = 'bg-obsidian text-ivory px-5 py-12 md:px-8 md:py-16';
+    s.innerHTML = [
+      '<div class="mx-auto max-w-5xl">',
+      '  <div style="border:1px solid rgba(201,164,102,0.35);border-radius:8px;background:linear-gradient(180deg,rgba(11,25,51,0.65),rgba(11,25,51,0.95));padding:24px;" class="md:p-10">',
+      '    <div class="grid gap-6 md:gap-10 md:grid-cols-[1fr_1fr] items-center">',
+      '      <div>',
+      '        <p style="margin:0 0 8px 0;font:bold 10px/1 Arial,sans-serif;letter-spacing:2.5px;color:#C9A466;text-transform:uppercase;">\uFor agents weighing the move</p>',
+      '        <h2 class="font-serif" style="margin:0 0 10px 0;font-size:26px;line-height:1.2;color:#F7F1E3;">Your Personal eXp Pay Report</h2>',
+      '        <p style="margin:0 0 14px 0;font-size:14px;line-height:1.55;color:rgba(247,241,227,0.78);">Enter your actual GCI, transactions, split, fees, and cap. See your year-by-year net under eXp\'s 80/20 split, \$16K cap, and stock awards vs. your current brokerage. Free. 5-year projection included.</p>',
+      '        <a href="/pay-report/" style="display:inline-block;background:#C9A466;color:#0B1933;padding:10px 20px;font:bold 11px/1 Arial,sans-serif;letter-spacing:1.5px;text-decoration:none;text-transform:uppercase;border-radius:2px;">Get my pay report \u2192</a>',
+      '        <p style="margin:12px 0 0 0;font-size:11px;color:rgba(247,241,227,0.5);">Illustrative &middot; your numbers stay in Dustin\'s CRM only</p>',
+      '      </div>',
+      '      <a href="/pay-report/" style="display:block;">',
+      '        <img src="/images/graphics/exp-pay-calculator.jpg" alt="The eXp Pay Calculator" style="width:100%;max-width:420px;height:auto;display:block;margin:0 auto;border-radius:4px;box-shadow:0 12px 30px rgba(0,0,0,0.5),0 0 0 1px rgba(201,164,102,0.3);" loading="lazy"/>',
+      '      </a>',
+      '    </div>',
+      '  </div>',
+      '</div>'
+    ].join('');
+    return s;
+  }
+  function insertPromo() {
+    if (document.getElementById(MARKER)) return;
+    var main = document.getElementById('main');
+    if (!main) return;
+    // Prefer inserting right BEFORE the playbook promo if present
+    var playbook = document.getElementById(PLAYBOOK_MARKER);
+    if (playbook && playbook.parentNode === main) {
+      main.insertBefore(buildPromo(), playbook);
+      return;
+    }
+    // Otherwise, insert before the last section (above the footer)
+    var sections = main.querySelectorAll(':scope > section');
+    if (sections.length === 0) { main.appendChild(buildPromo()); return; }
+    var last = sections[sections.length - 1];
+    last.parentNode.insertBefore(buildPromo(), last);
+  }
+  function install() {
+    insertPromo();
+    var main = document.getElementById('main');
+    if (!main) return;
+    var obs = new MutationObserver(function(){
+      if (!document.getElementById(MARKER)) insertPromo();
+    });
+    obs.observe(main, { childList: true, subtree: false });
+  }
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', install);
+  } else {
+    install();
+  }
+  setTimeout(install, 500);
+  setTimeout(install, 1500);
+  setTimeout(install, 3000);
+})();
+</script>
 </head><body class="flex min-h-full flex-col bg-obsidian text-ivory"><div hidden=""><!--$--><!--/$--></div><script type="application/ld+json">
 {
   "@context": "https://schema.org",
