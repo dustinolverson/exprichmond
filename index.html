@@ -16,6 +16,30 @@
 </script>
 <!-- exprichmond:page-hero-photo -->-dustin
 <style>main section:has(img[alt='Dustin Olverson']){position:relative;background-image:linear-gradient(90deg,rgba(7,16,30,.94) 0%,rgba(7,16,30,.86) 55%,rgba(7,16,30,.70) 100%),url('/images/stock/agent-showing-modern-home.jpg') !important;background-size:cover !important;background-position:right center !important;background-repeat:no-repeat !important;}</style>
+<!-- exprichmond:home-hero-force -->
+<style>
+/* Home hero background — forced with high specificity to beat any cached CSS */
+html body section.grain.relative.overflow-hidden {
+  background-image:
+    linear-gradient(110deg, rgba(7,16,30,0.90) 0%, rgba(7,16,30,0.72) 45%, rgba(7,16,30,0.35) 100%),
+    url('/images/stock/richmond-main-street-station.jpg') !important;
+  background-size: cover !important;
+  background-position: center right !important;
+  background-repeat: no-repeat !important;
+}
+html body section.grain.relative.overflow-hidden > div.absolute.inset-0.bg-obsidian {
+  background-color: transparent !important;
+  background-image: none !important;
+}
+@media (max-width: 1023px) {
+  html body section.grain.relative.overflow-hidden {
+    background-image:
+      linear-gradient(180deg, rgba(7,16,30,0.78) 0%, rgba(7,16,30,0.50) 45%, rgba(7,16,30,0.85) 100%),
+      url('/images/stock/richmond-main-street-station.jpg') !important;
+    background-position: center center !important;
+  }
+}
+</style>
 </head><body class="flex min-h-full flex-col bg-obsidian text-ivory"><div hidden=""><!--$--><!--/$--></div><script type="application/ld+json">
 {
   "@context": "https://schema.org",
