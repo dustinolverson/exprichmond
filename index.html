@@ -16,6 +16,70 @@
 </script>
 <!-- exprichmond:page-hero-photo -->-dustin
 <style>main section:has(img[alt='Dustin Olverson']){position:relative;background-image:linear-gradient(90deg,rgba(7,16,30,.94) 0%,rgba(7,16,30,.86) 55%,rgba(7,16,30,.70) 100%),url('/images/stock/agent-showing-modern-home.jpg') !important;background-size:cover !important;background-position:right center !important;background-repeat:no-repeat !important;}</style>
+<!-- exprichmond:playbook-promo-script -->
+<script>
+(function(){
+  var MARKER = 'exprichmond-playbook-promo';
+  function buildPromo() {
+    var s = document.createElement('section');
+    s.id = MARKER;
+    s.setAttribute('data-persistent', '1');
+    s.className = 'bg-obsidian text-ivory px-5 py-14 md:px-8 md:py-16';
+    s.style.borderTop = '1px solid rgba(201,164,102,0.25)';
+    s.style.borderBottom = '1px solid rgba(201,164,102,0.25)';
+    s.innerHTML = [
+      '<div class="mx-auto max-w-7xl grid gap-10 md:grid-cols-5 items-center">',
+      '  <div class="md:col-span-2">',
+      '    <a href="/investor-agent-playbook/" style="display:block;">',
+      '      <img src="/downloads/cover/agent-investor-playbook-cover.jpg" alt="The Agent Investor Playbook by Dustin Olverson" style="width:100%;max-width:360px;height:auto;display:block;margin:0 auto;box-shadow:0 20px 50px rgba(0,0,0,0.5),0 0 0 1px rgba(201,164,102,0.3);border-radius:4px;" loading="lazy"/>',
+      '    </a>',
+      '  </div>',
+      '  <div class="md:col-span-3">',
+      '    <p class="text-[0.7rem] font-semibold uppercase tracking-[0.28em] text-champagne">Free download \u2014 for real estate agents</p>',
+      '    <h2 class="mt-4 font-serif text-3xl leading-tight md:text-5xl text-ivory">The Agent Investor Playbook.</h2>',
+      '    <p class="mt-5 text-base md:text-lg leading-7 md:leading-8 text-ivory/80">How real estate agents find off-market deals, underwrite in 15 minutes, and build a book of repeat investor clients that doesn\'t depend on open houses on Saturdays. 15 pages of practical playbook. No fluff.</p>',
+      '    <ul class="mt-5 space-y-2 text-sm md:text-base text-ivory/80">',
+      '      <li><span style="color:#C9A466;">\u25C6</span> The 6 types of investor clients and what each one wants</li>',
+      '      <li><span style="color:#C9A466;">\u25C6</span> The 4 numbers every investor agent must run</li>',
+      '      <li><span style="color:#C9A466;">\u25C6</span> Where to find off-market deals in Virginia (legally)</li>',
+      '    </ul>',
+      '    <div class="mt-7 flex flex-wrap gap-3 items-center">',
+      '      <a href="/investor-agent-playbook/" class="btn-gold">Get your free copy</a>',
+      '      <span class="text-xs text-ivory/55">By Dustin Olverson &middot; 2026 eXp ICON Award recipient</span>',
+      '    </div>',
+      '  </div>',
+      '</div>'
+    ].join('');
+    return s;
+  }
+  function insertPromo() {
+    if (document.getElementById(MARKER)) return;
+    var main = document.getElementById('main');
+    if (!main) return;
+    var firstSection = main.querySelector('section');
+    if (!firstSection) return;
+    firstSection.parentNode.insertBefore(buildPromo(), firstSection.nextSibling);
+  }
+  function install() {
+    insertPromo();
+    var main = document.getElementById('main');
+    if (!main) return;
+    var obs = new MutationObserver(function(){
+      if (!document.getElementById(MARKER)) insertPromo();
+    });
+    obs.observe(main, { childList: true, subtree: false });
+  }
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', install);
+  } else {
+    install();
+  }
+  // Also re-run after a delay in case hydration finishes later
+  setTimeout(install, 500);
+  setTimeout(install, 1500);
+  setTimeout(install, 3000);
+})();
+</script>
 <!-- exprichmond:home-hero-force -->
 <style>
 /* Home hero background — forced with high specificity to beat any cached CSS */
