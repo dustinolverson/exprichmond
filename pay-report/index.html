@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en" class="iVEqIq_variable aYWYRG_variable h-full antialiased">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<link rel="preload" href="/_next/static/media/6f3ab718e3727c1a-s.p.3huc2loe0ie8a.woff2" as="font" crossorigin="" type="font/woff2"/>
+<link rel="preload" href="/_next/static/media/d8aeca813a9ab546-s.p.18rizl4rsrl42.woff2" as="font" crossorigin="" type="font/woff2"/>
+<link rel="stylesheet" href="/_next/static/chunks/22g---ncltbw2.css"/>
+<title>Your Personal eXp Pay Report — exprichmond.com</title>
+<meta name="description" content="Free personalized eXp Realty Pay Report for Virginia agents. Enter your actual production numbers (GCI, transactions, current split, monthly fees) and see your year-by-year net under eXp's 80/20 split, $16K cap, stock awards, and ICON scenario. Illustrative only."/>
+<meta name="robots" content="index, follow"/>
+<link rel="canonical" href="https://exprichmond.com/pay-report/"/>
+<meta property="og:title" content="Your Personal eXp Pay Report — exprichmond.com"/>
+<meta property="og:description" content="Free personalized eXp Realty Pay Report for Virginia agents. Enter your actual production numbers (GCI, transactions, current split, monthly fees) and see your year-by-year net under eXp's 80/20 split, $16K cap, stock awards, and ICON scenario. Illustrative only."/>
+<meta property="og:url" content="https://exprichmond.com/pay-report/"/>
+<meta property="og:type" content="website"/>
+<meta property="og:image" content="https://exprichmond.com/images/graphics/exp-pay-calculator.jpg"/>
+<link rel="icon" href="/icon.svg" sizes="any" type="image/svg+xml"/>
+</head>
+<body class="flex min-h-full flex-col bg-obsidian text-ivory">
+<a href="#main" class="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-[60] focus:bg-champagne focus:px-3 focus:py-2 focus:text-obsidian">Skip to content</a>
+<header class="sticky top-0 z-50 border-b border-transparent bg-obsidian/80 backdrop-blur-sm">
+<div class="mx-auto flex max-w-7xl items-center justify-between gap-3 px-4 py-4 sm:px-5 md:px-8">
+<a href="/" class="group min-w-0">
+<p class="whitespace-nowrap font-serif text-[2rem] leading-none tracking-wide text-ivory md:text-[3rem]">exprichmond<span class="text-champagne">.com</span></p>
+<p class="mt-1 text-[0.6rem] uppercase tracking-[0.22em] text-ivory/60">Brokered by eXp Realty · Richmond, Virginia</p>
+</a>
+<a href="/connect/" class="btn-gold hidden sm:inline-flex">Book a confidential call</a>
+</div>
+<nav aria-label="Primary" class="border-t border-champagne/15">
+<div class="mx-auto flex max-w-7xl flex-wrap items-center justify-center gap-x-6 gap-y-2 px-4 py-3 text-[0.7rem] font-semibold uppercase tracking-[0.22em] text-ivory/80 sm:px-5 md:px-8">
+<a href="/buy-or-sell/" class="hover:text-champagne-light">Buy or Sell</a>
+<a href="/exp-realty/" class="hover:text-champagne-light">eXp Realty</a>
+<a href="/find-your-path/" class="hover:text-champagne-light">Find Your Path</a>
+<a href="/calculator/" class="hover:text-champagne-light">Calculator</a>
+<a href="/about-dustin/" class="hover:text-champagne-light">About Dustin</a>
+<a href="/gallery/" class="hover:text-champagne-light">Gallery</a>
+<a href="/videos/" class="hover:text-champagne-light">Videos</a>
+<a href="/connect/" class="hover:text-champagne-light">Connect</a>
+</div>
+</nav>
+</header>
+<main id="main" class="flex-1">
+<section class="px-5 py-10 md:px-8 md:py-16 bg-obsidian relative overflow-hidden">
+<div class="mx-auto max-w-6xl grid gap-10 md:grid-cols-5 items-center">
+<div class="md:col-span-2">
+<p class="text-[0.7rem] font-semibold uppercase tracking-[0.28em] text-champagne">Free &middot; For Virginia agents</p>
+<h1 class="mt-4 font-serif text-4xl leading-tight md:text-5xl text-ivory">Your Personal eXp Pay Report.</h1>
+<p class="mt-5 text-base md:text-lg leading-7 md:leading-8 text-ivory/80">Enter your actual production numbers. We'll run them against eXp Realty's 80/20 split, $16K cap, $85/mo fee, stock awards, and ICON scenario &mdash; then show you what you would have netted. Clean math, every assumption visible, no sales pitch.</p>
+</div>
+<div class="md:col-span-3">
+<img src="/images/graphics/exp-pay-calculator.jpg" alt="The eXp Pay Calculator — compare your GCI, Cap, Stock, and RevShare vs. your current brokerage" style="width:100%;height:auto;display:block;border-radius:6px;box-shadow:0 20px 50px rgba(0,0,0,0.5),0 0 0 1px rgba(201,164,102,0.25);" width="1344" height="756" loading="eager"/>
+</div>
+</div>
+</section>
+
+<section class="px-5 py-14 md:px-8 md:py-20 bg-ivory text-ink">
+<div class="mx-auto max-w-5xl">
+
+<p class="text-[0.7rem] font-semibold uppercase tracking-[0.28em] text-champagne-deep">Step 1 of 2</p>
+<h2 class="mt-3 font-serif text-3xl leading-tight md:text-4xl text-ink">Your numbers.</h2>
+<p class="mt-4 text-base leading-7 text-muted">Everything is kept on your device until you submit. All fields are approximate &mdash; a ballpark is fine.</p>
+
+<form id="pay-form" class="mt-8 grid gap-6 md:grid-cols-2">
+
+<label class="block">
+<span class="mb-2 block text-[0.7rem] font-semibold uppercase tracking-[0.22em] text-muted">Last year's GCI <span class="text-red-600">*</span><br/><span class="text-[0.65rem] text-muted/70 normal-case tracking-normal font-normal">Your gross commission income before splits.</span></span>
+<div class="relative">
+<span class="absolute left-4 top-1/2 -translate-y-1/2 text-ink/50">$</span>
+<input type="number" name="gci" id="in-gci" required min="0" step="1000" placeholder="150000" class="block w-full rounded-md border border-ink/20 bg-white pl-8 pr-4 py-3 text-ink focus:outline-none focus:ring-2 focus:ring-champagne-deep"/>
+</div>
+</label>
+
+<label class="block">
+<span class="mb-2 block text-[0.7rem] font-semibold uppercase tracking-[0.22em] text-muted">Transactions per year <span class="text-red-600">*</span><br/><span class="text-[0.65rem] text-muted/70 normal-case tracking-normal font-normal">All sides &mdash; buyer + listing.</span></span>
+<input type="number" name="transactions" id="in-txns" required min="0" step="1" placeholder="18" class="block w-full rounded-md border border-ink/20 bg-white px-4 py-3 text-ink focus:outline-none focus:ring-2 focus:ring-champagne-deep"/>
+</label>
+
+<label class="block">
+<span class="mb-2 block text-[0.7rem] font-semibold uppercase tracking-[0.22em] text-muted">Your current split (your %) <span class="text-red-600">*</span><br/><span class="text-[0.65rem] text-muted/70 normal-case tracking-normal font-normal">E.g., 70 means you keep 70% of each commission.</span></span>
+<div class="relative">
+<input type="number" name="current_split" id="in-split" required min="1" max="100" step="1" placeholder="70" class="block w-full rounded-md border border-ink/20 bg-white pl-4 pr-10 py-3 text-ink focus:outline-none focus:ring-2 focus:ring-champagne-deep"/>
+<span class="absolute right-4 top-1/2 -translate-y-1/2 text-ink/50">%</span>
+</div>
+</label>
+
+<label class="block">
+<span class="mb-2 block text-[0.7rem] font-semibold uppercase tracking-[0.22em] text-muted">Current monthly fees<br/><span class="text-[0.65rem] text-muted/70 normal-case tracking-normal font-normal">Desk, tech, E&amp;O, franchise &mdash; all in.</span></span>
+<div class="relative">
+<span class="absolute left-4 top-1/2 -translate-y-1/2 text-ink/50">$</span>
+<input type="number" name="current_monthly_fees" id="in-monthly" min="0" step="10" placeholder="200" class="block w-full rounded-md border border-ink/20 bg-white pl-8 pr-4 py-3 text-ink focus:outline-none focus:ring-2 focus:ring-champagne-deep"/>
+</div>
+</label>
+
+<label class="block md:col-span-2">
+<span class="mb-2 block text-[0.7rem] font-semibold uppercase tracking-[0.22em] text-muted">Current annual cap (if any)<br/><span class="text-[0.65rem] text-muted/70 normal-case tracking-normal font-normal">Leave blank if your brokerage has no cap.</span></span>
+<div class="relative max-w-sm">
+<span class="absolute left-4 top-1/2 -translate-y-1/2 text-ink/50">$</span>
+<input type="number" name="current_cap" id="in-cap" min="0" step="500" placeholder="0" class="block w-full rounded-md border border-ink/20 bg-white pl-8 pr-4 py-3 text-ink focus:outline-none focus:ring-2 focus:ring-champagne-deep"/>
+</div>
+</label>
+
+<!-- Teaser result area -->
+<div id="teaser" class="md:col-span-2 mt-4 rounded-xl border-2 border-dashed border-champagne-deep/40 bg-champagne/5 p-6 hidden">
+<p class="text-[0.7rem] font-semibold uppercase tracking-[0.22em] text-champagne-deep">Preview</p>
+<p class="mt-3 text-sm text-muted">Based on your inputs, your estimated eXp net difference is:</p>
+<p id="teaser-headline" class="mt-3 font-serif text-4xl md:text-5xl text-ink">—</p>
+<p id="teaser-note" class="mt-2 text-xs text-muted">(illustrative, Year 1 before stock awards)</p>
+<p class="mt-4 text-sm text-ink">Enter your name, email, and phone below to unlock the full 5-year breakdown: year-by-year net, cap pacing, stock award projection, ICON scenario, and side-by-side vs. your current brokerage.</p>
+</div>
+
+</form>
+
+<!-- Lead-capture gate -->
+<div class="mt-10">
+<p class="text-[0.7rem] font-semibold uppercase tracking-[0.22em] text-champagne-deep">Step 2 of 2</p>
+<h2 class="mt-3 font-serif text-3xl leading-tight md:text-4xl text-ink">Unlock the full report.</h2>
+<p class="mt-4 text-base leading-7 text-muted max-w-2xl">Your personalized breakdown &mdash; year 1 through year 5 &mdash; shows up instantly on the next page and lands in your inbox. Dustin follows up personally with one text or email within one business day if you want to talk through what the numbers mean.</p>
+
+<form id="lead-form" class="mt-8 rounded-2xl border border-champagne/30 bg-white p-6 md:p-8 shadow-xl text-ink">
+<input type="hidden" name="form_source" value="pay-report"/>
+<input type="hidden" name="gci" id="lead-gci"/>
+<input type="hidden" name="transactions" id="lead-txns"/>
+<input type="hidden" name="current_split" id="lead-split"/>
+<input type="hidden" name="current_monthly_fees" id="lead-monthly"/>
+<input type="hidden" name="current_cap" id="lead-cap"/>
+
+<div class="grid gap-5 md:grid-cols-2">
+<label class="block">
+<span class="mb-2 block text-[0.7rem] font-semibold uppercase tracking-[0.22em] text-muted">First name <span class="text-red-600">*</span></span>
+<input type="text" name="first_name" required autocomplete="given-name" class="block w-full rounded-md border border-ink/20 bg-white px-4 py-3 text-ink focus:outline-none focus:ring-2 focus:ring-champagne-deep" placeholder="First name"/>
+</label>
+<label class="block">
+<span class="mb-2 block text-[0.7rem] font-semibold uppercase tracking-[0.22em] text-muted">Last name <span class="text-red-600">*</span></span>
+<input type="text" name="last_name" required autocomplete="family-name" class="block w-full rounded-md border border-ink/20 bg-white px-4 py-3 text-ink focus:outline-none focus:ring-2 focus:ring-champagne-deep" placeholder="Last name"/>
+</label>
+<label class="block">
+<span class="mb-2 block text-[0.7rem] font-semibold uppercase tracking-[0.22em] text-muted">Email <span class="text-red-600">*</span></span>
+<input type="email" name="email" required autocomplete="email" class="block w-full rounded-md border border-ink/20 bg-white px-4 py-3 text-ink focus:outline-none focus:ring-2 focus:ring-champagne-deep" placeholder="you@example.com"/>
+</label>
+<label class="block">
+<span class="mb-2 block text-[0.7rem] font-semibold uppercase tracking-[0.22em] text-muted">Mobile phone <span class="text-red-600">*</span></span>
+<input type="tel" name="phone" required autocomplete="tel" inputmode="tel" class="block w-full rounded-md border border-ink/20 bg-white px-4 py-3 text-ink focus:outline-none focus:ring-2 focus:ring-champagne-deep" placeholder="(555) 555-5555"/>
+</label>
+</div>
+
+<label class="mt-5 block">
+<span class="mb-2 block text-[0.7rem] font-semibold uppercase tracking-[0.22em] text-muted">What best describes you?</span>
+<select name="agent_stage" class="block w-full rounded-md border border-ink/20 bg-white px-4 py-3 text-ink focus:outline-none focus:ring-2 focus:ring-champagne-deep">
+<option value="">Select one…</option>
+<option value="newly_licensed">Newly licensed Virginia agent</option>
+<option value="producing_solo">Licensed and producing on my own</option>
+<option value="producing_team">On a team, considering a change</option>
+<option value="team_leader">Team leader or broker-owner</option>
+<option value="exploring">Exploring — not actively looking yet</option>
+<option value="other">Other</option>
+</select>
+</label>
+
+<!-- Honeypot -->
+<input type="text" name="_gotcha" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px;" aria-hidden="true"/>
+
+<div class="pt-5">
+<button type="submit" id="form-submit" data-label="Unlock my full report" class="btn-ink w-full md:w-auto">Unlock my full report</button>
+<p id="form-error" class="hidden mt-3 text-sm text-red-600"></p>
+<p class="mt-5 text-xs leading-6 text-muted">By submitting you give Dustin Olverson and One Dream Realty Group permission to contact you by phone, text, or email about your Pay Report and about career options with eXp Realty. Consent is <strong>not</strong> required for any service. Message and data rates may apply. Reply <strong>STOP</strong> to opt out of texts at any time. Your numbers and contact info stay in Dustin's CRM only &mdash; never sold or shared. The Pay Report is illustrative and educational only &mdash; actual eXp terms are governed by your eXp onboarding documents and current fee schedule.</p>
+</div>
+</form>
+</div>
+
+</div>
+</section>
+
+<section class="px-5 py-14 md:px-8 md:py-16 bg-obsidian-soft text-ivory">
+<div class="mx-auto max-w-4xl">
+<p class="text-[0.7rem] font-semibold uppercase tracking-[0.28em] text-champagne">The assumptions</p>
+<h2 class="mt-3 font-serif text-3xl leading-tight md:text-4xl text-ivory">Every number, in the open.</h2>
+<ul class="mt-6 space-y-3 text-base text-ivory/80">
+<li><span class="text-champagne">◆</span> <strong>eXp split:</strong> 80/20 to agent until $16,000 in company dollar is paid, then 100% to agent for the rest of the anniversary year.</li>
+<li><span class="text-champagne">◆</span> <strong>eXp monthly fee:</strong> $85/month ($1,020/year) — tech, CRM, broker support.</li>
+<li><span class="text-champagne">◆</span> <strong>eXp transaction fee:</strong> $25/transaction after cap (illustrative; actual fees vary by product and state).</li>
+<li><span class="text-champagne">◆</span> <strong>Stock award — first capping year:</strong> approx. $16,000 in eXp World Holdings stock (illustrative; governed by current award schedule).</li>
+<li><span class="text-champagne">◆</span> <strong>ICON Award scenario:</strong> additional stock award for agents who hit production + cultural criteria. Modeled as an upside — not as a given.</li>
+<li><span class="text-champagne">◆</span> <strong>Revenue share:</strong> NOT included in the base projection. Revenue share depends on agents you sponsor — the report shows a separate "upside scenario" if you want to consider it.</li>
+<li><span class="text-champagne">◆</span> <strong>Virginia-specific:</strong> state and local transaction fees (grantor's tax, recordation, etc.) are paid by the parties, not the agent, and are not included here.</li>
+</ul>
+<p class="mt-8 text-sm text-ivory/55">None of this is advice, and none of it is a guarantee. Earnings are performance-based. Verify every term against your actual eXp Realty onboarding documents and current fee schedule before making a brokerage decision. Dustin Olverson is a licensed Virginia real estate salesperson (0225239631), Branch Owner & Team Leader at eXp Realty-Richmond.</p>
+</div>
+</section>
+
+<script>
+var ZAPIER_WEBHOOK_URL = "https://hooks.zapier.com/hooks/catch/25465127/Cbjm7DR5dzGkJuasy/";
+
+// ---------- Live teaser calculation ----------
+function num(id){ var v = parseFloat(document.getElementById(id).value); return isFinite(v) ? v : 0; }
+function fmt(n){
+  var neg = n < 0;
+  n = Math.abs(Math.round(n));
+  return (neg ? "-$" : "$") + n.toString().replace(/\B(?=(\d{3})+(?!\d))/g, ",");
+}
+
+function computeExpNet(gci, txns, monthly){
+  var companyDollar = Math.min(gci * 0.20, 16000);
+  var expMonthly = 85 * 12;
+  var postCapTransactionFee = 25 * Math.max(0, txns);
+  return gci - companyDollar - expMonthly - postCapTransactionFee;
+}
+function computeCurrentNet(gci, splitPct, monthlyFees, cap){
+  var pct = Math.max(1, Math.min(100, splitPct)) / 100;
+  var agentKeeps;
+  if (cap && cap > 0) {
+    // capped model: company dollar = (1-pct)*GCI, but max at cap
+    var companyDollar = Math.min((1 - pct) * gci, cap);
+    agentKeeps = gci - companyDollar;
+  } else {
+    agentKeeps = gci * pct;
+  }
+  return agentKeeps - (monthlyFees * 12);
+}
+
+function updateTeaser(){
+  var gci = num("in-gci"), txns = num("in-txns"), split = num("in-split"),
+      monthly = num("in-monthly"), cap = num("in-cap");
+  if (gci <= 0 || split <= 0) { document.getElementById("teaser").classList.add("hidden"); return; }
+  var expNet = computeExpNet(gci, txns, monthly);
+  var curNet = computeCurrentNet(gci, split, monthly, cap);
+  var diff = expNet - curNet;
+  document.getElementById("teaser").classList.remove("hidden");
+  var h = document.getElementById("teaser-headline");
+  if (diff >= 0) {
+    h.textContent = "+" + fmt(diff) + "/year";
+    h.style.color = "#0B1933";
+  } else {
+    h.textContent = fmt(diff) + "/year";
+    h.style.color = "#8c1a1a";
+  }
+  // Mirror values into hidden lead-form fields
+  document.getElementById("lead-gci").value = gci;
+  document.getElementById("lead-txns").value = txns;
+  document.getElementById("lead-split").value = split;
+  document.getElementById("lead-monthly").value = monthly;
+  document.getElementById("lead-cap").value = cap;
+}
+
+["in-gci","in-txns","in-split","in-monthly","in-cap"].forEach(function(id){
+  var el = document.getElementById(id);
+  el.addEventListener("input", updateTeaser);
+  el.addEventListener("change", updateTeaser);
+});
+
+// ---------- Lead-form submit ----------
+(function(){
+  var form = document.getElementById("lead-form");
+  var errEl = document.getElementById("form-error");
+  var btn = document.getElementById("form-submit");
+  form.addEventListener("submit", async function(e){
+    e.preventDefault();
+    errEl.classList.add("hidden"); errEl.textContent = "";
+    if(form.querySelector('[name="_gotcha"]').value){ window.location.href = "/pay-report/thank-you/"; return; }
+    // Ensure we captured production numbers first
+    if (num("in-gci") <= 0 || num("in-split") <= 0) {
+      errEl.textContent = "Fill in your GCI and current split above first, then submit."; errEl.classList.remove("hidden");
+      window.scrollTo({top: document.getElementById("pay-form").offsetTop - 80, behavior: "smooth"});
+      return;
+    }
+    // Required contact fields
+    var req = ["first_name","last_name","email","phone"];
+    for(var i=0;i<req.length;i++){
+      var v = (form.elements[req[i]] && form.elements[req[i]].value || "").trim();
+      if(!v){ errEl.textContent = "First name, last name, email, and phone are all required."; errEl.classList.remove("hidden"); return; }
+    }
+    btn.disabled = true; btn.textContent = "Unlocking…";
+    var fd = new FormData(form);
+    var data = {}; fd.forEach(function(v,k){ if(k!=="_gotcha") data[k]=v; });
+    data.submitted_at = new Date().toISOString();
+    data.page_url = window.location.href;
+    try {
+      await fetch(ZAPIER_WEBHOOK_URL, { method:"POST", headers:{"Content-Type":"application/json"}, body: JSON.stringify(data) });
+      // Pass the numbers through to the thank-you page via URL params
+      var qs = new URLSearchParams({
+        gci: data.gci, txns: data.transactions, split: data.current_split,
+        monthly: data.current_monthly_fees || 0, cap: data.current_cap || 0,
+        fn: data.first_name
+      });
+      window.location.href = "/pay-report/thank-you/?" + qs.toString();
+    } catch(err){
+      console.error(err);
+      errEl.textContent = "Sorry — couldn't send that. Call or text Dustin at (804) 720-1286 or email dustin@olversons.com.";
+      errEl.classList.remove("hidden");
+      btn.disabled = false; btn.textContent = btn.dataset.label || "Unlock my full report";
+    }
+  });
+})();
+</script>
+</main><footer class="border-t border-champagne/20 bg-obsidian text-ivory mt-12">
+<div class="mx-auto grid max-w-7xl gap-10 px-5 py-14 md:grid-cols-3 md:px-8">
+<div>
+<p class="font-serif text-3xl leading-none">exprichmond<span class="text-champagne">.com</span></p>
+<p class="mt-2 text-[0.65rem] uppercase tracking-[0.22em] text-ivory/55">Brokered by eXp Realty</p>
+<p class="mt-0.5 text-[0.6rem] uppercase tracking-[0.22em] text-champagne/80">Richmond, Virginia</p>
+<p class="mt-4 max-w-sm text-sm leading-7 text-ivory/65">An independent local resource led by Dustin Olverson, Team Leader of One Dream Realty Group, brokered by eXp Realty.</p>
+</div>
+<div>
+<p class="text-[0.7rem] uppercase tracking-[0.22em] text-champagne">Explore</p>
+<ul class="mt-4 space-y-2 text-sm text-ivory/70">
+<li><a href="/pay-report/" class="hover:text-champagne-light">Your eXp Pay Report</a></li>
+<li><a href="/calculator/" class="hover:text-champagne-light">Split &amp; Cap Calculator</a></li>
+<li><a href="/investor-agent-playbook/" class="hover:text-champagne-light">The Agent Investor Playbook</a></li>
+<li><a href="/find-your-path/" class="hover:text-champagne-light">Find Your Path</a></li>
+<li><a href="/connect/" class="hover:text-champagne-light">Confidential Inquiry</a></li>
+</ul>
+</div>
+<div>
+<p class="text-[0.7rem] uppercase tracking-[0.22em] text-champagne">Local contact</p>
+<ul class="mt-4 space-y-2 text-sm text-ivory/70">
+<li>Dustin Olverson</li>
+<li>Team Leader, One Dream Realty Group</li>
+<li><a href="tel:+18047201286" class="hover:text-champagne-light">(804) 720-1286</a></li>
+<li><a href="mailto:dustin@olversons.com" class="hover:text-champagne-light">dustin@olversons.com</a></li>
+<li>717 N Courthouse Road, Suite 101, North Chesterfield, VA 23236</li>
+<li>Virginia license 0225239631</li>
+</ul>
+</div>
+</div>
+<div class="border-t border-champagne/15">
+<div class="mx-auto max-w-7xl px-5 py-6 md:px-8 text-xs leading-6 text-ivory/55">
+<p>exprichmond.com is an independent local branch and team resource led by Dustin Olverson, Team Leader, One Dream Realty Group. One Dream Realty Group is brokered by eXp Realty. This website is not the official website of eXp Realty, LLC, and does not speak for eXp Realty corporate.</p>
+<p class="mt-3">The Pay Report is <strong>illustrative and educational only</strong>. Actual eXp Realty splits, caps, fees, ICON requirements, equity awards, and revenue share are governed by current eXp Realty agreements and your Virginia onboarding documents. Verify every term before making a brokerage decision. Earnings are performance-based and not guaranteed.</p>
+<p class="mt-3">Equal Housing Opportunity. Dustin Olverson, Virginia real estate salesperson license 0225239631.</p>
+</div>
+</div>
+</footer>
+</body>
+</html>
