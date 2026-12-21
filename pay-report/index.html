@@ -48,13 +48,13 @@
 <h1 class="mt-4 font-serif text-4xl leading-tight md:text-5xl text-ivory">Your Personal eXp Pay Report.</h1>
 <p class="mt-5 text-base md:text-lg leading-7 md:leading-8 text-ivory/80">Enter your actual production numbers. We'll run them against eXp Realty's 80/20 split, $16K cap, $85/mo fee, stock awards, and ICON scenario &mdash; then show you what you would have netted. Clean math, every assumption visible, no sales pitch.</p>
 </div>
-<div class="md:col-span-3">
+<div class="md:col-span-3 max-w-md md:max-w-none mx-auto">
 <img src="/images/graphics/exp-pay-calculator.jpg" alt="The eXp Pay Calculator — compare your GCI, Cap, Stock, and RevShare vs. your current brokerage" style="width:100%;height:auto;display:block;border-radius:6px;box-shadow:0 20px 50px rgba(0,0,0,0.5),0 0 0 1px rgba(201,164,102,0.25);" width="1344" height="756" loading="eager"/>
 </div>
 </div>
 </section>
 
-<section class="px-5 py-14 md:px-8 md:py-20 bg-ivory text-ink">
+<section class="px-5 py-10 md:px-8 md:py-20 bg-ivory text-ink">
 <div class="mx-auto max-w-5xl">
 
 <p class="text-[0.7rem] font-semibold uppercase tracking-[0.28em] text-champagne-deep">Step 1 of 2</p>
@@ -64,7 +64,7 @@
 <form id="pay-form" class="mt-8 grid gap-6 md:grid-cols-2">
 
 <label class="block">
-<span class="mb-2 block text-[0.7rem] font-semibold uppercase tracking-[0.22em] text-muted">Last year's GCI <span class="text-red-600">*</span><br/><span class="text-[0.65rem] text-muted/70 normal-case tracking-normal font-normal">Your gross commission income before splits.</span></span>
+<span class="mb-1 block text-[0.7rem] font-semibold uppercase tracking-[0.22em] text-muted">Last year's GCI <span class="text-red-600">*</span></span><span class="mb-2 block text-xs leading-5 text-muted/80">Your gross commission income before splits.</span>
 <div class="relative">
 <span class="absolute left-4 top-1/2 -translate-y-1/2 text-ink/50">$</span>
 <input type="number" name="gci" id="in-gci" required min="0" step="1000" placeholder="150000" class="block w-full rounded-md border border-ink/20 bg-white pl-8 pr-4 py-3 text-ink focus:outline-none focus:ring-2 focus:ring-champagne-deep"/>
@@ -72,12 +72,12 @@
 </label>
 
 <label class="block">
-<span class="mb-2 block text-[0.7rem] font-semibold uppercase tracking-[0.22em] text-muted">Transactions per year <span class="text-red-600">*</span><br/><span class="text-[0.65rem] text-muted/70 normal-case tracking-normal font-normal">All sides &mdash; buyer + listing.</span></span>
+<span class="mb-1 block text-[0.7rem] font-semibold uppercase tracking-[0.22em] text-muted">Transactions per year <span class="text-red-600">*</span></span><span class="mb-2 block text-xs leading-5 text-muted/80">All sides &mdash; buyer + listing.</span>
 <input type="number" name="transactions" id="in-txns" required min="0" step="1" placeholder="18" class="block w-full rounded-md border border-ink/20 bg-white px-4 py-3 text-ink focus:outline-none focus:ring-2 focus:ring-champagne-deep"/>
 </label>
 
 <label class="block">
-<span class="mb-2 block text-[0.7rem] font-semibold uppercase tracking-[0.22em] text-muted">Your current split (your %) <span class="text-red-600">*</span><br/><span class="text-[0.65rem] text-muted/70 normal-case tracking-normal font-normal">E.g., 70 means you keep 70% of each commission.</span></span>
+<span class="mb-1 block text-[0.7rem] font-semibold uppercase tracking-[0.22em] text-muted">Your current split (your %) <span class="text-red-600">*</span></span><span class="mb-2 block text-xs leading-5 text-muted/80">E.g., 70 means you keep 70% of each commission.</span>
 <div class="relative">
 <input type="number" name="current_split" id="in-split" required min="1" max="100" step="1" placeholder="70" class="block w-full rounded-md border border-ink/20 bg-white pl-4 pr-10 py-3 text-ink focus:outline-none focus:ring-2 focus:ring-champagne-deep"/>
 <span class="absolute right-4 top-1/2 -translate-y-1/2 text-ink/50">%</span>
@@ -85,7 +85,7 @@
 </label>
 
 <label class="block">
-<span class="mb-2 block text-[0.7rem] font-semibold uppercase tracking-[0.22em] text-muted">Current monthly fees<br/><span class="text-[0.65rem] text-muted/70 normal-case tracking-normal font-normal">Desk, tech, E&amp;O, franchise &mdash; all in.</span></span>
+<span class="mb-1 block text-[0.7rem] font-semibold uppercase tracking-[0.22em] text-muted">Current monthly fees</span><span class="mb-2 block text-xs leading-5 text-muted/80">Desk, tech, E&amp;O, franchise &mdash; all in.</span>
 <div class="relative">
 <span class="absolute left-4 top-1/2 -translate-y-1/2 text-ink/50">$</span>
 <input type="number" name="current_monthly_fees" id="in-monthly" min="0" step="10" placeholder="200" class="block w-full rounded-md border border-ink/20 bg-white pl-8 pr-4 py-3 text-ink focus:outline-none focus:ring-2 focus:ring-champagne-deep"/>
@@ -93,8 +93,8 @@
 </label>
 
 <label class="block md:col-span-2">
-<span class="mb-2 block text-[0.7rem] font-semibold uppercase tracking-[0.22em] text-muted">Current annual cap (if any)<br/><span class="text-[0.65rem] text-muted/70 normal-case tracking-normal font-normal">Leave blank if your brokerage has no cap.</span></span>
-<div class="relative max-w-sm">
+<span class="mb-1 block text-[0.7rem] font-semibold uppercase tracking-[0.22em] text-muted">Current annual cap (if any)</span><span class="mb-2 block text-xs leading-5 text-muted/80">Leave blank if your brokerage has no cap.</span>
+<div class="relative">
 <span class="absolute left-4 top-1/2 -translate-y-1/2 text-ink/50">$</span>
 <input type="number" name="current_cap" id="in-cap" min="0" step="500" placeholder="0" class="block w-full rounded-md border border-ink/20 bg-white pl-8 pr-4 py-3 text-ink focus:outline-none focus:ring-2 focus:ring-champagne-deep"/>
 </div>
@@ -171,7 +171,7 @@
 </div>
 </section>
 
-<section class="px-5 py-14 md:px-8 md:py-16 bg-obsidian-soft text-ivory">
+<section class="px-5 py-10 md:px-8 md:py-16 bg-obsidian-soft text-ivory">
 <div class="mx-auto max-w-4xl">
 <p class="text-[0.7rem] font-semibold uppercase tracking-[0.28em] text-champagne">The assumptions</p>
 <h2 class="mt-3 font-serif text-3xl leading-tight md:text-4xl text-ivory">Every number, in the open.</h2>
