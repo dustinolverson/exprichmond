@@ -1,0 +1,168 @@
+===============================================================
+BRIVITY DRIP SEQUENCE — AI WORKFLOW GUIDE LEADS
+===============================================================
+
+FITS ON TOP OF the existing Zapier flow. When a lead submits
+exprichmond.com/ai-workflow/, Zapier already:
+  1. Creates a Brivity lead tagged "AI Workflow Guide"
+  2. Sends the immediate thank-you email with the guide link
+
+This drip picks up AFTER that. Brivity Action Plan fires on
+the "AI Workflow Guide" tag, sends three more touches, and
+drops a task on Day 7 for you to review.
+
+===============================================================
+SETUP IN BRIVITY (10 minutes)
+===============================================================
+
+  Admin  →  Action Plans  →  New Action Plan
+
+  Name:        AI Workflow Guide — Drip
+  Trigger:     Tag added = "AI Workflow Guide"
+  Delay type:  Days after enrollment
+  Owner:       Dustin Olverson
+
+Add four steps in this order:
+
+  Day 3   → Email  "Did the AI guide land?"
+  Day 7   → Task   "Review AI Workflow lead ([First Name])"
+  Day 7   → Email  "The 15-minute AI test"
+  Day 14  → Email  "Last nudge — the Monday test"
+
+Turn the Action Plan ON. Done.
+
+===============================================================
+EMAIL 1 — DAY 3
+===============================================================
+
+SUBJECT:  [First Name], did the AI guide land?
+
+BODY:
+
+Hi [First Name],
+
+Quick check in — did the AI Workflow guide land in your inbox
+on Monday?
+
+If you got it: which section hit hardest? I'm genuinely curious
+which part people find most useful. Reply with a word or two
+and it helps me sharpen the next version.
+
+If it didn't land, here's the link again:
+https://exprichmond.com/ai-workflow/thank-you/
+
+If anything in it sounded good but you're stuck on where to
+start, I do a free 30-minute call to walk through it:
+https://scheduler.zoom.us/investment-coaching-dustin/-meet-with-dustin-
+
+— Dustin
+
+Dustin A. Olverson, U.S. Army Retired
+Branch Owner & Team Leader, eXp Realty-Richmond
+dustin@olversons.com  |  (804) 720-1286
+
+===============================================================
+EMAIL 2 — DAY 7
+===============================================================
+
+SUBJECT:  The 15-minute AI test
+
+BODY:
+
+Hi [First Name],
+
+A week in — here's a 15-minute test that'll tell you whether
+the AI stack from the guide would actually help YOUR business.
+
+Pick ONE recurring task this week that eats more than 30 minutes
+of your time. Could be: writing a listing description, replying
+to an old lead, drafting a market update, posting to social.
+
+Open claude.ai (the free tier works) and paste the task in. Let
+Claude take a swing. Edit what it gives you. Compare how long it
+took versus doing it from scratch.
+
+If AI saved you more than 10 minutes on that one task, it'll
+save you hours per week once you build the full stack from the
+guide.
+
+If you want help building it out — or you want to see what's
+actually working for the agents I coach — grab a time:
+https://scheduler.zoom.us/investment-coaching-dustin/-meet-with-dustin-
+
+— Dustin
+Branch Owner & Team Leader, eXp Realty-Richmond
+(804) 720-1286
+
+===============================================================
+EMAIL 3 — DAY 14
+===============================================================
+
+SUBJECT:  Last nudge — the Monday test
+
+BODY:
+
+Hi [First Name],
+
+Two weeks since the AI guide. One last nudge.
+
+Here's the honest version: most agents who downloaded that
+guide never actually built anything with it. Not because the
+tools are hard — they're not. Because there's no deadline.
+
+So here's a deadline: next Monday morning, pick ONE AI task
+and actually do it. First draft of your next listing
+description. First reply to a cold lead. First attempt at a
+market update.
+
+Spend 30 minutes. See what happens. Then decide if you want
+to go further.
+
+If you want someone to walk you through the first one so it
+goes right, that's what my 30-minute call is for. Free. No
+pitch:
+https://scheduler.zoom.us/investment-coaching-dustin/-meet-with-dustin-
+
+After this email I'll stop reaching out unless you book a
+call or reply. No pressure — just didn't want to let a good
+tool go unused.
+
+— Dustin
+(804) 720-1286
+
+===============================================================
+TASK — DAY 7 (for Dustin's dashboard)
+===============================================================
+
+Title:     Review AI Workflow lead — [First Name] [Last Name]
+Assignee:  Dustin Olverson
+Due:       Day 7 after enrollment
+Priority:  Normal (bump to High if their role field = "Team
+           leader" or "Brokerage owner" — those are the
+           highest-value AI adopters)
+Notes:     Pull up the lead's page_url, role, and notes fields
+           from the description. Decide: direct outreach,
+           or let the drip keep running?
+
+===============================================================
+NUMBERS TO WATCH AT 30 DAYS
+===============================================================
+
+  Email 1 (Day 3)   — open rate, reply rate
+  Email 2 (Day 7)   — click rate on the booking link
+  Email 3 (Day 14)  — unsubscribe rate (if above 5%, soften)
+
+If booking rate from Email 2 + 3 combined is under 2%, the
+drip isn't converting and the problem is probably the main
+guide itself, not the drip. Ping Dustin for a rewrite.
+
+===============================================================
+MERGE FIELDS USED (Brivity defaults)
+===============================================================
+
+  [First Name]   → contact first_name
+  [Last Name]    → contact last_name
+  [Assigned To]  → whoever owns the lead (Dustin)
+
+If your Brivity uses {{ }} syntax instead of brackets, swap
+them. The field names are standard.
