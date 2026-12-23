@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>eXp Realty vs Keller Williams in Virginia | exprichmond.com</title>
+<meta name="description" content="A plain-language comparison of eXp Realty and Keller Williams for Virginia agents: splits, caps, fees, equity, revenue share, culture, and the questions to ask before you move.">
+<style>
+  :root{
+    --navy:#0b2447;
+    --navy-2:#122f66;
+    --sand:#f6f1e7;
+    --sand-2:#efe6d4;
+    --ink:#1a1f2b;
+    --muted:#5b6474;
+    --line:#e3dfd4;
+    --accent:#8a6b2f;
+    --accent-2:#b78a3d;
+    --green:#2f6b4f;
+    --white:#ffffff;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;color:var(--ink);line-height:1.6;background:var(--white)}
+  .wrap{max-width:1140px;margin:0 auto;padding:0 24px}
+  header.site{background:var(--navy);color:#fff;padding:14px 0;font-size:14px}
+  header.site .wrap{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px}
+  header.site a{color:#fff;text-decoration:none;opacity:.85}
+  header.site a:hover{opacity:1}
+  header.site .brand{font-weight:600;letter-spacing:.3px;opacity:1}
+  header.site nav a{margin-left:18px;font-size:13px}
+  .hero{background:linear-gradient(180deg,var(--sand) 0%,var(--sand-2) 100%);padding:72px 0 64px;border-bottom:1px solid var(--line);position:relative;overflow:hidden}
+  .hero::before{content:"";position:absolute;top:-80px;right:-80px;width:280px;height:280px;background:radial-gradient(circle,rgba(183,138,61,.18) 0%,transparent 70%);border-radius:50%}
+  .hero .kicker{display:inline-block;background:var(--navy);color:#fff;padding:5px 12px;border-radius:999px;font-size:11px;letter-spacing:1.5px;text-transform:uppercase;font-weight:600;margin-bottom:18px}
+  .hero h1{font-size:clamp(32px,4.4vw,52px);line-height:1.1;color:var(--navy);font-weight:700;letter-spacing:-.5px;margin-bottom:18px;max-width:880px}
+  .hero .lede{font-size:19px;color:var(--muted);max-width:720px;margin-bottom:28px}
+  .hero .meta{display:flex;gap:28px;flex-wrap:wrap;font-size:13px;color:var(--muted)}
+  .hero .meta span strong{color:var(--navy);font-weight:600}
+  .cta-row{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
+  .btn{display:inline-block;padding:14px 26px;border-radius:6px;font-weight:600;text-decoration:none;font-size:15px;transition:transform .15s,box-shadow .15s}
+  .btn-primary{background:var(--navy);color:#fff}
+  .btn-primary:hover{transform:translateY(-1px);box-shadow:0 6px 18px rgba(11,36,71,.25)}
+  .btn-ghost{background:transparent;color:var(--navy);border:1.5px solid var(--navy)}
+  .btn-ghost:hover{background:var(--navy);color:#fff}
+
+  .tldr{background:#fff;border:1px solid var(--line);border-radius:10px;padding:28px 32px;margin-top:-40px;position:relative;z-index:2;box-shadow:0 20px 50px rgba(11,36,71,.08)}
+  .tldr h2{font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--accent);margin-bottom:14px;font-weight:700}
+  .tldr p{font-size:17px;color:var(--ink);margin-bottom:10px}
+  .tldr p:last-child{margin-bottom:0}
+
+  section{padding:72px 0}
+  section.band{background:var(--sand)}
+  section h2.h{font-size:clamp(26px,3vw,36px);color:var(--navy);line-height:1.2;margin-bottom:14px;font-weight:700;letter-spacing:-.3px}
+  section .sub{color:var(--muted);font-size:17px;max-width:720px;margin-bottom:40px}
+  .eyebrow{display:inline-block;color:var(--accent);font-size:12px;letter-spacing:2px;text-transform:uppercase;font-weight:700;margin-bottom:10px}
+
+  .compare-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:10px}
+  @media(max-width:760px){.compare-grid{grid-template-columns:1fr}}
+  .card{background:#fff;border:1px solid var(--line);border-radius:10px;padding:32px;position:relative}
+  .card.highlight{border-color:var(--navy);box-shadow:0 10px 28px rgba(11,36,71,.1)}
+  .card .badge{position:absolute;top:-12px;left:28px;background:var(--navy);color:#fff;font-size:11px;letter-spacing:1.5px;text-transform:uppercase;padding:5px 11px;border-radius:4px;font-weight:600}
+  .card h3{font-size:22px;color:var(--navy);margin-bottom:6px;font-weight:700}
+  .card .tag{display:inline-block;color:var(--muted);font-size:13px;margin-bottom:22px}
+  .card ul{list-style:none;padding:0}
+  .card ul li{padding:12px 0;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;gap:16px;font-size:15px}
+  .card ul li:last-child{border-bottom:none}
+  .card ul li .label{color:var(--muted)}
+  .card ul li .val{color:var(--ink);font-weight:600;text-align:right}
+
+  .table-compare{width:100%;border-collapse:collapse;margin-top:24px;background:#fff;border:1px solid var(--line);border-radius:10px;overflow:hidden}
+  .table-compare th,.table-compare td{padding:16px 20px;text-align:left;border-bottom:1px solid var(--line);font-size:14.5px}
+  .table-compare th{background:var(--navy);color:#fff;font-weight:600;letter-spacing:.3px}
+  .table-compare th:first-child{width:28%}
+  .table-compare tr:last-child td{border-bottom:none}
+  .table-compare td:first-child{color:var(--muted);font-weight:500}
+  .table-compare tr:nth-child(even) td{background:#fafaf7}
+
+  .quote{border-left:4px solid var(--accent);padding:18px 24px;background:var(--sand);margin:30px 0;font-size:17px;color:var(--navy);font-style:italic;border-radius:0 6px 6px 0}
+  .quote footer{font-style:normal;font-size:13px;color:var(--muted);margin-top:8px;font-weight:600}
+
+  .stat-row{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin:40px 0}
+  @media(max-width:760px){.stat-row{grid-template-columns:repeat(2,1fr)}}
+  .stat{background:#fff;border:1px solid var(--line);border-radius:8px;padding:22px;text-align:center}
+  .stat .n{font-size:30px;color:var(--navy);font-weight:700;letter-spacing:-.5px}
+  .stat .l{font-size:12px;color:var(--muted);text-transform:uppercase;letter-spacing:1px;margin-top:4px}
+
+  .section-split{display:grid;grid-template-columns:1fr 1.5fr;gap:48px;align-items:start}
+  @media(max-width:860px){.section-split{grid-template-columns:1fr;gap:28px}}
+  .section-split h2.h{margin-bottom:12px}
+  .section-split .body p{margin-bottom:16px;font-size:16px}
+  .section-split .body p:last-child{margin-bottom:0}
+
+  .checklist{margin:20px 0}
+  .checklist li{list-style:none;padding:10px 0 10px 32px;position:relative;font-size:15.5px;color:var(--ink);border-bottom:1px solid var(--line)}
+  .checklist li:last-child{border-bottom:none}
+  .checklist li::before{content:"";position:absolute;left:0;top:14px;width:18px;height:18px;border-radius:50%;background:var(--navy);display:block}
+  .checklist li::after{content:"";position:absolute;left:6px;top:19px;width:6px;height:10px;border:solid #fff;border-width:0 2px 2px 0;transform:rotate(45deg)}
+
+  .faq{margin-top:24px}
+  .faq details{background:#fff;border:1px solid var(--line);border-radius:8px;padding:0;margin-bottom:12px;overflow:hidden}
+  .faq summary{padding:20px 24px;cursor:pointer;font-weight:600;color:var(--navy);list-style:none;position:relative;font-size:16px}
+  .faq summary::-webkit-details-marker{display:none}
+  .faq summary::after{content:"+";position:absolute;right:24px;top:18px;font-size:22px;color:var(--accent);font-weight:400}
+  .faq details[open] summary::after{content:"−"}
+  .faq details[open]{box-shadow:0 4px 14px rgba(11,36,71,.06)}
+  .faq .ans{padding:0 24px 22px;color:var(--ink);font-size:15.5px;line-height:1.7}
+  .faq .ans p{margin-bottom:10px}
+  .faq .ans p:last-child{margin-bottom:0}
+
+  .cta-block{background:var(--navy);color:#fff;padding:60px 48px;border-radius:12px;margin:40px 0;position:relative;overflow:hidden}
+  .cta-block::before{content:"";position:absolute;top:-100px;right:-100px;width:360px;height:360px;background:radial-gradient(circle,rgba(183,138,61,.2) 0%,transparent 70%);border-radius:50%}
+  .cta-block h2{font-size:30px;margin-bottom:12px;line-height:1.2;font-weight:700;position:relative}
+  .cta-block p{font-size:17px;opacity:.85;margin-bottom:24px;max-width:600px;position:relative}
+  .cta-block .btn{background:var(--accent-2);color:var(--navy);border:none;position:relative}
+  .cta-block .btn:hover{background:#fff}
+  .cta-block .alt{margin-left:14px;color:#fff;border-color:rgba(255,255,255,.4);background:transparent;position:relative}
+  .cta-block .alt:hover{background:rgba(255,255,255,.1);color:#fff}
+
+  .disclaimer{background:#f5f3ee;border-top:1px solid var(--line);padding:28px 0;font-size:12.5px;color:var(--muted);line-height:1.6}
+  .disclaimer p{margin-bottom:10px}
+
+  footer.site{background:var(--navy);color:#fff;padding:48px 0 28px}
+  footer.site .cols{display:grid;grid-template-columns:2fr 1fr 1fr;gap:40px;margin-bottom:30px}
+  @media(max-width:760px){footer.site .cols{grid-template-columns:1fr}}
+  footer.site h4{font-size:13px;letter-spacing:1.5px;text-transform:uppercase;color:#b78a3d;margin-bottom:14px;font-weight:600}
+  footer.site a{color:#d4dae5;text-decoration:none;display:block;padding:4px 0;font-size:14px}
+  footer.site a:hover{color:#fff}
+  footer.site .brand{font-size:18px;font-weight:600;margin-bottom:8px}
+  footer.site .brand-sub{opacity:.7;font-size:13.5px;margin-bottom:16px}
+  footer.site .fine{border-top:1px solid rgba(255,255,255,.1);padding-top:20px;font-size:12px;opacity:.65;line-height:1.6}
+
+  .pill-row{display:flex;gap:10px;flex-wrap:wrap;margin:20px 0}
+  .pill{background:#fff;border:1px solid var(--line);padding:6px 14px;border-radius:999px;font-size:13px;color:var(--navy);font-weight:500}
+
+  .toc{background:#fff;border:1px solid var(--line);border-radius:8px;padding:22px 28px;margin-top:40px}
+  .toc h4{font-size:11px;letter-spacing:2px;text-transform:uppercase;color:var(--accent);margin-bottom:12px;font-weight:700}
+  .toc ol{padding-left:20px;color:var(--navy)}
+  .toc ol li{padding:5px 0;font-size:14.5px}
+  .toc a{color:var(--navy);text-decoration:none}
+  .toc a:hover{text-decoration:underline}
+</style>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap">
+    <a href="/" class="brand">exprichmond.com · Greater Richmond, Virginia</a>
+    <nav>
+      <a href="/exp-realty/">About eXp</a>
+      <a href="/find-your-path/">Find Your Path</a>
+      <a href="/calculator/">Calculator</a>
+      <a href="/connect/">Confidential Call</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <span class="kicker">Brokerage Comparison · Virginia</span>
+    <h1>eXp Realty vs Keller Williams in Virginia</h1>
+    <p class="lede">A plain-language comparison for Virginia agents weighing a move: splits, caps, fees, equity, revenue share, culture, and the questions to ask before you sign.</p>
+    <div class="meta">
+      <span><strong>Updated</strong> December 2026</span>
+      <span><strong>Reading time</strong> 8 minutes</span>
+      <span><strong>Written by</strong> Dustin Olverson</span>
+      <span><strong>Audience</strong> Licensed VA agents</span>
+    </div>
+    <div class="cta-row">
+      <a href="/calculator/" class="btn btn-primary">Model Your Numbers</a>
+      <a href="/connect/" class="btn btn-ghost">Book a Confidential Call</a>
+    </div>
+  </div>
+</section>
+
+<div class="wrap">
+  <div class="tldr">
+    <h2>Short Answer</h2>
+    <p>Keller Williams and eXp Realty are both cap-based brokerages. The practical differences are in <strong>where the cap sits, what you pay below it, and what you earn beside your commission</strong>. KW is a traditional franchise with market centers, a profit-sharing tree, and a strong training brand. eXp is a cloud brokerage with lower overhead, stock awards, and a flat 7-tier revenue-share model.</p>
+    <p>For most Virginia agents producing between 6 and 40 sides a year, eXp's fixed $16,000 cap, 100% post-cap, and equity programs tend to pencil out meaningfully higher than KW's variable market-center cap once commissions and fees are modeled in full.</p>
+  </div>
+
+  <div class="toc">
+    <h4>What's on this page</h4>
+    <ol>
+      <li><a href="#side-by-side">The side-by-side</a></li>
+      <li><a href="#splits">Splits and company dollar</a></li>
+      <li><a href="#cap">Where the cap actually sits</a></li>
+      <li><a href="#equity">Equity, awards, and revenue share</a></li>
+      <li><a href="#model">Cloud brokerage vs market center</a></li>
+      <li><a href="#virginia">Virginia-specific considerations</a></li>
+      <li><a href="#questions">Questions to ask before you move</a></li>
+      <li><a href="#faq">Frequently asked</a></li>
+    </ol>
+  </div>
+</div>
+
+<section id="side-by-side">
+  <div class="wrap">
+    <span class="eyebrow">01 · Side-by-Side</span>
+    <h2 class="h">How they compare on the economics that actually matter</h2>
+    <p class="sub">Every state and every market center sets its own numbers. This is a general comparison based on the standard U.S. models each brokerage publishes — verify current terms during onboarding at whichever brokerage you're considering.</p>
+
+    <div class="compare-grid">
+      <div class="card highlight">
+        <span class="badge">Cloud Brokerage</span>
+        <h3>eXp Realty</h3>
+        <span class="tag">Standard U.S. model · Virginia</span>
+        <ul>
+          <li><span class="label">Commission split</span><span class="val">80 / 20</span></li>
+          <li><span class="label">Annual cap</span><span class="val">$16,000 flat</span></li>
+          <li><span class="label">Post-cap split</span><span class="val">100% to agent</span></li>
+          <li><span class="label">Transaction fee post-cap</span><span class="val">$250 → $75 after 20</span></li>
+          <li><span class="label">Monthly tech fee</span><span class="val">~$85</span></li>
+          <li><span class="label">Office rent</span><span class="val">None required</span></li>
+          <li><span class="label">Franchise fee</span><span class="val">None</span></li>
+          <li><span class="label">Equity program</span><span class="val">Stock awards (EXPI)</span></li>
+          <li><span class="label">Residual income</span><span class="val">7-tier revenue share</span></li>
+          <li><span class="label">Model</span><span class="val">Fully cloud-based</span></li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Keller Williams</h3>
+        <span class="tag">Typical market center · Virginia</span>
+        <ul>
+          <li><span class="label">Commission split</span><span class="val">64 / 30 / 6*</span></li>
+          <li><span class="label">Annual cap</span><span class="val">~$18,000 – $23,000**</span></li>
+          <li><span class="label">Post-cap split</span><span class="val">100% minus fees</span></li>
+          <li><span class="label">Royalty (KWRI)</span><span class="val">6% to ~$3,000 cap</span></li>
+          <li><span class="label">Monthly fees</span><span class="val">Market-center specific</span></li>
+          <li><span class="label">Office rent</span><span class="val">Desk/office at some MCs</span></li>
+          <li><span class="label">Franchise fee</span><span class="val">Built into royalty</span></li>
+          <li><span class="label">Equity program</span><span class="val">No public stock</span></li>
+          <li><span class="label">Residual income</span><span class="val">Profit share tree</span></li>
+          <li><span class="label">Model</span><span class="val">Franchise market centers</span></li>
+        </ul>
+      </div>
+    </div>
+    <p style="font-size:12.5px;color:var(--muted);margin-top:16px">*KW's split is often framed as 70/30 but a 6% franchise royalty applies to the agent's share up to a separate cap, which effectively produces a 64/36 split below the royalty cap. **The KW market-center cap varies by region — the number is set locally. Verify the specific cap and fees at the market center you're considering.</p>
+  </div>
+</section>
+
+<section id="splits" class="band">
+  <div class="wrap">
+    <div class="section-split">
+      <div>
+        <span class="eyebrow">02 · Splits</span>
+        <h2 class="h">What you actually keep below the cap</h2>
+        <div class="pill-row">
+          <span class="pill">eXp: 80% to agent</span>
+          <span class="pill">KW: ~64% to agent*</span>
+        </div>
+        <p style="font-size:13px;color:var(--muted);margin-top:14px">*After the 6% KW franchise royalty is calculated against the agent's 70% share, up to the royalty cap.</p>
+      </div>
+      <div class="body">
+        <p>eXp's U.S. standard model is clean: 80% to the agent, 20% to the brokerage, until $16,000 in company dollar is paid in the anniversary year. There is no separate franchise royalty on top of that split, so what you see is what applies.</p>
+        <p>Keller Williams uses a two-part structure that confuses even experienced agents. The posted split is typically 70/30. On top of that, Keller Williams Realty International (KWRI) takes a 6% franchise royalty off the agent's 70% share, up to a royalty cap that is usually around $3,000 per anniversary year. Below the royalty cap, that effectively produces a 64% net to the agent.</p>
+        <p>In practice, on a $400,000 Virginia sale with a 2.5% buyer-side commission, that's a $10,000 gross commission:</p>
+        <ul class="checklist">
+          <li>At eXp: $10,000 × 80% = $8,000 to the agent (plus fixed per-transaction fees)</li>
+          <li>At KW below the royalty cap: $10,000 × 70% × 94% = $6,580 to the agent (plus MC fees)</li>
+        </ul>
+        <p>That's a $1,420 difference on one deal. It doesn't look like much per transaction, but across 15-20 closings in a year the gap compounds — and the KW cap is often higher than eXp's $16,000 anyway, so the agent reaches 100% more slowly.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="cap">
+  <div class="wrap">
+    <span class="eyebrow">03 · The Cap</span>
+    <h2 class="h">The cap is where the real gap opens up</h2>
+    <p class="sub">A brokerage cap is the ceiling on how much company dollar you pay in your anniversary year. After the cap, you keep 100% of your commission subject to per-transaction fees.</p>
+
+    <table class="table-compare">
+      <thead>
+        <tr><th>Program element</th><th>eXp Realty</th><th>Keller Williams (typical VA)</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Company dollar cap</td><td>$16,000 flat (national)</td><td>Varies by market center — commonly $18,000-$23,000</td></tr>
+        <tr><td>Franchise royalty cap</td><td>None — no royalty layer</td><td>Approximately $3,000 to KWRI</td></tr>
+        <tr><td>Effective total cap</td><td>$16,000</td><td>Often $21,000-$26,000+</td></tr>
+        <tr><td>Post-cap commission</td><td>100% to agent, $250 flat fee (drops to $75 after 20 post-cap transactions)</td><td>100% to agent minus any ongoing MC fees</td></tr>
+        <tr><td>Where it's set</td><td>By eXp corporate — same everywhere in U.S.</td><td>By each individual market center</td></tr>
+        <tr><td>What happens year over year</td><td>Resets each anniversary, same number</td><td>Resets each anniversary; MC can change the cap</td></tr>
+      </tbody>
+    </table>
+
+    <div class="stat-row">
+      <div class="stat"><div class="n">$16k</div><div class="l">eXp cap, flat</div></div>
+      <div class="stat"><div class="n">~$21k+</div><div class="l">Typical KW effective cap</div></div>
+      <div class="stat"><div class="n">$5k+</div><div class="l">Annual difference on a capping agent</div></div>
+      <div class="stat"><div class="n">0</div><div class="l">eXp franchise royalty</div></div>
+    </div>
+
+    <div class="quote">
+      "Agents often tell me they're 'going to cap this year' at KW without realizing their effective cap is actually $5,000 higher than eXp's — because the royalty doesn't get mentioned in the same sentence."
+      <footer>— Dustin Olverson, Branch Owner, eXp Realty-Richmond</footer>
+    </div>
+  </div>
+</section>
+
+<section id="equity" class="band">
+  <div class="wrap">
+    <span class="eyebrow">04 · Equity &amp; Residual</span>
+    <h2 class="h">What you earn beside your commission</h2>
+    <p class="sub">Both brokerages reward agent production and recruiting, but through very different mechanisms. One is public-company equity. The other is a profit-share stream tied to your market center's profitability.</p>
+
+    <div class="compare-grid">
+      <div class="card highlight">
+        <span class="badge">eXp Approach</span>
+        <h3>Stock + Revenue Share</h3>
+        <ul>
+          <li><span class="label">Stock from first sale</span><span class="val">EXPI shares at a discount</span></li>
+          <li><span class="label">Stock for capping</span><span class="val">Additional award</span></li>
+          <li><span class="label">ICON Agent award</span><span class="val">Up to $16K in stock</span></li>
+          <li><span class="label">Residual structure</span><span class="val">7 tiers deep, flat</span></li>
+          <li><span class="label">Based on</span><span class="val">Company dollar from recruits</span></li>
+          <li><span class="label">Portability if you leave</span><span class="val">Keep vested stock</span></li>
+        </ul>
+      </div>
+      <div class="card">
+        <span class="badge" style="background:var(--accent);color:#fff">KW Approach</span>
+        <h3>Profit Share</h3>
+        <ul>
+          <li><span class="label">Equity program</span><span class="val">Not public-market</span></li>
+          <li><span class="label">Residual structure</span><span class="val">7-tier profit share</span></li>
+          <li><span class="label">Based on</span><span class="val">Market center profit</span></li>
+          <li><span class="label">Variability</span><span class="val">Depends on MC profitability</span></li>
+          <li><span class="label">Vesting</span><span class="val">After 3 years</span></li>
+          <li><span class="label">Portability if you leave</span><span class="val">Reduced or forfeited pre-vest</span></li>
+        </ul>
+      </div>
+    </div>
+
+    <p style="margin-top:28px;font-size:16px">The practical difference: eXp's revenue share is calculated off a predictable company-dollar number — if your downline closes deals, you get paid a defined percentage. KW's profit share is calculated off what's left after each market center's operating expenses. In a profitable MC, profit share can be substantial. In a market center that's losing money, there's nothing to share.</p>
+
+    <p style="margin-top:16px;font-size:14px;color:var(--muted)"><em>Both programs are performance-based and not guaranteed. Most agents at either brokerage earn little or no residual income. Build a plan that works on your commission alone and treat residuals as upside.</em></p>
+  </div>
+</section>
+
+<section id="model">
+  <div class="wrap">
+    <div class="section-split">
+      <div>
+        <span class="eyebrow">05 · The Model</span>
+        <h2 class="h">Cloud brokerage vs market center</h2>
+        <div class="pill-row">
+          <span class="pill">eXp: Cloud-based</span>
+          <span class="pill">KW: Franchise MC</span>
+        </div>
+      </div>
+      <div class="body">
+        <p><strong>eXp Realty</strong> operates as a cloud brokerage. There's no requirement to visit a physical office. Training, coaching, mastermind rooms, and brokerage support run through eXp World, their virtual campus. For Virginia agents who already run most of their business from a car, a phone, and a laptop, this cuts overhead and travel time dramatically.</p>
+        <p><strong>Keller Williams</strong> operates as a franchise system. Each market center is independently owned and operated by a local Operating Principal and Team Leader. The market center provides a physical office, training events, Family Reunion, BOLD and other signature programs, and in-person culture. For agents who want a local office to go to, a weekly team meeting in person, and strong classroom-based training, this is often the draw.</p>
+        <p>Neither model is better — they serve different working styles. The question to ask yourself is: in the last six months, how often did you actually use the brokerage office for anything other than printing a document or picking up signs? If the answer is "rarely," you're paying for infrastructure you don't use.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="virginia" class="band">
+  <div class="wrap">
+    <span class="eyebrow">06 · Virginia Specifics</span>
+    <h2 class="h">What's different about this move in Virginia</h2>
+    <p class="sub">Transferring a Virginia real estate license has its own rhythm with DPOR regardless of which brokerage you join. Here's what's worth knowing before you file.</p>
+
+    <div class="compare-grid">
+      <div class="card">
+        <h3 style="margin-bottom:14px">DPOR Transfer</h3>
+        <p style="font-size:15px">Virginia DPOR requires a transfer application and the new principal or supervising broker's execution. The transfer is effective when the new broker authorizes the affiliation — not when you tell your current broker. Most active VA licensees handle this through DPOR Online Services.</p>
+      </div>
+      <div class="card">
+        <h3 style="margin-bottom:14px">MLS Transition</h3>
+        <p style="font-size:15px">CVRMLS, BrightMLS, or REIN — whichever MLS you're on — will need to reassign your office code. Active listings follow the licensee, but the listing paperwork is re-executed under the new brokerage. Plan for 3-5 business days of administrative overlap.</p>
+      </div>
+      <div class="card">
+        <h3 style="margin-bottom:14px">Pending Transactions</h3>
+        <p style="font-size:15px">Any ratified contract at the time of transfer is typically completed under the current brokerage, with the commission paid to that brokerage per the original listing or buyer agreement. New contracts go through the new brokerage. Read your current independent contractor agreement for the specific language.</p>
+      </div>
+      <div class="card">
+        <h3 style="margin-bottom:14px">Richmond-Area Reality</h3>
+        <p style="font-size:15px">Both brokerages have presence across Greater Richmond. Chesterfield, Henrico, Hanover, and Mechanicsville are well-covered by both. What changes between them is the local leadership, the team structures you can join, and the per-deal economics after a year of production.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="questions">
+  <div class="wrap">
+    <span class="eyebrow">07 · Due Diligence</span>
+    <h2 class="h">Questions to ask before you move either direction</h2>
+    <p class="sub">Whether you're considering eXp, Keller Williams, or staying put, these are the questions that separate a good move from an expensive one.</p>
+
+    <ul class="checklist">
+      <li>What is the actual cap this year, in writing, including every fee that counts toward it?</li>
+      <li>What are the monthly fees and are they fixed or variable?</li>
+      <li>Who will my sponsor or team leader be, and what's their production history?</li>
+      <li>Are there leads provided, and if so, what's the referral split and lead quality track record?</li>
+      <li>What technology is included in my monthly fee versus paid separately?</li>
+      <li>What training is available and how is it delivered?</li>
+      <li>If I build a team, what are the team-leader economics and agreements?</li>
+      <li>If I leave in 18 months, what do I lose — stock, profit share, downline, listings?</li>
+      <li>What's the local market center or branch leadership like — can I meet them before I sign?</li>
+      <li>Who holds the broker's license I'll be hanging under, and what's their reputation in Virginia?</li>
+    </ul>
+
+    <div class="cta-block">
+      <h2>Want to model your own numbers?</h2>
+      <p>The eXp Richmond Split &amp; Cap Calculator lets you enter your own sale price, closings, and current split — then shows what you'd keep under eXp's standard U.S. model, side by side with today.</p>
+      <a href="/calculator/" class="btn">Open the Calculator</a>
+      <a href="/connect/" class="btn alt">Book a Confidential Call</a>
+    </div>
+  </div>
+</section>
+
+<section id="faq" class="band">
+  <div class="wrap">
+    <span class="eyebrow">08 · FAQ</span>
+    <h2 class="h">Questions Richmond agents ask about this comparison</h2>
+    <div class="faq" style="max-width:860px">
+      <details><summary>Is Keller Williams larger than eXp Realty?</summary>
+        <div class="ans"><p>By total U.S. agent count, both brokerages are among the largest in the country. The rankings swap back and forth and depend on how agent count is measured. For an individual agent, total company headcount matters less than the economics and support at your local market center or team.</p></div>
+      </details>
+      <details><summary>Is eXp's stock a gimmick?</summary>
+        <div class="ans"><p>EXPI trades on the Nasdaq. Awards are real public-company shares with real market price. Whether they're valuable at the moment you sell is a separate question — stock price goes up and down. Build your plan around the commission economics first, and treat equity as a long-term tailwind, not a reason to move.</p></div>
+      </details>
+      <details><summary>Will I lose my team if I leave Keller Williams?</summary>
+        <div class="ans"><p>Teams are legal and economic structures, not brokerage-owned. Your team-leader agreement with your team members is between you and them, not you and the brokerage. Most teams move together when the leader moves. Review your current team agreements and non-solicit language with counsel before deciding.</p></div>
+      </details>
+      <details><summary>Does eXp have a Virginia office?</summary>
+        <div class="ans"><p>eXp is a cloud brokerage, so the required infrastructure is cloud-based. That said, local eXp Realty-Richmond branches provide optional in-person meeting space, local leadership, mastermind groups, and team structures for agents who want them. The office is a convenience, not a requirement.</p></div>
+      </details>
+      <details><summary>Can I keep my listings if I move mid-year?</summary>
+        <div class="ans"><p>Listings belong to the brokerage of record on the listing agreement, not the agent. In practice, most listings can be re-executed under the new brokerage with the seller's consent. Any listing with a ratified contract typically stays with the original brokerage through closing. Review each agreement individually before filing the transfer.</p></div>
+      </details>
+      <details><summary>How much does it cost to move?</summary>
+        <div class="ans"><p>DPOR charges a small transfer fee. The new brokerage typically has an onboarding or sign-up fee — at eXp it's $149. Factor in a few days of administrative overlap while MLS codes update and reprint costs for signs and business cards. Nothing about the move itself should cost more than one average commission.</p></div>
+      </details>
+      <details><summary>Who should I talk to to figure out if eXp Richmond is right for me?</summary>
+        <div class="ans"><p>Dustin Olverson leads One Dream Realty Group and is Branch Owner &amp; Team Leader at eXp Realty-Richmond. A confidential call is a one-on-one conversation about your production, your current economics, and your goals — not a pitch. If eXp isn't the right fit for you, he'll tell you so.</p></div>
+      </details>
+    </div>
+
+    <div class="cta-block" style="margin-top:50px">
+      <h2>Model it. Then decide.</h2>
+      <p>Numbers first. Conversation second. Decision third. That's the right order — and it's how most of the agents on this branch arrived.</p>
+      <a href="/calculator/" class="btn">Open the Calculator</a>
+      <a href="/connect/" class="btn alt">Book a Confidential Call</a>
+    </div>
+  </div>
+</section>
+
+<div class="disclaimer">
+  <div class="wrap">
+    <p><strong>Important notes.</strong> This page is informational only and reflects standard U.S. program terms published by each brokerage. Splits, caps, fees, royalty rates, and specific market-center programs can change and vary. Verify current terms with your onboarding at whichever brokerage you're considering. Earnings from commissions, stock awards, revenue share, and profit share are performance-based and not guaranteed. Most agents at both brokerages earn income only from their own production.</p>
+    <p>exprichmond.com is an independent local recruiting and informational resource led by Dustin Olverson, Team Leader, One Dream Realty Group, which is brokered by eXp Realty. This website is not the official website of eXp Realty, LLC, Keller Williams Realty, Inc., or any corporate parent of either, and it does not speak for either brokerage's corporate office. Keller Williams and KW are trademarks of Keller Williams Realty, Inc. eXp Realty is a trademark of eXp World Holdings, Inc. Each eXp office and each KW market center is independently owned and operated.</p>
+    <p>Equal Housing Opportunity. We support the Fair Housing Act and do not discriminate in housing or recruiting conversations. Dustin Olverson, Virginia real estate salesperson license 0225239631.</p>
+  </div>
+</div>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <div class="brand">exprichmond.com</div>
+        <div class="brand-sub">Brokered by eXp Realty · Richmond, Virginia</div>
+        <p style="font-size:13.5px;opacity:.75;line-height:1.6">An independent local recruiting and informational resource for Greater Richmond agents, led by Dustin Olverson.</p>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <a href="/buy-or-sell/">Buy or Sell</a>
+        <a href="/exp-realty/">About eXp Realty</a>
+        <a href="/find-your-path/">Find Your Path</a>
+        <a href="/calculator/">Split &amp; Cap Calculator</a>
+        <a href="/about-dustin/">About Dustin</a>
+      </div>
+      <div>
+        <h4>Local Contact</h4>
+        <a href="tel:+18047201286">(804) 720-1286</a>
+        <a href="mailto:dustin@olversons.com">dustin@olversons.com</a>
+        <a href="/connect/">Confidential Inquiry</a>
+        <p style="font-size:12.5px;opacity:.7;margin-top:10px;line-height:1.5">717 N Courthouse Road, Suite 101<br>North Chesterfield, VA 23236</p>
+      </div>
+    </div>
+    <div class="fine">© 2026 exprichmond.com · Dustin Olverson, VA license 0225239631 · Equal Housing Opportunity</div>
+  </div>
+</footer>
+
+</body>
+</html>
