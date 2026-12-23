@@ -11,6 +11,41 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"eXp Realty Commission Split and Cap, Explained for Virginia Agents","author":{"@type":"Person","name":"Dustin Olverson","jobTitle":"Branch Owner & Team Leader, eXp Realty-Richmond"},"publisher":{"@type":"Organization","name":"exprichmond.com"},"datePublished":"2026-12-22","dateModified":"2026-12-22","mainEntityOfPage":{"@type":"WebPage","@id":"https://exprichmond.com/exp-commission-split-cap-virginia/"}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is the eXp Realty commission split?","acceptedAnswer":{"@type":"Answer","text":"Under eXp Realty's standard U.S. model, agents keep 80% of commission and the brokerage receives 20% until the agent pays $16,000 in company dollar during their anniversary year. After the cap, agents keep 100% of commission subject to per-transaction fees. There is no franchise royalty layer on top of the split."}},{"@type":"Question","name":"What is the eXp Realty cap?","acceptedAnswer":{"@type":"Answer","text":"The eXp Realty cap is $16,000 in company dollar per anniversary year, flat across all U.S. markets. Once an agent pays $16,000 in brokerage splits during their 12-month anniversary period, the cap is reached and the agent keeps 100% of commission on all subsequent transactions, subject to a per-transaction fee of $250 (which drops to $75 after 20 post-cap transactions)."}},{"@type":"Question","name":"How many transactions does it take to cap at eXp Realty in Virginia?","acceptedAnswer":{"@type":"Answer","text":"Capping requires paying $16,000 in company dollar, which equals $80,000 in total gross commission at the 80/20 split. At the Greater Richmond average sale price near $385,000 with a typical 2.5% commission ($9,625 per side), that's approximately 8 to 9 closed transactions per anniversary year to reach the cap."}},{"@type":"Question","name":"What are the monthly fees at eXp Realty?","acceptedAnswer":{"@type":"Answer","text":"eXp Realty's standard monthly fee is approximately $85 per month, which includes brokerage technology, eXp World access, and standard brokerage support. There is no desk fee, no franchise fee, no required marketing or signage package, and no office rent."}}]}</script>
 <style>
+.site-header-lux{background:#07101E;position:relative;padding:18px 0;border-bottom:1px solid rgba(201,164,102,0.15);overflow:visible;z-index:50}
+.site-header-lux::before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse 800px 300px at 100% 0%,rgba(201,164,102,0.09) 0%,transparent 60%),radial-gradient(ellipse 600px 200px at 0% 100%,rgba(201,164,102,0.06) 0%,transparent 60%);pointer-events:none}
+.site-header-lux::after{content:"";position:absolute;bottom:-1px;left:0;right:0;height:1px;background:linear-gradient(90deg,transparent,rgba(201,164,102,0.4),transparent)}
+.site-header-lux .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px;position:relative;z-index:2}
+.site-header-lux .brand-lux{font-family:'Fraunces',Georgia,serif;color:#F7F1E3;text-decoration:none;font-size:19px;font-weight:500;line-height:1.1;flex-shrink:0}
+.site-header-lux .brand-lux small{display:block;font-family:-apple-system,"Segoe UI",sans-serif;font-size:10.5px;color:rgba(247,241,227,0.55);text-transform:uppercase;letter-spacing:2px;margin-top:4px;font-weight:400}
+.menu-btn-lux{display:inline-flex;align-items:center;gap:12px;background:transparent;border:1px solid rgba(201,164,102,0.4);color:#F7F1E3;padding:10px 18px 10px 14px;cursor:pointer;font-family:inherit;font-size:11px;text-transform:uppercase;letter-spacing:2px;font-weight:600;border-radius:2px;transition:all .2s}
+.menu-btn-lux:hover{border-color:#C9A466;color:#C9A466}
+.menu-btn-lux .icon{display:inline-flex;flex-direction:column;gap:4px;width:16px}
+.menu-btn-lux .icon span{display:block;height:1.5px;background:currentColor;transition:all .25s}
+body.menu-open .menu-btn-lux .icon span:nth-child(1){transform:translateY(5.5px) rotate(45deg)}
+body.menu-open .menu-btn-lux .icon span:nth-child(2){opacity:0}
+body.menu-open .menu-btn-lux .icon span:nth-child(3){transform:translateY(-5.5px) rotate(-45deg)}
+body.menu-open .menu-btn-lux .label-open{display:none}
+.menu-btn-lux .label-close{display:none}
+body.menu-open .menu-btn-lux .label-close{display:inline}
+.menu-drawer-lux{position:fixed;top:0;left:0;right:0;bottom:0;background:#07101E;color:#F7F1E3;z-index:40;transform:translateY(-100%);transition:transform .4s cubic-bezier(.22,.9,.3,1);opacity:0;pointer-events:none;display:flex;flex-direction:column;overflow-y:auto}
+body.menu-open .menu-drawer-lux{transform:translateY(0);opacity:1;pointer-events:auto}
+.menu-drawer-lux::before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse 1000px 500px at 100% 0%,rgba(201,164,102,0.1) 0%,transparent 60%),radial-gradient(ellipse 800px 400px at 0% 100%,rgba(201,164,102,0.07) 0%,transparent 60%);pointer-events:none}
+.menu-drawer-lux .drawer-inner{position:relative;z-index:2;max-width:1140px;margin:0 auto;padding:120px 24px 60px;width:100%;flex:1;display:flex;flex-direction:column;gap:40px}
+.menu-drawer-lux .drawer-primary{display:grid;grid-template-columns:repeat(2,1fr);gap:4px 60px}
+@media(max-width:760px){.menu-drawer-lux .drawer-primary{grid-template-columns:1fr}}
+.menu-drawer-lux .drawer-primary a{font-family:'Fraunces',Georgia,serif;color:#F7F1E3;font-size:clamp(28px,4vw,42px);font-weight:500;text-decoration:none;padding:18px 0;border-bottom:1px solid rgba(201,164,102,0.15);transition:all .2s;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.menu-drawer-lux .drawer-primary a:hover{color:#C9A466;padding-left:14px}
+.menu-drawer-lux .drawer-primary a::after{content:"→";font-family:-apple-system,sans-serif;font-size:20px;color:rgba(201,164,102,0.4);transition:all .2s}
+.menu-drawer-lux .drawer-primary a:hover::after{color:#C9A466;transform:translateX(4px)}
+.menu-drawer-lux .drawer-cta{display:flex;flex-direction:column;gap:14px;padding-top:24px;border-top:1px solid rgba(201,164,102,0.2)}
+.menu-drawer-lux .drawer-cta a{background:#C9A466;color:#07101E;padding:18px 32px;text-align:center;font-size:12px;font-weight:700;letter-spacing:2px;text-transform:uppercase;text-decoration:none;border-radius:2px;transition:all .2s}
+.menu-drawer-lux .drawer-cta a:hover{background:#E0C089}
+.menu-drawer-lux .drawer-cta .contact{background:transparent;color:rgba(247,241,227,0.7);border:1px solid rgba(201,164,102,0.3);font-size:11px;letter-spacing:1.5px}
+.menu-drawer-lux .drawer-cta .contact:hover{border-color:#C9A466;color:#C9A466}
+.menu-drawer-lux .drawer-footer{display:flex;flex-direction:column;gap:6px;font-size:12.5px;color:rgba(247,241,227,0.5);padding-top:24px;border-top:1px solid rgba(201,164,102,0.1)}
+.menu-drawer-lux .drawer-footer a{color:rgba(247,241,227,0.5);text-decoration:none}
+.menu-drawer-lux .drawer-footer a:hover{color:#C9A466}
+
 .site-header-lux{background:var(--obsidian,#07101E);border-bottom:1px solid rgba(201,164,102,0.15);padding:18px 0}
 .site-header-lux .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap}
 .site-header-lux .brand-lux{font-family:'Fraunces',Georgia,serif;color:#F7F1E3;text-decoration:none;font-size:18px;font-weight:500;letter-spacing:-0.2px;line-height:1.1;flex-shrink:0}
@@ -57,9 +92,23 @@ body{font-family:'Inter',-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,A
 <header class="site-header-lux">
 <div class="wrap">
 <a href="/" class="brand-lux">exprichmond.com<small>Greater Richmond, Virginia</small></a>
-<nav aria-label="Primary"><a href="/buy-or-sell/">Buy or Sell</a><a href="/exp-realty/">eXp Realty</a><a href="/find-your-path/">Find Your Path</a><a href="/calculator/">Calculator</a><a href="/about-dustin/">About Dustin</a><a href="/guides/" class="active">Guides</a><a href="/videos/">Videos</a><a href="/connect/" class="cta-nav">Confidential Call</a></nav>
+<button class="menu-btn-lux" type="button" aria-label="Open menu" aria-controls="menuDrawer" aria-expanded="false" onclick="var b=document.body;var o=b.classList.toggle('menu-open');this.setAttribute('aria-expanded',o);document.getElementById('menuDrawer').setAttribute('aria-hidden',!o);"><span class="icon"><span></span><span></span><span></span></span><span class="label-open">Menu</span><span class="label-close">Close</span></button>
 </div>
 </header>
+<div class="menu-drawer-lux" id="menuDrawer" role="dialog" aria-label="Site menu" aria-hidden="true">
+<div class="drawer-inner">
+<nav class="drawer-primary" aria-label="Primary"><a href="/">Home</a><a href="/find-your-path/">For Agents</a><a href="/calculator/">Calculator</a><a href="/guides/">Guides</a><a href="/buy-or-sell/">Buy or Sell</a><a href="/about-dustin/">About Dustin</a><a href="/videos/">Videos</a><a href="/gallery/">Gallery</a></nav>
+<div class="drawer-cta">
+<a href="/connect/">Book a Confidential Call</a>
+<a href="tel:+18047201286" class="contact">Call (804) 720-1286</a>
+</div>
+<div class="drawer-footer">
+<p>exprichmond.com · Brokered by eXp Realty</p>
+<p>717 N Courthouse Road, Suite 101, North Chesterfield, VA 23236</p>
+<p><a href="mailto:dustin@olversons.com">dustin@olversons.com</a> · Dustin Olverson, VA license 0225239631</p>
+</div>
+</div>
+</div>
 <div class="breadcrumb"><div class="wrap"><a href="/">Home</a> › <a href="/exp-realty/">About eXp</a> › <span>Commission Split &amp; Cap Explained</span></div></div>
 
 <section class="hero-lux">

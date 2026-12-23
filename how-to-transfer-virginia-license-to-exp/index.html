@@ -11,6 +11,41 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"HowTo","name":"How to Transfer Your Virginia Real Estate License to eXp Realty","description":"Three-stage process for Virginia real estate agents transferring their DPOR license to eXp Realty","totalTime":"P7D","step":[{"@type":"HowToStep","name":"Decide privately","text":"A confidential conversation with Dustin Olverson about your production, current economics, and goals. Review the eXp standard U.S. model against your numbers."},{"@type":"HowToStep","name":"File the DPOR transfer","text":"Complete the eXp application and the DPOR transfer request. The new broker authorizes the affiliation through DPOR Online Services. The transfer is effective on authorization."},{"@type":"HowToStep","name":"Finish onboarding","text":"eXp enterprise setup, MLS office code reassignment, signs and business cards reprinted, and your calendar through the branch Welcome Day."}]}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How long does it take to transfer a Virginia real estate license to eXp Realty?","acceptedAnswer":{"@type":"Answer","text":"Roughly 3 to 7 business days end-to-end once you decide to move. Day 1: eXp application submitted. Day 2: DPOR transfer filed and authorized by the new broker. Days 3-4: MLS office code reassigned, eXp systems live. Day 5: notify current broker, re-execute active listings. Day 7: branch welcome and local onboarding complete."}},{"@type":"Question","name":"Do I have to tell my current broker before I file the DPOR transfer?","acceptedAnswer":{"@type":"Answer","text":"Most independent contractor agreements require notice - read yours. In practice, most agents file the DPOR transfer first (which is effective on broker authorization, often same-day), then notify their current broker the same day or the next morning. The notification is a courtesy and a contractual step - it is not what triggers the transfer."}},{"@type":"Question","name":"What happens to my active listings when I transfer brokerages?","acceptedAnswer":{"@type":"Answer","text":"Active listings stay with your current brokerage unless the seller agrees to re-execute under the new brokerage. In practice, most sellers sign the re-execution when it's explained - they want you as their agent, and the brokerage name is secondary. Any ratified contract completes under the current brokerage regardless."}},{"@type":"Question","name":"How much does it cost to transfer to eXp Realty?","acceptedAnswer":{"@type":"Answer","text":"The eXp onboarding fee is $149 (one-time). DPOR charges a nominal transfer fee (approximately $30). First month's eXp tech fee is approximately $85. Budget additional costs for sign reprints and business cards. No franchise fees, no desk fees, no required signage packages at eXp."}}]}</script>
 <style>
+.site-header-lux{background:#07101E;position:relative;padding:18px 0;border-bottom:1px solid rgba(201,164,102,0.15);overflow:visible;z-index:50}
+.site-header-lux::before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse 800px 300px at 100% 0%,rgba(201,164,102,0.09) 0%,transparent 60%),radial-gradient(ellipse 600px 200px at 0% 100%,rgba(201,164,102,0.06) 0%,transparent 60%);pointer-events:none}
+.site-header-lux::after{content:"";position:absolute;bottom:-1px;left:0;right:0;height:1px;background:linear-gradient(90deg,transparent,rgba(201,164,102,0.4),transparent)}
+.site-header-lux .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px;position:relative;z-index:2}
+.site-header-lux .brand-lux{font-family:'Fraunces',Georgia,serif;color:#F7F1E3;text-decoration:none;font-size:19px;font-weight:500;line-height:1.1;flex-shrink:0}
+.site-header-lux .brand-lux small{display:block;font-family:-apple-system,"Segoe UI",sans-serif;font-size:10.5px;color:rgba(247,241,227,0.55);text-transform:uppercase;letter-spacing:2px;margin-top:4px;font-weight:400}
+.menu-btn-lux{display:inline-flex;align-items:center;gap:12px;background:transparent;border:1px solid rgba(201,164,102,0.4);color:#F7F1E3;padding:10px 18px 10px 14px;cursor:pointer;font-family:inherit;font-size:11px;text-transform:uppercase;letter-spacing:2px;font-weight:600;border-radius:2px;transition:all .2s}
+.menu-btn-lux:hover{border-color:#C9A466;color:#C9A466}
+.menu-btn-lux .icon{display:inline-flex;flex-direction:column;gap:4px;width:16px}
+.menu-btn-lux .icon span{display:block;height:1.5px;background:currentColor;transition:all .25s}
+body.menu-open .menu-btn-lux .icon span:nth-child(1){transform:translateY(5.5px) rotate(45deg)}
+body.menu-open .menu-btn-lux .icon span:nth-child(2){opacity:0}
+body.menu-open .menu-btn-lux .icon span:nth-child(3){transform:translateY(-5.5px) rotate(-45deg)}
+body.menu-open .menu-btn-lux .label-open{display:none}
+.menu-btn-lux .label-close{display:none}
+body.menu-open .menu-btn-lux .label-close{display:inline}
+.menu-drawer-lux{position:fixed;top:0;left:0;right:0;bottom:0;background:#07101E;color:#F7F1E3;z-index:40;transform:translateY(-100%);transition:transform .4s cubic-bezier(.22,.9,.3,1);opacity:0;pointer-events:none;display:flex;flex-direction:column;overflow-y:auto}
+body.menu-open .menu-drawer-lux{transform:translateY(0);opacity:1;pointer-events:auto}
+.menu-drawer-lux::before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse 1000px 500px at 100% 0%,rgba(201,164,102,0.1) 0%,transparent 60%),radial-gradient(ellipse 800px 400px at 0% 100%,rgba(201,164,102,0.07) 0%,transparent 60%);pointer-events:none}
+.menu-drawer-lux .drawer-inner{position:relative;z-index:2;max-width:1140px;margin:0 auto;padding:120px 24px 60px;width:100%;flex:1;display:flex;flex-direction:column;gap:40px}
+.menu-drawer-lux .drawer-primary{display:grid;grid-template-columns:repeat(2,1fr);gap:4px 60px}
+@media(max-width:760px){.menu-drawer-lux .drawer-primary{grid-template-columns:1fr}}
+.menu-drawer-lux .drawer-primary a{font-family:'Fraunces',Georgia,serif;color:#F7F1E3;font-size:clamp(28px,4vw,42px);font-weight:500;text-decoration:none;padding:18px 0;border-bottom:1px solid rgba(201,164,102,0.15);transition:all .2s;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.menu-drawer-lux .drawer-primary a:hover{color:#C9A466;padding-left:14px}
+.menu-drawer-lux .drawer-primary a::after{content:"→";font-family:-apple-system,sans-serif;font-size:20px;color:rgba(201,164,102,0.4);transition:all .2s}
+.menu-drawer-lux .drawer-primary a:hover::after{color:#C9A466;transform:translateX(4px)}
+.menu-drawer-lux .drawer-cta{display:flex;flex-direction:column;gap:14px;padding-top:24px;border-top:1px solid rgba(201,164,102,0.2)}
+.menu-drawer-lux .drawer-cta a{background:#C9A466;color:#07101E;padding:18px 32px;text-align:center;font-size:12px;font-weight:700;letter-spacing:2px;text-transform:uppercase;text-decoration:none;border-radius:2px;transition:all .2s}
+.menu-drawer-lux .drawer-cta a:hover{background:#E0C089}
+.menu-drawer-lux .drawer-cta .contact{background:transparent;color:rgba(247,241,227,0.7);border:1px solid rgba(201,164,102,0.3);font-size:11px;letter-spacing:1.5px}
+.menu-drawer-lux .drawer-cta .contact:hover{border-color:#C9A466;color:#C9A466}
+.menu-drawer-lux .drawer-footer{display:flex;flex-direction:column;gap:6px;font-size:12.5px;color:rgba(247,241,227,0.5);padding-top:24px;border-top:1px solid rgba(201,164,102,0.1)}
+.menu-drawer-lux .drawer-footer a{color:rgba(247,241,227,0.5);text-decoration:none}
+.menu-drawer-lux .drawer-footer a:hover{color:#C9A466}
+
 .site-header-lux{background:var(--obsidian,#07101E);border-bottom:1px solid rgba(201,164,102,0.15);padding:18px 0}
 .site-header-lux .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap}
 .site-header-lux .brand-lux{font-family:'Fraunces',Georgia,serif;color:#F7F1E3;text-decoration:none;font-size:18px;font-weight:500;letter-spacing:-0.2px;line-height:1.1;flex-shrink:0}
@@ -57,9 +92,23 @@ body{font-family:'Inter',-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,A
 <header class="site-header-lux">
 <div class="wrap">
 <a href="/" class="brand-lux">exprichmond.com<small>Greater Richmond, Virginia</small></a>
-<nav aria-label="Primary"><a href="/buy-or-sell/">Buy or Sell</a><a href="/exp-realty/">eXp Realty</a><a href="/find-your-path/">Find Your Path</a><a href="/calculator/">Calculator</a><a href="/about-dustin/">About Dustin</a><a href="/guides/" class="active">Guides</a><a href="/videos/">Videos</a><a href="/connect/" class="cta-nav">Confidential Call</a></nav>
+<button class="menu-btn-lux" type="button" aria-label="Open menu" aria-controls="menuDrawer" aria-expanded="false" onclick="var b=document.body;var o=b.classList.toggle('menu-open');this.setAttribute('aria-expanded',o);document.getElementById('menuDrawer').setAttribute('aria-hidden',!o);"><span class="icon"><span></span><span></span><span></span></span><span class="label-open">Menu</span><span class="label-close">Close</span></button>
 </div>
 </header>
+<div class="menu-drawer-lux" id="menuDrawer" role="dialog" aria-label="Site menu" aria-hidden="true">
+<div class="drawer-inner">
+<nav class="drawer-primary" aria-label="Primary"><a href="/">Home</a><a href="/find-your-path/">For Agents</a><a href="/calculator/">Calculator</a><a href="/guides/">Guides</a><a href="/buy-or-sell/">Buy or Sell</a><a href="/about-dustin/">About Dustin</a><a href="/videos/">Videos</a><a href="/gallery/">Gallery</a></nav>
+<div class="drawer-cta">
+<a href="/connect/">Book a Confidential Call</a>
+<a href="tel:+18047201286" class="contact">Call (804) 720-1286</a>
+</div>
+<div class="drawer-footer">
+<p>exprichmond.com · Brokered by eXp Realty</p>
+<p>717 N Courthouse Road, Suite 101, North Chesterfield, VA 23236</p>
+<p><a href="mailto:dustin@olversons.com">dustin@olversons.com</a> · Dustin Olverson, VA license 0225239631</p>
+</div>
+</div>
+</div>
 <div class="breadcrumb"><div class="wrap"><a href="/">Home</a> › <a href="/find-your-path/">Transitioning Agents</a> › <span>Transfer VA License to eXp</span></div></div>
 <figure class="hero-image-lux"><img src="/images/landing/hero-license-transfer.webp" alt="How to transfer your Virginia real estate license to eXp Realty — a step-by-step DPOR guide" loading="eager" fetchpriority="high"></figure>
 <section class="hero-lux">
