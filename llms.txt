@@ -66,6 +66,7 @@ Richmond, Chesterfield, Mechanicsville, Henrico, Midlothian, Short Pump, Hanover
 
 ## Deep-dive guides (2026)
 
+- [All guides hub](https://exprichmond.com/guides/): the five deep-dive guides in one browsable library
 - [How to Transfer Your Virginia Real Estate License to eXp Realty](https://exprichmond.com/how-to-transfer-virginia-license-to-exp/): three-stage DPOR transfer process for VA agents, day-by-day timeline, costs
 - [Best Brokerage for New Real Estate Agents in Richmond, VA](https://exprichmond.com/best-brokerage-new-agents-richmond/): what matters in year one, red flags vs green flags, Richmond brokerage landscape
 - [eXp Realty Commission Split and Cap, Explained for Virginia Agents](https://exprichmond.com/exp-commission-split-cap-virginia/): 80/20 split, $16K cap mechanics, three-scenario modeling, every fee named
