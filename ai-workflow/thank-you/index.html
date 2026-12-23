@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Your AI Workflow Guide | Dustin Olverson | exprichmond.com</title>
+<meta name="description" content="The full guide: how Dustin Olverson uses Grok, Claude, Gemini and Jetpost to run a Richmond real estate business, plus the exact way any agent can build their own version.">
+<meta name="robots" content="noindex, follow">
+<link rel="canonical" href="https://exprichmond.com/ai-workflow/thank-you/">
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,400;0,500;0,600;0,700;1,500&display=swap');
+:root{--obsidian:#07101E;--obsidian-soft:#0B1933;--ivory:#F7F1E3;--champagne:#C9A466;--champagne-light:#E0C089;--champagne-deep:#8A6B2F;--ink:#1a1f2b;--muted:#5b6474;--line:rgba(201,164,102,0.15)}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;color:var(--ivory);line-height:1.7;background:var(--obsidian)}
+.wrap{max-width:860px;margin:0 auto;padding:0 24px}
+.wrap-wide{max-width:1140px;margin:0 auto;padding:0 24px}
+h1,h2,h3,h4,.serif{font-family:'Fraunces',Georgia,serif;font-weight:500;letter-spacing:-0.3px}
+/* Header */
+.site-header-lux{background:#07101E;position:relative;padding:18px 0;border-bottom:1px solid rgba(201,164,102,0.15);overflow:visible;z-index:50}
+.site-header-lux::after{content:"";position:absolute;bottom:-1px;left:0;right:0;height:1px;background:linear-gradient(90deg,transparent,rgba(201,164,102,0.4),transparent)}
+.site-header-lux .wrap-wide{display:flex;align-items:center;justify-content:space-between;gap:20px}
+.site-header-lux .brand-lux{font-family:'Fraunces',Georgia,serif;color:#F7F1E3;text-decoration:none;font-size:19px;font-weight:500;line-height:1.1}
+.site-header-lux .brand-lux small{display:block;font-family:-apple-system,"Segoe UI",sans-serif;font-size:10.5px;color:rgba(247,241,227,0.55);text-transform:uppercase;letter-spacing:2px;margin-top:4px}
+.menu-btn-lux{display:inline-flex;align-items:center;gap:12px;background:transparent;border:1px solid rgba(201,164,102,0.4);color:#F7F1E3;padding:10px 18px 10px 14px;cursor:pointer;font-family:inherit;font-size:11px;text-transform:uppercase;letter-spacing:2px;font-weight:600;border-radius:2px}
+.menu-btn-lux:hover{border-color:#C9A466;color:#C9A466}
+.menu-btn-lux .icon{display:inline-flex;flex-direction:column;gap:4px;width:16px}
+.menu-btn-lux .icon span{display:block;height:1.5px;background:currentColor;transition:all .25s}
+body.menu-open .menu-btn-lux .icon span:nth-child(1){transform:translateY(5.5px) rotate(45deg)}
+body.menu-open .menu-btn-lux .icon span:nth-child(2){opacity:0}
+body.menu-open .menu-btn-lux .icon span:nth-child(3){transform:translateY(-5.5px) rotate(-45deg)}
+body.menu-open .menu-btn-lux .label-open{display:none}
+.menu-btn-lux .label-close{display:none}
+body.menu-open .menu-btn-lux .label-close{display:inline}
+.menu-drawer-lux{position:fixed;top:0;left:0;right:0;bottom:0;background:#07101E;color:#F7F1E3;z-index:40;transform:translateY(-100%);transition:transform .4s cubic-bezier(.22,.9,.3,1);opacity:0;pointer-events:none;overflow-y:auto}
+body.menu-open .menu-drawer-lux{transform:translateY(0);opacity:1;pointer-events:auto}
+.menu-drawer-lux .drawer-inner{max-width:1140px;margin:0 auto;padding:120px 24px 60px;display:flex;flex-direction:column;gap:40px}
+.menu-drawer-lux .drawer-primary{display:grid;grid-template-columns:repeat(2,1fr);gap:4px 60px}
+@media(max-width:760px){.menu-drawer-lux .drawer-primary{grid-template-columns:1fr}}
+.menu-drawer-lux .drawer-primary a{font-family:'Fraunces',Georgia,serif;color:#F7F1E3;font-size:clamp(28px,4vw,42px);font-weight:500;text-decoration:none;padding:18px 0;border-bottom:1px solid rgba(201,164,102,0.15);display:flex;justify-content:space-between}
+.menu-drawer-lux .drawer-primary a:hover{color:#C9A466}
+.menu-drawer-lux .drawer-primary a::after{content:"→";color:rgba(201,164,102,0.4)}
+.menu-drawer-lux .drawer-cta a{background:#C9A466;color:#07101E;padding:18px 32px;text-align:center;display:block;font-size:12px;font-weight:700;letter-spacing:2px;text-transform:uppercase;text-decoration:none;border-radius:2px;margin-bottom:14px}
+.menu-drawer-lux .drawer-cta a.contact{background:transparent;color:rgba(247,241,227,0.7);border:1px solid rgba(201,164,102,0.3)}
+/* Welcome banner */
+.welcome{background:linear-gradient(180deg,rgba(201,164,102,0.12) 0%,var(--obsidian) 100%);padding:64px 0 48px;text-align:center;border-bottom:1px solid var(--line);position:relative;overflow:hidden}
+.welcome::before{content:"";position:absolute;top:-80px;right:-80px;width:360px;height:360px;background:radial-gradient(circle,rgba(201,164,102,0.15) 0%,transparent 65%);border-radius:50%;pointer-events:none}
+.welcome::after{content:"";position:absolute;top:-80px;left:-80px;width:360px;height:360px;background:radial-gradient(circle,rgba(201,164,102,0.1) 0%,transparent 65%);border-radius:50%;pointer-events:none}
+.welcome .wrap{position:relative;z-index:1}
+.welcome .checkmark{width:64px;height:64px;background:var(--champagne);border-radius:50%;display:inline-flex;align-items:center;justify-content:center;margin-bottom:22px;color:var(--obsidian);font-size:28px;font-weight:700}
+.welcome .eyebrow{color:var(--champagne);font-size:11px;letter-spacing:3px;text-transform:uppercase;font-weight:700;margin-bottom:14px;display:block}
+.welcome h1{font-size:clamp(32px,5vw,52px);color:var(--ivory);margin:0 0 14px 0;line-height:1.1}
+.welcome h1 em{color:var(--champagne-light);font-style:italic}
+.welcome p{color:rgba(247,241,227,0.75);font-size:18px;max-width:640px;margin:0 auto 24px auto}
+.welcome .note{color:rgba(247,241,227,0.5);font-size:13px;letter-spacing:0.5px}
+/* Diagram */
+.diagram-section{padding:48px 0;background:var(--obsidian-soft)}
+.diagram-section img{display:block;width:100%;max-width:1200px;height:auto;margin:0 auto;border:1px solid rgba(201,164,102,0.2);border-radius:4px}
+/* Content sections */
+.guide-content{padding:72px 0}
+.guide-content section{margin-bottom:72px}
+.guide-content .section-eyebrow{color:var(--champagne);font-size:11px;letter-spacing:3px;text-transform:uppercase;font-weight:700;margin-bottom:12px;display:block}
+.guide-content h2{font-size:clamp(28px,3.5vw,40px);color:var(--ivory);line-height:1.15;margin:0 0 22px 0}
+.guide-content h3{font-size:22px;color:var(--champagne-light);margin:28px 0 12px 0}
+.guide-content h4{font-size:15px;color:var(--ivory);margin:18px 0 8px 0;text-transform:uppercase;letter-spacing:1.5px;font-weight:600;font-family:-apple-system,sans-serif}
+.guide-content p{font-size:16px;color:rgba(247,241,227,0.8);margin-bottom:16px}
+.guide-content p strong{color:var(--ivory)}
+.guide-content ul,.guide-content ol{margin:0 0 18px 24px}
+.guide-content li{font-size:16px;color:rgba(247,241,227,0.8);margin-bottom:8px;padding-left:4px}
+.guide-content li::marker{color:var(--champagne)}
+.guide-content a{color:var(--champagne);text-decoration:underline;text-decoration-color:rgba(201,164,102,0.4);text-underline-offset:3px}
+.guide-content a:hover{color:var(--champagne-light);text-decoration-color:var(--champagne-light)}
+/* Model card */
+.model-card{background:rgba(255,255,255,0.025);border:1px solid rgba(201,164,102,0.2);border-left:3px solid var(--champagne);border-radius:4px;padding:32px 36px;margin:28px 0}
+.model-card .model-head{display:flex;align-items:baseline;justify-content:space-between;flex-wrap:wrap;gap:14px;margin-bottom:18px;border-bottom:1px solid rgba(201,164,102,0.2);padding-bottom:16px}
+.model-card .model-head h3{color:var(--ivory);font-size:28px;margin:0}
+.model-card .model-head .badge{color:var(--champagne);font-size:11px;letter-spacing:2px;text-transform:uppercase;font-weight:700}
+.model-card .block{margin-top:20px}
+.model-card .block h4{color:var(--champagne);margin-top:0;font-size:12px;letter-spacing:2px}
+.model-card .block p,.model-card .block ul{margin-bottom:0}
+/* Pullquote */
+.pullquote{border-left:3px solid var(--champagne);background:rgba(201,164,102,0.05);padding:22px 28px;margin:28px 0;font-family:'Fraunces',Georgia,serif;font-size:19px;font-style:italic;color:var(--ivory);line-height:1.5;border-radius:0 4px 4px 0}
+.pullquote footer{font-family:-apple-system,sans-serif;font-style:normal;font-size:13px;color:rgba(247,241,227,0.55);margin-top:10px;letter-spacing:1px;text-transform:uppercase;font-weight:600}
+/* Cost grid */
+.cost-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:24px 0}
+@media(max-width:760px){.cost-grid{grid-template-columns:1fr}}
+.cost-card{background:rgba(255,255,255,0.03);border:1px solid rgba(201,164,102,0.2);padding:24px;border-radius:4px}
+.cost-card .tier{color:var(--champagne);font-size:11px;letter-spacing:2px;text-transform:uppercase;font-weight:700;margin-bottom:8px}
+.cost-card .price{font-family:'Fraunces',Georgia,serif;font-size:32px;color:var(--ivory);line-height:1;margin-bottom:6px}
+.cost-card .price small{font-size:14px;color:rgba(247,241,227,0.5);font-family:-apple-system,sans-serif}
+.cost-card .desc{font-size:14px;color:rgba(247,241,227,0.65);margin-top:10px;line-height:1.5}
+/* Prompt block */
+.prompt-block{background:#030a17;border:1px solid rgba(201,164,102,0.25);border-radius:4px;padding:22px 26px;margin:18px 0;font-family:'SF Mono','Consolas',Monaco,monospace;font-size:13.5px;color:rgba(247,241,227,0.85);line-height:1.6;white-space:pre-wrap}
+.prompt-block .label{color:var(--champagne);font-family:-apple-system,sans-serif;font-size:10.5px;letter-spacing:2px;text-transform:uppercase;font-weight:700;margin-bottom:12px;display:block}
+/* CTA block */
+.cta-block{background:var(--obsidian-soft);border:1px solid rgba(201,164,102,0.3);border-radius:6px;padding:48px 36px;margin:48px 0;text-align:center;position:relative;overflow:hidden}
+.cta-block::before{content:"";position:absolute;top:-80px;right:-80px;width:320px;height:320px;background:radial-gradient(circle,rgba(201,164,102,0.12) 0%,transparent 65%);border-radius:50%}
+.cta-block h3{font-size:28px;color:var(--ivory);margin:0 0 12px 0;position:relative}
+.cta-block p{color:rgba(247,241,227,0.72);max-width:520px;margin:0 auto 24px auto;font-size:16px;position:relative}
+.cta-block .btn{display:inline-block;background:var(--champagne);color:var(--obsidian);padding:16px 32px;font-size:12px;font-weight:700;letter-spacing:2px;text-transform:uppercase;text-decoration:none;border-radius:2px;position:relative}
+.cta-block .btn:hover{background:var(--champagne-light)}
+.cta-block .btn.ghost{background:transparent;color:var(--ivory);border:1px solid rgba(201,164,102,0.4);margin-left:10px}
+.cta-block .btn.ghost:hover{border-color:var(--champagne);color:var(--champagne)}
+/* Share row */
+.share-row{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:24px}
+.share-row a{color:rgba(247,241,227,0.6);border:1px solid rgba(201,164,102,0.3);padding:10px 20px;border-radius:2px;font-size:11px;letter-spacing:1.5px;text-transform:uppercase;text-decoration:none;font-weight:600}
+.share-row a:hover{color:var(--champagne);border-color:var(--champagne)}
+footer.site-footer{background:var(--obsidian);color:rgba(247,241,227,0.55);padding:36px 0 24px;border-top:1px solid rgba(201,164,102,0.15);font-size:12.5px;line-height:1.6;text-align:center}
+footer.site-footer a{color:var(--champagne);text-decoration:none}
+/* TOC */
+.toc{background:rgba(255,255,255,0.03);border:1px solid rgba(201,164,102,0.2);padding:28px;border-radius:4px;margin-bottom:48px}
+.toc h3{color:var(--champagne);font-size:11px;letter-spacing:2.5px;text-transform:uppercase;font-weight:700;margin:0 0 16px 0;font-family:-apple-system,sans-serif}
+.toc ol{margin:0;padding-left:20px;color:var(--ivory)}
+.toc ol li{font-family:'Fraunces',Georgia,serif;font-size:16.5px;margin-bottom:6px}
+.toc ol li a{color:var(--ivory);text-decoration:none}
+.toc ol li a:hover{color:var(--champagne)}
+</style>
+</head>
+<body>
+
+<header class="site-header-lux">
+<div class="wrap-wide">
+<a href="/" class="brand-lux">exprichmond.com<small>Greater Richmond, Virginia</small></a>
+<button class="menu-btn-lux" type="button" aria-label="Open menu" aria-expanded="false" onclick="var b=document.body;var o=b.classList.toggle('menu-open');this.setAttribute('aria-expanded',o);document.getElementById('menuDrawer').setAttribute('aria-hidden',!o);"><span class="icon"><span></span><span></span><span></span></span><span class="label-open">Menu</span><span class="label-close">Close</span></button>
+</div>
+</header>
+
+<div class="menu-drawer-lux" id="menuDrawer" role="dialog" aria-hidden="true">
+<div class="drawer-inner">
+<nav class="drawer-primary">
+<a href="/">Home</a>
+<a href="/find-your-path/">For Agents</a>
+<a href="/calculator/">Calculator</a>
+<a href="/guides/">Guides</a>
+<a href="/buy-or-sell/">Buy or Sell</a>
+<a href="/about-dustin/">About Dustin</a>
+<a href="/videos/">Videos</a>
+<a href="/gallery/">Gallery</a>
+</nav>
+<div class="drawer-cta">
+<a href="/connect/">Book a Confidential Call</a>
+<a href="tel:+18047201286" class="contact">Call (804) 720-1286</a>
+</div>
+</div>
+</div>
+
+<section class="welcome">
+<div class="wrap">
+<div class="checkmark">&#10003;</div>
+<span class="eyebrow">You're In</span>
+<h1>Here's the full <em>AI stack</em> guide.</h1>
+<p>The guide is also on its way to your inbox. Bookmark this page &mdash; everything lives here, and I'll add new sections as my own stack evolves.</p>
+<p class="note">Takes about 22 minutes to read. Skip around freely.</p>
+</div>
+</section>
+
+<section class="diagram-section">
+<div class="wrap-wide">
+<img src="/images/landing/ai-workflow-diagram.webp" alt="The multi-LLM workflow: Grok captures live context, Claude handles reasoning and structure, Gemini produces final output. Designed by Dustin Olverson.">
+</div>
+</section>
+
+<div class="guide-content">
+<div class="wrap">
+
+<div class="toc">
+<h3>What's in this guide</h3>
+<ol>
+<li><a href="#why">Why use three AIs instead of one</a></li>
+<li><a href="#grok">Grok &mdash; the market intel layer</a></li>
+<li><a href="#claude">Claude &mdash; the thinking and writing layer</a></li>
+<li><a href="#gemini">Gemini &mdash; the output and multimodal layer</a></li>
+<li><a href="#jetpost">Jetpost &mdash; the inbox that ties it together</a></li>
+<li><a href="#bridges">How the bridges work</a></li>
+<li><a href="#paths">Three paths to build this yourself</a></li>
+<li><a href="#cost">What it costs to run</a></li>
+<li><a href="#prompts">The exact prompts I use</a></li>
+<li><a href="#start">How to start this week</a></li>
+</ol>
+</div>
+
+<section id="why">
+<span class="section-eyebrow">01 &middot; Foundation</span>
+<h2>Why three AIs instead of one</h2>
+<p>Every AI model has a different personality. Grok lives on X and sees real-time conversation. Claude thinks slowly and writes well. Gemini is tied into Google and handles images and multimodal work better than either. Using just one is like hiring one employee to do three jobs they're each only okay at.</p>
+<p>When you chain them, each one picks up where the last stopped. Grok finds <strong>what just happened</strong>. Claude makes sense of it, writes the reply, drafts the follow-up. Gemini turns it into the final artifact &mdash; a listing graphic, a social post, a polished one-pager.</p>
+<div class="pullquote">"The reason I can run a 15-agent team, three development projects, a title company, and a YouTube channel out of one office is that my AI stack does the work three full-time employees used to do. It's not magic &mdash; it's just the right model doing the right job."<footer>&mdash; Dustin Olverson</footer></div>
+</section>
+
+<section id="grok">
+<span class="section-eyebrow">02 &middot; Stage 1</span>
+<h2>Grok &mdash; the market intel layer</h2>
+<p>Grok is xAI's model. Its unfair advantage: it has real-time access to X (formerly Twitter). While Claude and ChatGPT might know things up to a cutoff date months ago, Grok sees what people are saying right now about interest rates, local market shifts, builder sentiment, buyer psychology, celebrity moves into your city, everything.</p>
+
+<div class="model-card">
+<div class="model-head"><h3>Grok</h3><span class="badge">Live context &middot; xAI</span></div>
+
+<div class="block">
+<h4>What it's best at</h4>
+<ul>
+<li>Real-time sentiment on any topic (what buyers, sellers, and agents are saying today)</li>
+<li>Breaking news that affects your market before mainstream coverage</li>
+<li>Competitor and influencer moves &mdash; who's posting what</li>
+<li>Pulling threads of commentary to spot trends early</li>
+</ul>
+</div>
+
+<div class="block">
+<h4>How I use it in my real estate business</h4>
+<ul>
+<li><strong>Market intel for listing appointments.</strong> Before I present to a seller, I ask Grok what's being said about their neighborhood on X in the last 30 days. I walk in already knowing the chatter.</li>
+<li><strong>Agent recruiting conversations.</strong> I ask Grok what agents in Virginia are complaining about this month. That's my opening line in a recruiting call.</li>
+<li><strong>Content ideas that are already trending.</strong> I ask Grok "what's getting traction about the Richmond housing market this week?" and build short-form content around what's already in motion.</li>
+<li><strong>Checking a counterparty.</strong> Before a big deal, I ask Grok what the other side has been posting publicly.</li>
+</ul>
+</div>
+
+<div class="block">
+<h4>How any agent can use it</h4>
+<ul>
+<li>Monday morning: "Grok, what's being said about mortgage rates and buyer sentiment this week?" Use the answer in your sphere emails.</li>
+<li>Before writing a social post: "Grok, what Richmond real estate topic is getting the most engagement on X right now?" Post into the current wave.</li>
+<li>Before a buyer tour in a neighborhood you don't know cold: "Grok, what are current and recent residents of [neighborhood] saying about living there?"</li>
+</ul>
+</div>
+</div>
+</section>
+
+<section id="claude">
+<span class="section-eyebrow">03 &middot; Stage 2</span>
+<h2>Claude &mdash; the thinking and writing layer</h2>
+<p>Claude is Anthropic's model. Its unfair advantage: it writes like a human who actually thought about the problem. Claude is slower than the other two, but it's the one I trust with contracts, scripts, and anything that needs reasoning instead of just generation.</p>
+
+<div class="model-card">
+<div class="model-head"><h3>Claude</h3><span class="badge">Reasoning &amp; writing &middot; Anthropic</span></div>
+
+<div class="block">
+<h4>What it's best at</h4>
+<ul>
+<li>Long-form writing that reads like a human (listing descriptions, cover letters, emails)</li>
+<li>Complex reasoning across documents (reading an entire purchase agreement and flagging issues)</li>
+<li>Nuance and pushback &mdash; it'll tell you when your plan has holes</li>
+<li>Pulling threads together from multiple sources into one coherent view</li>
+</ul>
+</div>
+
+<div class="block">
+<h4>How I use it in my real estate business</h4>
+<ul>
+<li><strong>Listing descriptions.</strong> I paste in the MLS inputs and ask for a listing description in my voice. Claude nails the warmth without crossing into cheesy.</li>
+<li><strong>Buyer and seller follow-up.</strong> I paste the entire email thread, tell Claude where I want the conversation to go next, and get a draft reply that sounds like me. I have a personal voice file loaded so it doesn't sound like a corporate AI.</li>
+<li><strong>Contract review.</strong> I upload a ratified purchase agreement and ask Claude to flag any term that's unusual or skewed against my client. It catches things I'd miss at 10pm after a long day.</li>
+<li><strong>Agent recruiting.</strong> Writing custom DMs to the 50 agents on my monthly call list. Each one gets a personalized note based on their recent production that I'd never have time to write by hand.</li>
+<li><strong>The entire eXp Richmond website.</strong> Including this page. Every landing page I run is drafted by Claude first, then edited.</li>
+</ul>
+</div>
+
+<div class="block">
+<h4>How any agent can use it</h4>
+<ul>
+<li>Open a Claude Project. Upload your 5 best past listing descriptions, 5 of your best emails, your bio, and your value prop. Everything you ask inside that Project will sound like you.</li>
+<li>Paste any back-and-forth email thread and ask: "What should my next reply be? Keep my voice. The outcome I want is [X]." Edit lightly, send.</li>
+<li>Before a counter-offer, paste the current offer and your constraints. Claude will draft counter-offer language with reasoning.</li>
+<li>Write every piece of marketing copy from a short brief, then edit. 30 minutes becomes 5.</li>
+</ul>
+</div>
+</div>
+</section>
+
+<section id="gemini">
+<span class="section-eyebrow">04 &middot; Stage 3</span>
+<h2>Gemini &mdash; the output and multimodal layer</h2>
+<p>Gemini is Google's model. Its unfair advantage: it lives inside the Google ecosystem (Docs, Sheets, Gmail, Drive, YouTube) and its multimodal generation is a step ahead on images and data-heavy outputs. When Claude has finished the thinking, Gemini turns that into the thing you actually ship.</p>
+
+<div class="model-card">
+<div class="model-head"><h3>Gemini</h3><span class="badge">Multimodal output &middot; Google</span></div>
+
+<div class="block">
+<h4>What it's best at</h4>
+<ul>
+<li>Generating images, charts, and data visualizations from plain descriptions</li>
+<li>Working inside Google Workspace &mdash; Docs, Sheets, Slides, Gmail</li>
+<li>Pulling from your Google Drive without exporting anything</li>
+<li>YouTube summaries, transcriptions, and video analysis</li>
+</ul>
+</div>
+
+<div class="block">
+<h4>How I use it in my real estate business</h4>
+<ul>
+<li><strong>Listing graphics and social carousels.</strong> I give Gemini the listing specs and brand colors; it drafts the visuals I take into Canva for final polish.</li>
+<li><strong>Market comp sheets.</strong> I paste raw MLS data, ask for a seller-friendly one-pager with simple charts. Done in under a minute.</li>
+<li><strong>YouTube research.</strong> I ask Gemini to summarize the top 10 videos ranking for a Richmond real estate topic. Shows me what's working and what angles are open.</li>
+<li><strong>Agent production dashboards.</strong> I feed Gemini a Google Sheet of agent activity and it writes the summary for my Thursday L10 meeting.</li>
+</ul>
+</div>
+
+<div class="block">
+<h4>How any agent can use it</h4>
+<ul>
+<li>Open Gemini inside Google Docs. Draft a listing description, highlight it, and ask Gemini to turn it into a social caption, a cover letter, and a buyer flyer &mdash; all at once.</li>
+<li>For every new listing, ask Gemini to draft a 1-page comp summary from recent sales data you paste in.</li>
+<li>Give Gemini your competitor's YouTube channel and ask "what topics is this channel missing that I should cover?"</li>
+<li>Inside Gmail, let Gemini summarize long reply threads so you can respond in seconds instead of reading the whole chain.</li>
+</ul>
+</div>
+</div>
+</section>
+
+<section id="jetpost">
+<span class="section-eyebrow">05 &middot; The Hub</span>
+<h2>Jetpost &mdash; the inbox that ties it all together</h2>
+<p>The dirty secret of running multiple AIs is that if you don't have one place they all drop their work, you lose track of what got done. That's where Jetpost comes in for me.</p>
+<p>Jetpost is my shared inbox of structured notes. Think of it like a group chat, but instead of messages, each item is a well-formatted note &mdash; a market update, a lead profile, a listing brief, a meeting prep doc. My AI agents post notes to it throughout the day, and I read them when I have a minute.</p>
+<p>So the flow is: Grok does its morning intel sweep and drops a note titled "Market pulse: week of Dec 22." Claude processes my inbox overnight and drops a note titled "Leads worth your time this morning." Gemini generates the visual for tomorrow's listing and drops a note titled "Approve: 3005 North Ave social set." I open Jetpost once in the morning, read the three notes, approve or redirect, and the day's engine is running by 8am.</p>
+
+<div class="pullquote">"Jetpost replaced my morning 90-minute inbox-and-CRM slog with a 10-minute review of three notes. That's the single biggest hour-returner in my whole stack."<footer>&mdash; Dustin</footer></div>
+
+<h3>What any agent can do with Jetpost</h3>
+<ul>
+<li>Create a workspace just for your AI work. Invite your assistant or VA. They see what the AI drops in real time.</li>
+<li>Set up morning briefings as a scheduled note &mdash; today's leads, today's showings, today's follow-ups.</li>
+<li>Use it as a lead handoff inbox: when an AI finishes qualifying an inbound lead, it drops a note with the summary and recommended next step. You click to act.</li>
+</ul>
+</section>
+
+<section id="bridges">
+<span class="section-eyebrow">06 &middot; Plumbing</span>
+<h2>How the bridges work</h2>
+<p>The diagram at the top of this page shows two bridges: Grok &rarr; Claude, and Claude &rarr; Gemini. Those bridges are how data moves between the models. Three practical ways to build them:</p>
+
+<h3>Bridge 1: Grok to Claude</h3>
+<p>Grok outputs text. Claude accepts text. The handoff is literally: take Grok's response, format it as structured context, send it to Claude as the user message. In the simplest form that's a copy-paste. In an automated setup, it's a Zapier Zap or a Make scenario that pipes Grok's response as context into a Claude API call.</p>
+
+<h3>Bridge 2: Claude to Gemini</h3>
+<p>Claude outputs structured content (headlines, body copy, prompts for an image). Gemini uses that structured output to generate the final artifact &mdash; the image, the Google Doc, the finished slide deck. Again, copy-paste works. Automated, you format Claude's output as a JSON payload and send it to the Gemini API with your target format.</p>
+
+<h3>The thing nobody tells you</h3>
+<p>You don't need all three on day one. Start with Claude only. Add Grok when you want live intel. Add Gemini when you need images and multimodal. Each layer you add doubles what you can do, but each also doubles the complexity. Don't build the whole thing at once.</p>
+</section>
+
+<section id="paths">
+<span class="section-eyebrow">07 &middot; Build It</span>
+<h2>Three paths to build this yourself</h2>
+
+<h3>Path 1: No-code (start here)</h3>
+<p>Use Make.com or Zapier to connect the three AI APIs. A Zap can trigger on an inbound email, send the email to Grok for sentiment, pass the result to Claude for a reply draft, and drop the draft in a Google Doc or your Jetpost inbox. No code. $0-$50/month.</p>
+<p><strong>Who it fits:</strong> any agent who's used Zapier before, or who's comfortable learning it. 2-3 hours to build your first useful flow.</p>
+
+<h3>Path 2: Low-code</h3>
+<p>Use Claude Projects (anthropic.com) with multiple files loaded, plus Gemini inside Google Workspace, plus the Grok chat interface. Not automated, but each model has your context loaded. You move between them throughout the day. $60-$120/month in subscriptions.</p>
+<p><strong>Who it fits:</strong> anyone who's comfortable switching between apps and wants to build intuition for which model to use when, before automating. This is what I recommend 90% of the time.</p>
+
+<h3>Path 3: Full custom</h3>
+<p>Write a Python or Node.js app that orchestrates the three APIs with LangChain or LlamaIndex. Deploy it on a server. Add your own UI. Hook it to your CRM. This is what my 15% Plan app is &mdash; a full custom build.</p>
+<p><strong>Who it fits:</strong> you or your team can write code, or you're willing to hire a developer for a few hundred hours. $200+/month in infrastructure plus API costs.</p>
+</section>
+
+<section id="cost">
+<span class="section-eyebrow">08 &middot; Honest Numbers</span>
+<h2>What it costs to run</h2>
+<div class="cost-grid">
+<div class="cost-card">
+<div class="tier">Starter</div>
+<div class="price">$40<small>/mo</small></div>
+<div class="desc">Claude Pro ($20) + Gemini AI Pro free tier or $20. Grok via free X Premium or the free tier. Jetpost free tier. Build Path 2 above &mdash; manual model switching, no automation.</div>
+</div>
+<div class="cost-card" style="border-color:var(--champagne);background:rgba(201,164,102,0.05)">
+<div class="tier">Pro (what I run)</div>
+<div class="price">$140<small>/mo</small></div>
+<div class="desc">Claude Pro + Gemini Advanced + Grok (X Premium+ $40) + Zapier ($30) + Jetpost. Automated no-code bridges between the three models. 90% of what I do.</div>
+</div>
+<div class="cost-card">
+<div class="tier">Enterprise</div>
+<div class="price">$500+<small>/mo</small></div>
+<div class="desc">Full API access to all three (pay-per-token), custom app hosted on Vercel or AWS, LangChain orchestration, dedicated infrastructure. Overkill for a solo agent; right for a team of 20+.</div>
+</div>
+</div>
+<p style="font-size:14px;color:rgba(247,241,227,0.6)"><em>Figures are my current spend as of late 2026 and change constantly as the AI companies update their pricing. Verify current pricing before committing.</em></p>
+</section>
+
+<section id="prompts">
+<span class="section-eyebrow">09 &middot; Copy-Paste</span>
+<h2>The exact prompts I use</h2>
+
+<h3>Morning market pulse (Grok)</h3>
+<div class="prompt-block"><span class="label">Prompt for Grok</span>In 10 bullets, what's being said on X in the last 7 days about the Richmond, Virginia housing market? Prioritize: mortgage rates, inventory, builder activity, and buyer psychology. For each bullet, tell me if the sentiment is up, down, or mixed, and one quote that captures it.</div>
+
+<h3>Lead reply draft (Claude)</h3>
+<div class="prompt-block"><span class="label">Prompt for Claude</span>Below is an email thread with a potential buyer lead for me (Dustin Olverson, Richmond real estate agent).
+
+My voice: direct, warm, military background, no-nonsense. Write like a sharp colleague, not a salesperson. Short paragraphs. No corporate language.
+
+Goal of my next reply: book a 30-minute discovery call using my booking link (https://scheduler.zoom.us/investment-coaching-dustin/-meet-with-dustin-).
+
+Write my next reply. Nothing else.
+
+---
+[paste the email thread here]</div>
+
+<h3>Listing description (Claude)</h3>
+<div class="prompt-block"><span class="label">Prompt for Claude</span>Write an MLS listing description for the following property. 180-220 words. Lead with the property's single best feature. Second paragraph covers interior highlights. Third paragraph covers lot, location, and neighborhood. Close with one sentence that names the type of buyer who will love this house.
+
+Facts:
+[paste MLS input sheet]</div>
+
+<h3>Listing visual brief (Gemini)</h3>
+<div class="prompt-block"><span class="label">Prompt for Gemini</span>Create a social media graphic for the following new listing. Square format (1080x1080). Our brand colors are navy (#0b2447) and champagne (#C9A466). Serif headline font. Must include: property address, "JUST LISTED" banner, 3 key specs (beds/baths/sqft), and small "One Dream Realty Group, brokered by eXp Realty" footer. Clean and premium, not busy.
+
+Property: [paste details]</div>
+</section>
+
+<section id="start">
+<span class="section-eyebrow">10 &middot; This Week</span>
+<h2>How to start this week</h2>
+
+<p><strong>Day 1 (today):</strong> Sign up for Claude Pro at claude.ai. Open a Project. Upload your 5 best past listing descriptions, 5 of your best past emails, and your bio. Name the Project "My Voice."</p>
+
+<p><strong>Day 2:</strong> Use that Project to draft three real pieces of work: a listing description, a reply to a current lead, and a social caption. Note where it sounded like you and where it didn't. Adjust the Project.</p>
+
+<p><strong>Day 3:</strong> Install the Grok app or get X Premium. Spend 15 minutes asking it questions about your market. Save the three prompts that gave you useful answers.</p>
+
+<p><strong>Day 4:</strong> Open Gemini in Google Docs (gemini.google.com). Try one of the listing visual briefs above. Take whatever Gemini drafts into Canva for final polish.</p>
+
+<p><strong>Day 5:</strong> Decide if you want to automate. If yes, sign up for Zapier and build your first flow: inbound form submission &rarr; Claude drafts reply &rarr; posted to your Jetpost inbox.</p>
+
+<p><strong>By Monday of next week:</strong> you'll have your own version of this stack, tuned to how you work. Then iterate forever.</p>
+
+<div class="cta-block">
+<h3>Want to talk it through?</h3>
+<p>I do a confidential 30-minute call most weeks where we look at your current workflow and figure out where AI would save you the most time. No pitch &mdash; just a working session. Free.</p>
+<a href="/connect/" class="btn">Book a Confidential Call</a>
+<a href="/guides/" class="btn ghost">See All Guides</a>
+</div>
+
+<div class="share-row">
+<p style="color:rgba(247,241,227,0.6);font-size:11px;letter-spacing:2px;text-transform:uppercase;font-weight:600;width:100%;text-align:center;margin-bottom:6px">Share this guide</p>
+<a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fexprichmond.com%2Fai-workflow%2F" target="_blank" rel="noopener">LinkedIn</a>
+<a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fexprichmond.com%2Fai-workflow%2F" target="_blank" rel="noopener">Facebook</a>
+<a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fexprichmond.com%2Fai-workflow%2F&amp;text=The%20AI%20stack%20Dustin%20Olverson%20uses%20to%20run%20a%20Richmond%20real%20estate%20business" target="_blank" rel="noopener">X / Twitter</a>
+<a href="mailto:?subject=The%20AI%20stack%20for%20real%20estate%20agents&amp;body=Found%20this%20guide%20from%20Dustin%20Olverson%20on%20how%20he%20runs%20his%20real%20estate%20business%20with%20AI%3A%20https%3A%2F%2Fexprichmond.com%2Fai-workflow%2F">Email</a>
+</div>
+
+</section>
+</div>
+</div>
+
+<footer class="site-footer">
+<div class="wrap">
+<p>&copy; 2026 exprichmond.com &middot; Dustin Olverson, VA license 0225239631 &middot; Equal Housing Opportunity</p>
+<p style="margin-top:8px"><a href="/">Home</a> &middot; <a href="/guides/">Guides</a> &middot; <a href="/connect/">Confidential Call</a> &middot; <a href="/about-dustin/">About Dustin</a></p>
+</div>
+</footer>
+
+</body></html>

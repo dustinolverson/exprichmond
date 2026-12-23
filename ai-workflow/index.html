@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The AI Stack I Run My Real Estate Business On | Dustin Olverson | exprichmond.com</title>
+<meta name="description" content="A free guide from Dustin Olverson — the exact multi-AI workflow (Grok + Claude + Gemini + Jetpost) a 25-year Army veteran uses to run a Richmond real estate business, plus how any agent can use it too.">
+<meta name="keywords" content="AI for real estate agents, multi-LLM workflow, Grok Claude Gemini, AI stack real estate, Jetpost real estate, Dustin Olverson AI">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://exprichmond.com/ai-workflow/">
+<meta property="og:title" content="The AI Stack I Run My Real Estate Business On">
+<meta property="og:description" content="Free guide: the exact multi-AI workflow (Grok + Claude + Gemini + Jetpost) Dustin Olverson uses to run a Richmond real estate business.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://exprichmond.com/ai-workflow/">
+<meta property="og:image" content="https://exprichmond.com/images/landing/ai-workflow-diagram.webp">
+<meta property="og:image:width" content="1344"><meta property="og:image:height" content="760">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="The AI Stack I Run My Real Estate Business On">
+<meta name="twitter:image" content="https://exprichmond.com/images/landing/ai-workflow-diagram.webp">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"The AI Stack I Run My Real Estate Business On","author":{"@type":"Person","name":"Dustin Olverson","jobTitle":"Branch Owner & Team Leader, eXp Realty-Richmond","url":"https://exprichmond.com/about-dustin/"},"publisher":{"@type":"Organization","name":"exprichmond.com","logo":{"@type":"ImageObject","url":"https://exprichmond.com/images/exprichmond-share-v2.jpg"}},"datePublished":"2026-12-23","dateModified":"2026-12-23","image":"https://exprichmond.com/images/landing/ai-workflow-diagram.webp","mainEntityOfPage":{"@type":"WebPage","@id":"https://exprichmond.com/ai-workflow/"},"description":"The multi-AI workflow Dustin Olverson uses to run a Richmond real estate business, free for any agent."}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is a multi-LLM AI workflow for real estate?","acceptedAnswer":{"@type":"Answer","text":"A multi-LLM workflow uses several AI models in a chain, each for what it's best at. In Dustin Olverson's real estate stack, Grok captures real-time market and social context, Claude handles reasoning and drafts, and Gemini produces the final multimodal output (images, structured content). Combined with Jetpost for note sharing, it runs lead handling, content, and follow-up much faster than any single AI could."}},{"@type":"Question","name":"Do I need to be a developer to use this AI workflow?","acceptedAnswer":{"@type":"Answer","text":"No. The guide covers three paths: no-code (Make.com, Zapier), low-code (LangChain templates, Claude Projects), and full custom (Python, FastAPI). Most agents start with the no-code path and never need to write code."}},{"@type":"Question","name":"What does this cost to run?","acceptedAnswer":{"@type":"Answer","text":"Dustin runs his personal stack for roughly $100-$200/month in AI subscriptions and automation tools. A lighter version can be built for under $50/month using free tiers and one paid subscription. The guide shows the full cost breakdown."}}]}</script>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,400;0,500;0,600;0,700;1,500&display=swap');
+:root{--obsidian:#07101E;--obsidian-soft:#0B1933;--ivory:#F7F1E3;--champagne:#C9A466;--champagne-light:#E0C089;--champagne-deep:#8A6B2F;--ink:#1a1f2b;--muted:#5b6474;--line:#e3dfd4}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;color:var(--ivory);line-height:1.6;background:var(--obsidian)}
+.wrap{max-width:1140px;margin:0 auto;padding:0 24px}
+h1,h2,h3,.serif{font-family:'Fraunces',Georgia,serif;font-weight:500;letter-spacing:-0.3px}
+/* Header + hamburger */
+.site-header-lux{background:#07101E;position:relative;padding:18px 0;border-bottom:1px solid rgba(201,164,102,0.15);overflow:visible;z-index:50}
+.site-header-lux::before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse 800px 300px at 100% 0%,rgba(201,164,102,0.09) 0%,transparent 60%),radial-gradient(ellipse 600px 200px at 0% 100%,rgba(201,164,102,0.06) 0%,transparent 60%);pointer-events:none}
+.site-header-lux::after{content:"";position:absolute;bottom:-1px;left:0;right:0;height:1px;background:linear-gradient(90deg,transparent,rgba(201,164,102,0.4),transparent)}
+.site-header-lux .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px;position:relative;z-index:2}
+.site-header-lux .brand-lux{font-family:'Fraunces',Georgia,serif;color:#F7F1E3;text-decoration:none;font-size:19px;font-weight:500;line-height:1.1;flex-shrink:0}
+.site-header-lux .brand-lux small{display:block;font-family:-apple-system,"Segoe UI",sans-serif;font-size:10.5px;color:rgba(247,241,227,0.55);text-transform:uppercase;letter-spacing:2px;margin-top:4px;font-weight:400}
+.menu-btn-lux{display:inline-flex;align-items:center;gap:12px;background:transparent;border:1px solid rgba(201,164,102,0.4);color:#F7F1E3;padding:10px 18px 10px 14px;cursor:pointer;font-family:inherit;font-size:11px;text-transform:uppercase;letter-spacing:2px;font-weight:600;border-radius:2px;transition:all .2s}
+.menu-btn-lux:hover{border-color:#C9A466;color:#C9A466}
+.menu-btn-lux .icon{display:inline-flex;flex-direction:column;gap:4px;width:16px}
+.menu-btn-lux .icon span{display:block;height:1.5px;background:currentColor;transition:all .25s}
+body.menu-open .menu-btn-lux .icon span:nth-child(1){transform:translateY(5.5px) rotate(45deg)}
+body.menu-open .menu-btn-lux .icon span:nth-child(2){opacity:0}
+body.menu-open .menu-btn-lux .icon span:nth-child(3){transform:translateY(-5.5px) rotate(-45deg)}
+body.menu-open .menu-btn-lux .label-open{display:none}
+.menu-btn-lux .label-close{display:none}
+body.menu-open .menu-btn-lux .label-close{display:inline}
+.menu-drawer-lux{position:fixed;top:0;left:0;right:0;bottom:0;background:#07101E;color:#F7F1E3;z-index:40;transform:translateY(-100%);transition:transform .4s cubic-bezier(.22,.9,.3,1);opacity:0;pointer-events:none;display:flex;flex-direction:column;overflow-y:auto}
+body.menu-open .menu-drawer-lux{transform:translateY(0);opacity:1;pointer-events:auto}
+.menu-drawer-lux::before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse 1000px 500px at 100% 0%,rgba(201,164,102,0.1) 0%,transparent 60%),radial-gradient(ellipse 800px 400px at 0% 100%,rgba(201,164,102,0.07) 0%,transparent 60%);pointer-events:none}
+.menu-drawer-lux .drawer-inner{position:relative;z-index:2;max-width:1140px;margin:0 auto;padding:120px 24px 60px;width:100%;flex:1;display:flex;flex-direction:column;gap:40px}
+.menu-drawer-lux .drawer-primary{display:grid;grid-template-columns:repeat(2,1fr);gap:4px 60px}
+@media(max-width:760px){.menu-drawer-lux .drawer-primary{grid-template-columns:1fr}}
+.menu-drawer-lux .drawer-primary a{font-family:'Fraunces',Georgia,serif;color:#F7F1E3;font-size:clamp(28px,4vw,42px);font-weight:500;text-decoration:none;padding:18px 0;border-bottom:1px solid rgba(201,164,102,0.15);transition:all .2s;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.menu-drawer-lux .drawer-primary a:hover{color:#C9A466;padding-left:14px}
+.menu-drawer-lux .drawer-primary a::after{content:"→";font-family:-apple-system,sans-serif;font-size:20px;color:rgba(201,164,102,0.4);transition:all .2s}
+.menu-drawer-lux .drawer-primary a:hover::after{color:#C9A466;transform:translateX(4px)}
+.menu-drawer-lux .drawer-cta{display:flex;flex-direction:column;gap:14px;padding-top:24px;border-top:1px solid rgba(201,164,102,0.2)}
+.menu-drawer-lux .drawer-cta a{background:#C9A466;color:#07101E;padding:18px 32px;text-align:center;font-size:12px;font-weight:700;letter-spacing:2px;text-transform:uppercase;text-decoration:none;border-radius:2px;transition:all .2s}
+.menu-drawer-lux .drawer-cta a:hover{background:#E0C089}
+.menu-drawer-lux .drawer-cta .contact{background:transparent;color:rgba(247,241,227,0.7);border:1px solid rgba(201,164,102,0.3);font-size:11px;letter-spacing:1.5px}
+.menu-drawer-lux .drawer-cta .contact:hover{border-color:#C9A466;color:#C9A466}
+.menu-drawer-lux .drawer-footer{display:flex;flex-direction:column;gap:6px;font-size:12.5px;color:rgba(247,241,227,0.5);padding-top:24px;border-top:1px solid rgba(201,164,102,0.1)}
+.menu-drawer-lux .drawer-footer a{color:rgba(247,241,227,0.5);text-decoration:none}
+/* Hero image + text */
+.hero-image-lux{margin:0;background:var(--obsidian);line-height:0;position:relative;overflow:hidden}
+.hero-image-lux img{width:100%;height:auto;max-height:720px;object-fit:cover;object-position:center;display:block}
+.hero-image-lux::after{content:"";position:absolute;inset:auto 0 0 0;height:50%;background:linear-gradient(180deg,transparent 0%,rgba(7,16,30,0.7) 70%,var(--obsidian) 100%);pointer-events:none}
+.hero-lux{background:var(--obsidian);color:var(--ivory);padding:56px 0 72px;position:relative;overflow:hidden}
+.hero-lux::before{content:"";position:absolute;top:0;left:0;right:0;height:1px;background:linear-gradient(90deg,transparent,var(--champagne),transparent)}
+.hero-lux::after{content:"";position:absolute;top:-120px;right:-120px;width:460px;height:460px;background:radial-gradient(circle,rgba(201,164,102,0.1) 0%,transparent 65%);border-radius:50%;pointer-events:none}
+.hero-lux .wrap{position:relative;z-index:1}
+.eyebrow-lux{display:inline-block;color:var(--champagne);font-size:11px;letter-spacing:3px;text-transform:uppercase;font-weight:700;margin:0 0 22px 0;padding-left:44px;position:relative}
+.eyebrow-lux::before{content:"";position:absolute;left:0;top:50%;width:32px;height:1px;background:var(--champagne)}
+.hero-lux h1{font-size:clamp(34px,5vw,58px);line-height:1.05;color:var(--ivory);font-weight:500;margin:0 0 26px 0;max-width:920px}
+.hero-lux h1 em{color:var(--champagne-light);font-style:italic}
+.hero-lux .lede{font-family:'Fraunces',Georgia,serif;font-size:21px;font-style:italic;color:rgba(247,241,227,0.78);line-height:1.5;max-width:740px;margin:0 0 32px 0}
+.hero-lux .meta-lux{list-style:none;padding:18px 0;margin:0 0 0 0;display:flex;flex-wrap:wrap;border-top:1px solid rgba(201,164,102,0.22);border-bottom:1px solid rgba(201,164,102,0.22)}
+.hero-lux .meta-lux li{font-size:11px;color:rgba(247,241,227,0.55);text-transform:uppercase;letter-spacing:1.8px;padding:0 22px;border-right:1px solid rgba(201,164,102,0.15)}
+.hero-lux .meta-lux li:last-child{border-right:none}
+.hero-lux .meta-lux li:first-child{padding-left:0}
+.hero-lux .meta-lux li strong{color:var(--champagne);font-weight:600;margin-left:8px;letter-spacing:1px}
+@media(max-width:760px){.hero-lux .meta-lux li{border-right:none;padding:4px 0;flex:0 0 100%}}
+/* Benefit cards */
+section.benefits{background:var(--obsidian);padding:56px 0;position:relative}
+section.benefits::before{content:"";position:absolute;top:0;left:0;right:0;height:1px;background:linear-gradient(90deg,transparent,rgba(201,164,102,0.25),transparent)}
+section.benefits .wrap{position:relative;z-index:1}
+section.benefits h2{font-size:clamp(26px,3vw,36px);color:var(--ivory);margin:0 0 14px 0}
+section.benefits .sub{color:rgba(247,241,227,0.65);font-size:17px;max-width:720px;margin:0 0 40px 0}
+.benefit-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+@media(max-width:860px){.benefit-grid{grid-template-columns:1fr}}
+.benefit{background:rgba(255,255,255,0.03);border:1px solid rgba(201,164,102,0.2);padding:28px;border-radius:4px}
+.benefit .num{font-family:'Fraunces',Georgia,serif;color:var(--champagne);font-size:28px;line-height:1;margin-bottom:12px}
+.benefit h3{color:var(--ivory);font-size:18px;margin:0 0 10px 0}
+.benefit p{color:rgba(247,241,227,0.7);font-size:14.5px;margin:0}
+/* Form section */
+section.form-section{background:linear-gradient(180deg,var(--obsidian) 0%,var(--obsidian-soft) 100%);padding:72px 0;position:relative;overflow:hidden}
+section.form-section::before{content:"";position:absolute;top:-100px;left:-100px;width:400px;height:400px;background:radial-gradient(circle,rgba(201,164,102,0.1) 0%,transparent 65%);border-radius:50%;pointer-events:none}
+section.form-section .wrap{position:relative;z-index:1}
+.form-shell{max-width:720px;margin:0 auto;background:rgba(7,16,30,0.6);border:1px solid rgba(201,164,102,0.3);border-radius:6px;padding:40px 36px;backdrop-filter:blur(8px)}
+@media(max-width:600px){.form-shell{padding:32px 24px}}
+.form-eyebrow{color:var(--champagne);font-size:11px;letter-spacing:3px;text-transform:uppercase;font-weight:700;margin-bottom:14px;display:block}
+.form-h{font-family:'Fraunces',Georgia,serif;color:var(--ivory);font-size:clamp(26px,3.5vw,36px);line-height:1.15;margin:0 0 12px 0;font-weight:500}
+.form-sub{color:rgba(247,241,227,0.72);font-size:15.5px;margin:0 0 28px 0;line-height:1.55}
+.form-row{display:grid;gap:14px;margin-bottom:14px}
+.form-row.two{grid-template-columns:1fr 1fr}
+@media(max-width:600px){.form-row.two{grid-template-columns:1fr}}
+.field-group label{display:block;color:rgba(247,241,227,0.6);font-size:11px;letter-spacing:1.8px;text-transform:uppercase;font-weight:600;margin-bottom:6px}
+.field-group input,.field-group select,.field-group textarea{width:100%;background:rgba(7,16,30,0.6);border:1px solid rgba(201,164,102,0.3);color:var(--ivory);padding:12px 14px;font-family:inherit;font-size:15px;border-radius:3px;transition:border-color .2s}
+.field-group input:focus,.field-group select:focus,.field-group textarea:focus{outline:none;border-color:var(--champagne)}
+.field-group textarea{min-height:90px;resize:vertical;font-family:inherit}
+.gotcha{position:absolute;left:-9999px;opacity:0;pointer-events:none}
+.form-submit{width:100%;background:var(--champagne);color:var(--obsidian);padding:18px 32px;font-size:13px;font-weight:700;letter-spacing:2px;text-transform:uppercase;text-decoration:none;border:none;border-radius:3px;cursor:pointer;margin-top:20px;transition:all .2s;font-family:inherit}
+.form-submit:hover:not(:disabled){background:var(--champagne-light)}
+.form-submit:disabled{opacity:0.6;cursor:not-allowed}
+.form-privacy{color:rgba(247,241,227,0.5);font-size:12px;margin-top:14px;text-align:center;line-height:1.5}
+.form-err{background:rgba(180,73,58,0.12);border:1px solid rgba(180,73,58,0.3);color:#f0a99a;padding:12px 16px;border-radius:3px;font-size:14px;margin-top:14px}
+/* Dustin signature block */
+section.signature{background:var(--obsidian-soft);padding:60px 0;border-top:1px solid rgba(201,164,102,0.15)}
+.sig-grid{display:grid;grid-template-columns:120px 1fr;gap:28px;align-items:center;max-width:720px;margin:0 auto}
+@media(max-width:600px){.sig-grid{grid-template-columns:1fr;text-align:center}}
+.sig-grid .sig-ring{width:120px;height:120px;border-radius:50%;background:var(--champagne);display:flex;align-items:center;justify-content:center;font-family:'Fraunces',Georgia,serif;color:var(--obsidian);font-size:36px;font-weight:600;letter-spacing:-1px}
+@media(max-width:600px){.sig-grid .sig-ring{margin:0 auto}}
+.sig-grid .sig-text h3{font-family:'Fraunces',Georgia,serif;color:var(--ivory);font-size:22px;margin:0 0 6px 0}
+.sig-grid .sig-text p{color:rgba(247,241,227,0.7);font-size:14.5px;margin:0;line-height:1.5}
+.sig-grid .sig-text .credential{color:var(--champagne);font-size:11px;letter-spacing:2px;text-transform:uppercase;font-weight:600;margin-top:10px}
+footer.site-footer{background:var(--obsidian);color:#fff;padding:36px 0 24px;border-top:1px solid rgba(201,164,102,0.15);font-size:12.5px;color:rgba(247,241,227,0.55);line-height:1.6;text-align:center}
+footer.site-footer a{color:var(--champagne);text-decoration:none}
+</style>
+</head>
+<body>
+
+<header class="site-header-lux">
+<div class="wrap">
+<a href="/" class="brand-lux">exprichmond.com<small>Greater Richmond, Virginia</small></a>
+<button class="menu-btn-lux" type="button" aria-label="Open menu" aria-controls="menuDrawer" aria-expanded="false" onclick="var b=document.body;var o=b.classList.toggle('menu-open');this.setAttribute('aria-expanded',o);document.getElementById('menuDrawer').setAttribute('aria-hidden',!o);"><span class="icon"><span></span><span></span><span></span></span><span class="label-open">Menu</span><span class="label-close">Close</span></button>
+</div>
+</header>
+
+<div class="menu-drawer-lux" id="menuDrawer" role="dialog" aria-label="Site menu" aria-hidden="true">
+<div class="drawer-inner">
+<nav class="drawer-primary" aria-label="Primary">
+<a href="/">Home</a>
+<a href="/find-your-path/">For Agents</a>
+<a href="/calculator/">Calculator</a>
+<a href="/guides/">Guides</a>
+<a href="/buy-or-sell/">Buy or Sell</a>
+<a href="/about-dustin/">About Dustin</a>
+<a href="/videos/">Videos</a>
+<a href="/gallery/">Gallery</a>
+</nav>
+<div class="drawer-cta">
+<a href="/connect/">Book a Confidential Call</a>
+<a href="tel:+18047201286" class="contact">Call (804) 720-1286</a>
+</div>
+<div class="drawer-footer">
+<p>exprichmond.com · Brokered by eXp Realty</p>
+<p>717 N Courthouse Road, Suite 101, North Chesterfield, VA 23236</p>
+</div>
+</div>
+</div>
+
+<figure class="hero-image-lux">
+<img src="/images/landing/ai-workflow-diagram.webp" alt="Multi-LLM workflow diagram: Grok bots capture context, Claude handles reasoning and structure, Gemini produces the final response. Designed by Dustin Olverson." loading="eager" fetchpriority="high">
+</figure>
+
+<section class="hero-lux">
+<div class="wrap">
+<p class="eyebrow-lux">Free Guide · For Agents &amp; Team Leaders</p>
+<h1>The AI stack I run my <em>real estate business</em> on &mdash; and how you can too.</h1>
+<p class="lede">The exact multi-AI workflow I use every day: Grok for live market intel, Claude for the thinking and writing, Gemini for images and final output, and Jetpost to keep it all in one inbox. Written for real estate agents, not engineers.</p>
+<ul class="meta-lux">
+<li>Pages<strong>18</strong></li>
+<li>Reading<strong>22 min</strong></li>
+<li>Price<strong>Free</strong></li>
+<li>Author<strong>Dustin Olverson</strong></li>
+</ul>
+</div>
+</section>
+
+<section class="benefits">
+<div class="wrap">
+<h2 class="serif">What's inside the guide</h2>
+<p class="sub">Written for Virginia real estate agents and team leaders who want to use AI the same way the top 1% of producers already do &mdash; without needing to code.</p>
+<div class="benefit-grid">
+<div class="benefit"><div class="num">01</div><h3>Each AI explained in plain English</h3><p>What Grok, Claude and Gemini each do best, their real strengths and weaknesses, and the specific real estate task each one solves. No jargon.</p></div>
+<div class="benefit"><div class="num">02</div><h3>How I actually use them</h3><p>Real workflows from my own business &mdash; lead follow-up, listing marketing, buyer qualification, content creation, and how the three models hand work to each other.</p></div>
+<div class="benefit"><div class="num">03</div><h3>Three paths to build it yourself</h3><p>The no-code path (Make.com, Zapier), the low-code path (Claude Projects, LangChain), and the full custom build (Python, FastAPI). Pick what fits your comfort level.</p></div>
+<div class="benefit"><div class="num">04</div><h3>Jetpost, the hub that ties it together</h3><p>How I use Jetpost as the inbox my AI agents post to &mdash; so I can read what they did while I was out, and reply in one place.</p></div>
+<div class="benefit"><div class="num">05</div><h3>What it costs to run</h3><p>Honest monthly cost breakdown for the full stack, a lighter version under $50/month, and where the free tiers get you.</p></div>
+<div class="benefit"><div class="num">06</div><h3>The exact prompts I use</h3><p>Copy-paste prompts for lead scoring, listing descriptions, buyer follow-up, and market updates &mdash; tuned on hundreds of real transactions.</p></div>
+</div>
+</div>
+</section>
+
+<section class="form-section">
+<div class="wrap">
+<div class="form-shell">
+<span class="form-eyebrow">Send me the guide</span>
+<h2 class="form-h">Tell me where to send it</h2>
+<p class="form-sub">I'll email you the full guide in about 30 seconds &mdash; no spam, no follow-up calls unless you check the box. I use my own AI stack to answer anything you reply with.</p>
+<form id="ai-workflow-form" novalidate>
+<div class="form-row two">
+<div class="field-group"><label for="first_name">First name</label><input type="text" name="first_name" id="first_name" required autocomplete="given-name"></div>
+<div class="field-group"><label for="last_name">Last name</label><input type="text" name="last_name" id="last_name" required autocomplete="family-name"></div>
+</div>
+<div class="form-row"><div class="field-group"><label for="email">Email</label><input type="email" name="email" id="email" required autocomplete="email"></div></div>
+<div class="form-row two">
+<div class="field-group"><label for="phone">Phone (optional)</label><input type="tel" name="phone" id="phone" autocomplete="tel"></div>
+<div class="field-group"><label for="role">I'm a...</label><select name="role" id="role" required>
+<option value="">Select one</option>
+<option>Real estate agent</option>
+<option>Team leader</option>
+<option>Brokerage owner</option>
+<option>Small business owner (non-real estate)</option>
+<option>Just curious / student</option>
+<option>Other</option>
+</select></div>
+</div>
+<div class="form-row"><div class="field-group"><label for="notes">What would you most like the guide to help with? (Optional)</label><textarea name="notes" id="notes" placeholder="e.g., following up with leads, writing listing descriptions, creating social content..."></textarea></div></div>
+<input type="text" name="_gotcha" class="gotcha" tabindex="-1" autocomplete="off">
+<input type="hidden" name="lead_source" value="exprichmond.com">
+<input type="hidden" name="lead_tag" value="ai-workflow-guide">
+<input type="hidden" name="page_url" value="https://exprichmond.com/ai-workflow/">
+<button type="submit" class="form-submit" id="ai-workflow-submit">Email me the guide</button>
+<p class="form-err hidden" id="ai-workflow-err" style="display:none"></p>
+<p class="form-privacy">By submitting, you agree to receive the guide and an occasional note from Dustin. Your info stays with us. Unsubscribe anytime.</p>
+</form>
+</div>
+</div>
+</section>
+
+<section class="signature">
+<div class="wrap">
+<div class="sig-grid">
+<div class="sig-ring">DO</div>
+<div class="sig-text">
+<h3>Dustin Olverson</h3>
+<p>Branch Owner &amp; Team Leader, eXp Realty-Richmond. 25-year U.S. Army veteran. 2026 eXp ICON Agent. Builds AI into his real estate business every day &mdash; and shares what works.</p>
+<div class="credential">onedreamrealty.com &middot; (804) 720-1286</div>
+</div>
+</div>
+</div>
+</section>
+
+<footer class="site-footer">
+<div class="wrap">
+<p>&copy; 2026 exprichmond.com &middot; Dustin Olverson, VA license 0225239631 &middot; Equal Housing Opportunity</p>
+<p style="margin-top:8px"><a href="/">Home</a> &middot; <a href="/guides/">Guides</a> &middot; <a href="/connect/">Confidential Call</a> &middot; <a href="/about-dustin/">About Dustin</a></p>
+</div>
+</footer>
+
+<script>
+(function(){
+  var ZAPIER_WEBHOOK_URL = 'https://hooks.zapier.com/hooks/catch/25465127/Cbjm7DR5dzGkJuasy/';
+  var form = document.getElementById('ai-workflow-form');
+  var btn = document.getElementById('ai-workflow-submit');
+  var errEl = document.getElementById('ai-workflow-err');
+  if (!form) return;
+  form.addEventListener('submit', async function(e){
+    e.preventDefault();
+    errEl.style.display = 'none';
+    errEl.textContent = '';
+    if (form.querySelector('[name="_gotcha"]').value) {
+      window.location.href = '/ai-workflow/thank-you/';
+      return;
+    }
+    btn.disabled = true;
+    btn.textContent = 'Sending...';
+    var fd = new FormData(form);
+    var data = {};
+    fd.forEach(function(v,k){ if(k !== '_gotcha') data[k] = v; });
+    data.submitted_at = new Date().toISOString();
+    try {
+      await fetch(ZAPIER_WEBHOOK_URL, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(data),
+      });
+      window.location.href = '/ai-workflow/thank-you/';
+    } catch (err) {
+      console.error(err);
+      errEl.textContent = "Sorry - couldn't send that. Email dustin@olversons.com and I'll send the guide manually.";
+      errEl.style.display = 'block';
+      btn.disabled = false;
+      btn.textContent = 'Email me the guide';
+    }
+  });
+})();
+</script>
+
+</body></html>

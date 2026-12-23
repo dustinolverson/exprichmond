@@ -1,0 +1,116 @@
+===============================================================
+EMAIL TEMPLATE FOR THE AI WORKFLOW GUIDE LEAD MAGNET
+Paste this into the Zapier "Send Email" (or Gmail / Outlook) action
+that runs when a form submission lands with lead_tag = "ai-workflow-guide"
+===============================================================
+
+TO:    {{email}}            (from the form submission)
+FROM:  Dustin Olverson <dustin@olversons.com>
+REPLY-TO: dustin@olversons.com
+
+SUBJECT LINE (pick one):
+  A) Your AI Workflow guide — Grok + Claude + Gemini
+  B) {{first_name}}, your AI stack guide is here
+  C) The exact AI setup I run my real estate business on
+
+===============================================================
+EMAIL BODY (HTML or plain text — both versions below)
+===============================================================
+
+---------- PLAIN TEXT ----------
+
+Hi {{first_name}},
+
+Thanks for asking for the guide. Here's everything:
+
+READ THE FULL GUIDE:
+https://exprichmond.com/ai-workflow/thank-you/
+
+It covers:
+- What each AI (Grok, Claude, Gemini) does best
+- How I use them in my real estate business
+- How Jetpost ties them all together
+- Three paths to build it yourself (no-code to full custom)
+- What it costs to run
+- The exact prompts I use, copy-paste ready
+- How to start this week
+
+The whole thing takes about 22 minutes to read. I'd start with sections 2–5 (the three AIs + Jetpost), then skip to section 10 (how to start this week).
+
+Want to talk it through? I do a free 30-minute call most weeks to look at your workflow and figure out where AI would save you the most time. Book here:
+https://scheduler.zoom.us/investment-coaching-dustin/-meet-with-dustin-
+
+Or just hit reply — I read every email.
+
+— Dustin
+
+Dustin A. Olverson, U.S. Army Retired
+Branch Owner & Team Leader, eXp Realty-Richmond
+dustin@olversons.com | (804) 720-1286
+www.exprichmond.com | www.onedreamrealty.com
+
+
+---------- HTML VERSION (richer formatting) ----------
+
+<p>Hi {{first_name}},</p>
+
+<p>Thanks for asking for the guide. Here's everything:</p>
+
+<p style="margin: 24px 0;">
+  <a href="https://exprichmond.com/ai-workflow/thank-you/"
+     style="background:#C9A466;color:#07101E;padding:14px 28px;text-decoration:none;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;font-size:13px;border-radius:2px;display:inline-block;">
+    Read the Full Guide →
+  </a>
+</p>
+
+<p><strong>What's inside:</strong></p>
+<ul>
+  <li>What each AI (Grok, Claude, Gemini) does best</li>
+  <li>How I use them in my real estate business</li>
+  <li>How Jetpost ties them all together</li>
+  <li>Three paths to build it yourself — no-code to full custom</li>
+  <li>What it costs to run</li>
+  <li>The exact prompts I use, copy-paste ready</li>
+  <li>How to start this week</li>
+</ul>
+
+<p>The whole thing takes about 22 minutes to read. I'd start with sections 2–5 (the three AIs + Jetpost), then skip to section 10 (how to start this week).</p>
+
+<p>Want to talk it through? I do a free 30-minute call most weeks to look at your workflow and figure out where AI would save you the most time. <a href="https://scheduler.zoom.us/investment-coaching-dustin/-meet-with-dustin-">Book a time here</a>.</p>
+
+<p>Or just hit reply — I read every email.</p>
+
+<p>— Dustin</p>
+
+<p style="color:#666;font-size:13px;line-height:1.5;margin-top:32px;border-top:1px solid #eee;padding-top:16px;">
+  <strong>Dustin A. Olverson, U.S. Army Retired</strong><br>
+  EXP Realty Branch and Team Owner<br>
+  <a href="mailto:dustin@olversons.com">dustin@olversons.com</a> | (804) 720-1286<br>
+  <a href="https://www.exprichmond.com">www.exprichmond.com</a> | <a href="https://www.onedreamrealty.com">www.onedreamrealty.com</a><br><br>
+  <a href="https://scheduler.zoom.us/investment-coaching-dustin/-meet-with-dustin-">Book a 30-minute call</a> — Thursdays &amp; Fridays, 9–11am<br><br>
+  717 N Courthouse Rd, Richmond VA 23836<br>
+  Licensed real estate agent in the Commonwealth of Virginia.
+</p>
+
+===============================================================
+ZAPIER SETUP NOTES
+===============================================================
+
+1. The form posts JSON to the existing webhook:
+   https://hooks.zapier.com/hooks/catch/25465127/Cbjm7DR5dzGkJuasy/
+
+2. The payload includes a field called "lead_tag" with value "ai-workflow-guide".
+   Use this to route only AI-workflow leads to this email (don't send the AI guide
+   to pay-report or investor-playbook submissions).
+
+3. Suggested Zap sequence:
+   Step 1: Webhook trigger (already exists)
+   Step 2: Filter — only continue if lead_tag = "ai-workflow-guide"
+   Step 3: Send Email (Gmail or Outlook action) — using the template above
+   Step 4: Create or update Brivity lead — lead source "AI Workflow Guide",
+           tag "ai-workflow-lead"
+   Step 5: (Optional) Post to #leads Slack channel or send Dustin a push notification
+
+4. Lead data fields available in the payload:
+   {{first_name}}, {{last_name}}, {{email}}, {{phone}}, {{role}}, {{notes}},
+   {{lead_source}}, {{lead_tag}}, {{page_url}}, {{submitted_at}}
