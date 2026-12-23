@@ -1,44 +1,88 @@
 ===============================================================
-EMAIL TEMPLATE FOR THE AI WORKFLOW GUIDE LEAD MAGNET
-Paste this into the Zapier "Send Email" (or Gmail / Outlook) action
-that runs when a form submission lands with lead_tag = "ai-workflow-guide"
+AI WORKFLOW GUIDE — BRIVITY ACTION PLAN SETUP
 ===============================================================
 
-TO:    {{email}}            (from the form submission)
-FROM:  Dustin Olverson <dustin@olversons.com>
-REPLY-TO: dustin@olversons.com
+HOW IT FLOWS:
 
-SUBJECT LINE (pick one):
-  A) Your AI Workflow guide — Grok + Claude + Gemini
-  B) {{first_name}}, your AI stack guide is here
-  C) The exact AI setup I run my real estate business on
+  Form submit on exprichmond.com/ai-workflow/
+    ↓
+  Zapier webhook (your existing one)
+    ↓
+  Zapier creates / updates a Brivity Lead
+    tagged "AI Workflow Guide"
+    source "exprichmond.com — AI Workflow Guide"
+    ↓
+  Brivity Action Plan fires on that tag
+    → Email #1 (immediate): sends the guide link
+    → Email #2 (day 3):    check-in
+    → Email #3 (day 7):    book-a-call CTA
+    (plus a task on your dashboard for high-intent leads)
+
+The email body is Brivity's merge-field format, not Zapier's.
 
 ===============================================================
-EMAIL BODY (HTML or plain text — both versions below)
+STEP 1 — EXTEND YOUR EXISTING ZAP (or ask Adriano to)
 ===============================================================
 
----------- PLAIN TEXT ----------
+Your existing Zap already catches the webhook at
+https://hooks.zapier.com/hooks/catch/25465127/Cbjm7DR5dzGkJuasy/
 
-Hi {{first_name}},
+Add a Filter step:
+  Only continue if  lead_tag  (Exactly matches)  ai-workflow-guide
 
-Thanks for asking for the guide. Here's everything:
+Then the Brivity "Create Lead" (or "Update Lead") action with:
+  First Name:   first_name
+  Last Name:    last_name
+  Email:        email
+  Phone:        phone
+  Lead Source:  "exprichmond.com — AI Workflow Guide"
+  Tags:         AI Workflow Guide
+  Notes:        {{role}} — {{notes}}
 
-READ THE FULL GUIDE:
+===============================================================
+STEP 2 — CREATE THE BRIVITY ACTION PLAN
+===============================================================
+
+In Brivity:
+  Admin  →  Action Plans  →  New Action Plan
+
+Name:        AI Workflow Guide — Drip
+Trigger:     Tag added = "AI Workflow Guide"
+
+Add three emails to the plan:
+
+===============================================================
+EMAIL 1 — IMMEDIATE (send 0 minutes after enrollment)
+===============================================================
+
+Subject:  [First Name], your AI Workflow Guide
+
+Body:
+
+Hi [First Name],
+
+Thanks for asking for the guide. Here it is:
+
+READ THE FULL GUIDE →
 https://exprichmond.com/ai-workflow/thank-you/
 
 It covers:
-- What each AI (Grok, Claude, Gemini) does best
-- How I use them in my real estate business
-- How Jetpost ties them all together
-- Three paths to build it yourself (no-code to full custom)
-- What it costs to run
-- The exact prompts I use, copy-paste ready
-- How to start this week
+• What each AI (Grok, Claude, Gemini) does best
+• How I use them in my real estate business
+• How Jetpost ties them all together
+• Three paths to build it yourself (no-code → full custom)
+• What it costs to run
+• Four copy-paste prompts you can use today
+• A day-by-day plan to start this week
 
-The whole thing takes about 22 minutes to read. I'd start with sections 2–5 (the three AIs + Jetpost), then skip to section 10 (how to start this week).
+About 22 minutes to read. Start with sections 2–5 and skip
+to section 10 for the week-one plan.
 
-Want to talk it through? I do a free 30-minute call most weeks to look at your workflow and figure out where AI would save you the most time. Book here:
-https://scheduler.zoom.us/investment-coaching-dustin/-meet-with-dustin-
+Want to talk it through? I do a free 30-minute call most
+weeks to look at your workflow and figure out where AI
+would save you the most time:
+
+  https://scheduler.zoom.us/investment-coaching-dustin/-meet-with-dustin-
 
 Or just hit reply — I read every email.
 
@@ -46,71 +90,121 @@ Or just hit reply — I read every email.
 
 Dustin A. Olverson, U.S. Army Retired
 Branch Owner & Team Leader, eXp Realty-Richmond
-dustin@olversons.com | (804) 720-1286
-www.exprichmond.com | www.onedreamrealty.com
+dustin@olversons.com  |  (804) 720-1286
+www.exprichmond.com  |  www.onedreamrealty.com
 
+Book a 30-minute call — Thursdays & Fridays, 9–11am
+https://scheduler.zoom.us/investment-coaching-dustin/-meet-with-dustin-
 
----------- HTML VERSION (richer formatting) ----------
-
-<p>Hi {{first_name}},</p>
-
-<p>Thanks for asking for the guide. Here's everything:</p>
-
-<p style="margin: 24px 0;">
-  <a href="https://exprichmond.com/ai-workflow/thank-you/"
-     style="background:#C9A466;color:#07101E;padding:14px 28px;text-decoration:none;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;font-size:13px;border-radius:2px;display:inline-block;">
-    Read the Full Guide →
-  </a>
-</p>
-
-<p><strong>What's inside:</strong></p>
-<ul>
-  <li>What each AI (Grok, Claude, Gemini) does best</li>
-  <li>How I use them in my real estate business</li>
-  <li>How Jetpost ties them all together</li>
-  <li>Three paths to build it yourself — no-code to full custom</li>
-  <li>What it costs to run</li>
-  <li>The exact prompts I use, copy-paste ready</li>
-  <li>How to start this week</li>
-</ul>
-
-<p>The whole thing takes about 22 minutes to read. I'd start with sections 2–5 (the three AIs + Jetpost), then skip to section 10 (how to start this week).</p>
-
-<p>Want to talk it through? I do a free 30-minute call most weeks to look at your workflow and figure out where AI would save you the most time. <a href="https://scheduler.zoom.us/investment-coaching-dustin/-meet-with-dustin-">Book a time here</a>.</p>
-
-<p>Or just hit reply — I read every email.</p>
-
-<p>— Dustin</p>
-
-<p style="color:#666;font-size:13px;line-height:1.5;margin-top:32px;border-top:1px solid #eee;padding-top:16px;">
-  <strong>Dustin A. Olverson, U.S. Army Retired</strong><br>
-  EXP Realty Branch and Team Owner<br>
-  <a href="mailto:dustin@olversons.com">dustin@olversons.com</a> | (804) 720-1286<br>
-  <a href="https://www.exprichmond.com">www.exprichmond.com</a> | <a href="https://www.onedreamrealty.com">www.onedreamrealty.com</a><br><br>
-  <a href="https://scheduler.zoom.us/investment-coaching-dustin/-meet-with-dustin-">Book a 30-minute call</a> — Thursdays &amp; Fridays, 9–11am<br><br>
-  717 N Courthouse Rd, Richmond VA 23836<br>
-  Licensed real estate agent in the Commonwealth of Virginia.
-</p>
+717 N Courthouse Rd, Richmond VA 23836
+Licensed real estate agent in the Commonwealth of Virginia.
 
 ===============================================================
-ZAPIER SETUP NOTES
+EMAIL 2 — DAY 3 (send 3 days after enrollment)
 ===============================================================
 
-1. The form posts JSON to the existing webhook:
-   https://hooks.zapier.com/hooks/catch/25465127/Cbjm7DR5dzGkJuasy/
+Subject:  [First Name], did the AI guide land?
 
-2. The payload includes a field called "lead_tag" with value "ai-workflow-guide".
-   Use this to route only AI-workflow leads to this email (don't send the AI guide
-   to pay-report or investor-playbook submissions).
+Body:
 
-3. Suggested Zap sequence:
-   Step 1: Webhook trigger (already exists)
-   Step 2: Filter — only continue if lead_tag = "ai-workflow-guide"
-   Step 3: Send Email (Gmail or Outlook action) — using the template above
-   Step 4: Create or update Brivity lead — lead source "AI Workflow Guide",
-           tag "ai-workflow-lead"
-   Step 5: (Optional) Post to #leads Slack channel or send Dustin a push notification
+Hi [First Name],
 
-4. Lead data fields available in the payload:
-   {{first_name}}, {{last_name}}, {{email}}, {{phone}}, {{role}}, {{notes}},
-   {{lead_source}}, {{lead_tag}}, {{page_url}}, {{submitted_at}}
+Quick check — did the AI Workflow guide land in your inbox
+on Monday?
+
+If you got it: which section hit hardest? I'm curious which
+part people find most useful. Reply with a word or two.
+
+If it didn't land: here's the link again —
+https://exprichmond.com/ai-workflow/thank-you/
+
+If any piece sounded good but you're not sure how to start,
+I do a free 30-minute call to walk through it:
+
+  https://scheduler.zoom.us/investment-coaching-dustin/-meet-with-dustin-
+
+— Dustin
+(804) 720-1286
+
+===============================================================
+EMAIL 3 — DAY 7 (send 7 days after enrollment)
+===============================================================
+
+Subject:  The 15-minute AI test
+
+Body:
+
+Hi [First Name],
+
+A week in — here's a 15-minute test that tells you whether
+the AI stack from the guide would actually help your business.
+
+Pick ONE recurring task this week that eats more than 30
+minutes of your time. Could be: writing a listing description,
+replying to an old lead, drafting a market update, posting to
+social.
+
+Open claude.ai (free), paste the task in, and let Claude
+take a swing. Edit what it gives you. Compare how long it
+took versus doing it from scratch.
+
+If AI saved you more than 10 minutes on that one task, it'll
+save you hours per week once you build the full stack in the
+guide.
+
+If you want help building it out — or you want to see what's
+actually working for the agents I coach — grab a time:
+
+  https://scheduler.zoom.us/investment-coaching-dustin/-meet-with-dustin-
+
+— Dustin
+Branch Owner & Team Leader, eXp Realty-Richmond
+(804) 720-1286
+
+===============================================================
+STEP 3 — ADD A TASK FOR HIGH-INTENT LEADS
+===============================================================
+
+In the same Brivity Action Plan, add a Task:
+
+  Create task on Day 1, 8am
+  Title:       Follow up — AI Workflow lead ([First Name] [Last Name])
+  Assignee:    Dustin Olverson
+  Priority:    Normal (High if role = "Team leader" or "Brokerage owner")
+
+That way leads with high intent surface on your morning
+dashboard without you having to watch the inbox.
+
+===============================================================
+MERGE FIELD REFERENCE (Brivity standard)
+===============================================================
+
+In the Action Plan email editor, use the merge-field menu
+to insert:
+  [First Name]   → from Brivity's contact first_name
+  [Last Name]    → from Brivity's contact last_name
+  [Email]        → from Brivity's contact email
+  [Phone]        → from Brivity's contact phone
+  [Assigned To]  → the agent assigned (you)
+
+The square-bracket syntax is Brivity's default. If your
+account is set up with {{ }} syntax instead, swap the
+brackets — the fields themselves are the same.
+
+===============================================================
+WHAT CLAUDE CAN DO vs WHAT YOU (OR ADRIANO) NEED TO DO
+===============================================================
+
+Claude can (via Zapier MCP):
+  • Create / edit the Zap that routes the webhook into Brivity
+  • Add the Filter step for lead_tag
+  • Set the Brivity Create-Lead fields and tag
+
+Claude CANNOT (needs your login):
+  • Click into Brivity to create the Action Plan
+  • Save the email templates inside Brivity
+  • Turn the Action Plan ON
+
+So the split is: ask Claude to wire the Zap end, do the
+Brivity Action Plan setup yourself or hand this document
+to Adriano.
