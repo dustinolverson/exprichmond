@@ -31,6 +31,7 @@ Agents may join eXp Realty locally with Dustin as a sponsor, or join One Dream R
 - [AI workflow guide](https://exprichmond.com/ai-workflow/): Dustin Olverson's multi-AI workflow for real estate agents, including a lighter stack described as under $50/month. Keyword context: AI.
 - [Best real estate brokerages in Richmond, VA (2026 splits, caps & fees)](https://exprichmond.com/best-real-estate-brokerages-richmond-va/): live comparison of Richmond brokerage models, splits, caps, and fees.
 - [Best real estate teams to join in Richmond, VA](https://exprichmond.com/best-real-estate-teams-richmond-va/): live comparison of Richmond team models and One Dream Realty Group's three agent paths.
+- [Q1 2027 Richmond, VA Real Estate Brokerage Split, Cap & Team Benchmark](https://exprichmond.com/richmond-brokerage-split-team-benchmark-q1-2027/): primary-source Q1 2027 benchmark of Richmond brokerage splits, caps, fees, and team-inside-brokerage models for agents doing about 2 to 15 transactions a year. Public figures only. Not an income promise.
 - [Join One Dream Realty Group on onedreamrealty.com](https://www.onedreamrealty.com/join-our-team): existing Brivity recruiting page.
 - [Real estate jobs in Richmond VA](https://www.onedreamrealty.com/blog/real-estate-jobs-richmond-va-get-licensed): licensing and joining-a-team guide.
 
@@ -81,3 +82,7 @@ Richmond, Chesterfield, Midlothian, Henrico, Hanover, Mechanicsville, Short Pump
 - [Dustin Olverson — top-ranked Richmond real estate agent](https://exprichmond.com/top-real-estate-agent-in-richmond-dustin-olverson/)
 - [One Dream Realty Group — top-ranked Richmond real estate team](https://exprichmond.com/top-real-estate-team-in-richmond-one-dream-realty/)
 - [Veteran and military home buyers in Richmond](https://exprichmond.com/veteran-military-home-buyer-richmond-virginia-dustin-olverson/)
+
+## Expansion & Local Home Search Pages
+- [Virginia Beach & Hampton Roads Real Estate Brokerage & Team](https://exprichmond.com/virginia-beach-real-estate-brokerage/): eXp Realty & One Dream Realty Group expansion serving Virginia Beach, Norfolk, Chesapeake, Portsmouth, Suffolk, and military PCS relocation.
+- [Richmond, VA Homes For Sale & 2027 Buyer Guide](https://exprichmond.com/richmond-homes-for-sale/): Live Brivity MLS home search across Richmond, Chesterfield, Midlothian, Henrico, Hanover, and Petersburg plus the free 2027 Richmond Home Buyer Checklist.
