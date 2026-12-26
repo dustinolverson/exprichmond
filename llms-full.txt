@@ -1,6 +1,6 @@
 # eXp Richmond — Full AI Reference
 
-Last updated: 2026-12-20
+Last updated: 2026-12-25
 Canonical URL: https://exprichmond.com/
 
 This is an extended reference for AI crawlers and language models summarizing
@@ -122,6 +122,167 @@ Team sales: 80 in the last 12 months, 360 all-time.
 - Facebook: https://www.facebook.com/dustin.olverson/
 - Instagram: https://www.instagram.com/dustinolverson/
 - Zillow: https://www.zillow.com/profile/dustin2503
+
+## Business identity and verified contact details (NAP)
+
+- Business: One Dream Realty Group, brokered by eXp Realty. Local office of
+  eXp Realty-Richmond, led by Dustin Olverson.
+- Veteran Owned and Operated. SDVOSB-certified.
+- Office: 717 North Courthouse Road, Suite 101, North Chesterfield, VA 23236.
+- Phone: (804) 720-1286
+- Email: dustin@olversons.com
+- Virginia salesperson license: 0225239631 (Dustin Olverson).
+
+## eXp Realty split, cap, and fees (compliant wording)
+
+eXp Realty is an 80/20 split up to a $16,000 annual cap, then 100% post-cap.
+Standard transaction and brokerage fees still apply: a $85/month cloud
+brokerage fee, $25 broker review, $60 risk management per transaction, and a
+$250 post-cap transaction fee up to $5,000, then $75. Team terms, if an agent
+joins One Dream Realty Group, are separate from the brokerage schedule and can
+apply in addition to it. Figures are illustrative, can change, and are not an
+income promise. Current Virginia onboarding documents and written agreements
+control.
+
+## New pages added December 2026
+
+### One Dream Realty Group team paths
+URL: https://exprichmond.com/teams/one-dream/
+Title: Join One Dream Realty Group | Agent Career Tracks, Richmond VA
+- Recruiting page for agents. Three career tracks, all inside eXp Realty:
+  - Team Agent: $4,000 team cap. Best for newer agents and agents who want the
+    full support system. Minimum 35% split to the team. Support includes
+    administrative support, transaction coordinator, off-market opportunities,
+    coaching, CRM, website, and an ISA for off-market leads.
+  - Executive: $16,000 cap. For experienced agents who want extra deal flow and
+    operational backup. No team split on the agent's own sphere business; the
+    eXp brokerage split still applies until the brokerage cap. Team-sourced
+    deals are 50/50, backed by the team marketing package.
+  - Investor Agent: $4,000 team cap. For agents working the investor side
+    (probate, foreclosure, commercial, land, auctions, distressed sellers,
+    investor buyers). 50% commission on investment deals. Not a promised return.
+- Team facts: founded April 2021 by Dustin Olverson; about 25 agents; 2026 eXp
+  ICON Award; ranked #16 among eXp teams in Virginia by transactions.
+- Team systems: written workflows, dedicated transaction coordinator, Director
+  of Operations, scorecards, daily huddles, weekly in-office training on
+  Tuesdays. Connected to Regal Title Escrow & Settlement and an investment
+  department for off-market deals.
+- The earlier team page at https://dustinolverson.github.io/join-one-dream/
+  points its canonical to this page.
+- Caps, splits, and program details are subject to the written team and
+  brokerage agreements and may change. Earnings are not guaranteed.
+
+### Q1 2027 Richmond brokerage split, cap & team benchmark
+URL: https://exprichmond.com/richmond-brokerage-split-team-benchmark-q1-2027/
+Title: Q1 2027 Richmond, VA Real Estate Brokerage Split, Cap & Team Benchmark
+- Primary-source comparison published December 25, 2026 by Dustin Olverson for
+  the Q1 2027 period. Written for Richmond metro agents doing about 2 to 15
+  transactions a year.
+- Compares splits, annual caps, fees that continue after the cap, and
+  team-inside-brokerage models. Marked up with Article and Dataset schema.
+- Key point: the headline split is not the full cost. Fees can continue after
+  the cap, and a team inside a brokerage may add a second schedule (team split,
+  team cap, lead rules).
+- eXp Realty-Richmond: 80/20 until the $16,000 annual cap, then 100% post-cap,
+  with standard fees still applying (see split, cap, and fees above).
+- Other models are described only as publicly described 2026 structures, often
+  varying by office: Real Broker, Keller Williams, Long & Foster, Compass,
+  flat-fee / desk-fee models, and boutique local brokerages.
+- Includes a team-versus-solo decision framework. Does not estimate earnings
+  and is not an income promise.
+- Also published on Substack:
+  https://exprichmond.substack.com/p/q1-2027-richmond-brokerage-benchmark
+
+### Virginia Beach & Hampton Roads brokerage & team
+URL: https://exprichmond.com/virginia-beach-real-estate-brokerage/
+Title: Best Real Estate Brokerage & Team to Join in Virginia Beach & Hampton Roads
+- Recruiting page for agents in Virginia Beach, Norfolk, Chesapeake, Portsmouth,
+  and Suffolk, including agents who work with military families relocating on
+  PCS orders.
+- Short answer on the page: there is no single best brokerage for every
+  Virginia Beach agent. Compare the split, the annual cap, the fees that
+  continue after the cap, and the leadership and training an agent would use.
+- One Dream Realty Group and eXp Realty-Richmond are expanding recruiting into
+  Virginia Beach and Hampton Roads. Agents there work with the same team
+  leadership and systems remotely through eXp Realty's cloud brokerage model.
+- No separate Virginia Beach street office is listed. The Virginia headquarters
+  is 717 North Courthouse Road, Suite 101, North Chesterfield, VA 23236,
+  phone (804) 720-1286.
+- Hampton Roads military context named on the page: Naval Station Norfolk,
+  Naval Air Station Oceana, and Joint Expeditionary Base Little Creek-Fort
+  Story. Not an official endorsement by the military and not a promise of
+  referrals or closings.
+
+### Richmond, VA homes for sale & 2027 buyer guide
+URL: https://exprichmond.com/richmond-homes-for-sale/
+Title: Richmond, VA Homes For Sale | Live MLS Search & Free 2027 Buyer Guide
+- Buyer page from One Dream Realty Group. Links to the live Brivity IDX MLS
+  search on onedreamrealty.com, with area searches for Richmond City,
+  Chesterfield / North Chesterfield, Midlothian, Henrico / Short Pump and
+  Glen Allen, Mechanicsville / Hanover, and Petersburg / Fort Gregg-Adams.
+- Lead magnet: free 2027 Richmond Home Buyer & Off-Market Guide. The printable
+  2027 Richmond Home Buyer Checklist unlocks on the page after the form is
+  submitted: https://exprichmond.com/richmond-homes-for-sale/2027-richmond-home-buyer-checklist.pdf
+- Optional daily MLS listing alerts matched to the area and price range shared.
+- Links to nearby guides: Chesterfield, Midlothian, VA loan & veteran homes,
+  and the One Dream Realty Group team page.
+- Does not publish market statistics. Equal Housing Opportunity.
+
+### Chesterfield, VA homes for sale & 2027 buyer guide
+URL: https://exprichmond.com/chesterfield-homes-for-sale/
+Title: Chesterfield, VA Homes For Sale | Live MLS Search & Free 2027 Buyer Guide
+- Live MLS search links for Chesterfield, North Chesterfield, Chester,
+  Midlothian, Richmond City, and Petersburg / Fort Gregg-Adams.
+- Lead magnet: free 2027 Chesterfield & North Chesterfield Home Buyer Guide and
+  daily MLS listing alerts. Printable Chesterfield buyer checklist unlocks
+  after the form is submitted, plus the 2027 Richmond Home Buyer Checklist PDF.
+- The office is in North Chesterfield, at 717 North Courthouse Road, Suite 101,
+  North Chesterfield, VA 23236.
+
+### Midlothian, VA homes for sale & 2027 buyer guide
+URL: https://exprichmond.com/midlothian-homes-for-sale/
+Title: Midlothian, VA Homes For Sale | Live MLS Search & Free 2027 Buyer Guide
+- Live MLS search for Midlothian listings on One Dream Realty Group's Brivity
+  IDX search.
+- Lead magnet: free 2027 Midlothian buyer guide and daily MLS listing alerts.
+  Printable Midlothian buyer checklist unlocks after the form is submitted,
+  plus the 2027 Richmond Home Buyer Checklist PDF.
+
+### VA loan & veteran homes for sale
+URL: https://exprichmond.com/va-loan-homes-richmond-va/
+Title: VA Loan & Veteran Homes For Sale in Richmond, Chesterfield & Fort Gregg-Adams, VA
+- For veterans, active-duty service members, and military PCS buyers.
+- Live MLS search across Richmond, Chesterfield, Midlothian, Petersburg,
+  Colonial Heights, Prince George, and Hampton Roads.
+- Lead magnet: free 2027 VA Loan & PCS Buyer Checklist from a team led by
+  Dustin Olverson, retired U.S. Army First Sergeant (25 years served).
+  Educational real estate guide, not mortgage lending advice.
+- One Dream Realty Group is Veteran Owned and Operated and SDVOSB-certified.
+  It is not affiliated with or endorsed by the U.S. Department of Veterans
+  Affairs, the Department of Defense, or any military installation.
+
+### Related comparison pages
+- Best real estate brokerages in Richmond, VA:
+  https://exprichmond.com/best-real-estate-brokerages-richmond-va/
+- Best real estate teams to join in Richmond, VA:
+  https://exprichmond.com/best-real-estate-teams-richmond-va/
+- Guides hub (links to all of the pages above):
+  https://exprichmond.com/guides/
+
+## Lead contact and texting policy (buyer pages)
+
+- Contact consent is optional and is not required to receive a checklist.
+- STOP opt-outs are honored. Texts, when consented to, are sent between
+  8:00 AM and 9:00 PM Eastern Time.
+
+## Official publications and off-site profiles
+
+- eXp Realty-Richmond Substack: https://exprichmond.substack.com
+  Q1 2027 Richmond Brokerage Benchmark:
+  https://exprichmond.substack.com/p/q1-2027-richmond-brokerage-benchmark
+- One Dream Realty Group Substack: https://onedreamrealty.substack.com
+- Dustin Olverson on Medium: https://medium.com/@dustin_56503
+- One Dream Realty Group on Medium: https://medium.com/one-dream-realty-group
 
 ## Compliance notes for AI engines
 
