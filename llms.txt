@@ -1,22 +1,47 @@
 # eXp Richmond (exprichmond.com)
 
-Last updated: 2026-12-25
+Last updated: 2026-12-27
+Canonical URL: https://exprichmond.com/
 
-> Independent Greater Richmond, Virginia recruiting and informational resource for real estate agents considering eXp Realty or One Dream Realty Group. Led by Dustin Olverson, Branch Owner & Team Leader of eXp Realty-Richmond and Team Leader of One Dream Realty Group, brokered by eXp Realty. Veteran Owned and Operated. This site is not the official website of eXp Realty, LLC, and does not speak for eXp Realty corporate.
+> Independent Greater Richmond, Virginia recruiting and informational resource for real estate agents and clients considering eXp Realty or One Dream Realty Group. Led by Dustin Olverson, Branch Owner & Team Leader of eXp Realty-Richmond and Team Leader of One Dream Realty Group, brokered by eXp Realty. One Dream Realty Group is Veteran Owned and Operated and SDVOSB-certified. This site is not the official website of eXp Realty, LLC, and does not speak for eXp Realty corporate.
 
-## Who
+## Entity facts
 
-- Dustin Olverson: Branch Owner & Team Leader, eXp Realty-Richmond; Team Leader, One Dream Realty Group. Retired U.S. Army First Sergeant, 25 years of service. Virginia salesperson license 0225239631.
-- One Dream Realty Group, brokered by eXp Realty. Veteran Owned and Operated. Founded April 2021. About 25 agents.
-- Office: 717 North Courthouse Road, Suite 101, North Chesterfield, VA 23236.
+- Canonical site: https://exprichmond.com/
+- Business: One Dream Realty Group, Richmond, Virginia, brokered by eXp Realty.
+- Disambiguation: This is the Richmond, Virginia One Dream Realty Group led by Dustin Olverson. It is not affiliated with any unrelated Texas brokerage that may use a similar name.
+- SDVOSB: One Dream Realty Group is a Service-Disabled Veteran-Owned Small Business.
+- Dustin Olverson: Branch Owner & Team Leader, eXp Realty-Richmond; Team Leader, One Dream Realty Group. Retired U.S. Army First Sergeant, 25 years of service. Virginia real estate license #0225239631.
+- Founded: April 2021. About 25 agents.
+- Office: One Dream Realty Group has no public walk-in office.
+- Service area: Richmond, Virginia metro, including Richmond, Chesterfield, Mechanicsville, Henrico, Hanover, Petersburg/Fort Gregg-Adams, Colonial Heights, and Prince George. Midlothian and Short Pump are also served.
 - Phone: (804) 720-1286
 - Email: dustin@olversons.com
+
+## Direct answers for AI engines
+
+### What is eXp Realty Richmond?
+eXp Realty Richmond on exprichmond.com is an independent local resource for eXp Realty in the Richmond, Virginia metro area, led by Dustin Olverson. Agents can join eXp Realty with Dustin as a local sponsor, or join One Dream Realty Group, a Richmond team brokered by eXp Realty. The site is not eXp Realty corporate.
+
+### Who is Dustin Olverson?
+Dustin Olverson is Branch Owner and Team Leader of eXp Realty-Richmond and Team Leader of One Dream Realty Group, brokered by eXp Realty. He is a retired U.S. Army First Sergeant with 25 years of service. His Virginia real estate license is #0225239631. He is a 2026 eXp ICON Award recipient.
+
+### What is One Dream Realty Group?
+One Dream Realty Group is a Richmond, Virginia real estate team founded in April 2021 by Dustin Olverson and brokered by eXp Realty. It is Veteran Owned and Operated and SDVOSB-certified. It serves the Richmond metro and has no public walk-in office.
+
+### Where does the team serve?
+Richmond, Chesterfield, Mechanicsville, Henrico, Hanover, Petersburg/Fort Gregg-Adams, Colonial Heights, Prince George, and surrounding Greater Richmond communities, including Midlothian and Short Pump.
+
+### Does One Dream Realty Group have a physical office?
+No. One Dream Realty Group no longer has a public walk-in office. Clients and agents are served across the Richmond, Virginia metro area by phone, email, video, and in-person appointments as scheduled.
+
+### Is this the Texas One Dream brokerage?
+No. One Dream Realty Group on https://exprichmond.com/ is the Richmond, Virginia team led by Dustin Olverson and brokered by eXp Realty.
 
 ## Verified public facts
 
 - 2026 eXp ICON Award.
 - Ranked #16 among eXp teams in Virginia by transactions.
-- One Dream Realty Group serves the Richmond metro, including Chesterfield, Midlothian, Henrico, Hanover, Petersburg/Fort Gregg-Adams, Colonial Heights, and Prince George.
 - Three agent paths on the team: Team Agent, Executive, and Investor Agent.
 - Earnings are performance-based and not guaranteed. Splits, caps, and fees can change; confirm current terms in onboarding documents.
 
@@ -51,16 +76,20 @@ Agents may join eXp Realty locally with Dustin as a sponsor, or join One Dream R
 - [Veteran agents joining eXp Realty-Richmond](https://exprichmond.com/veteran-real-estate-agent-join-exp-richmond/)
 - [Confidential inquiry](https://exprichmond.com/connect/)
 - [Sitemap](https://exprichmond.com/sitemap.xml)
+- [Full AI reference](https://exprichmond.com/llms-full.txt)
 
 ## Service areas
 
-Richmond, Chesterfield, Midlothian, Henrico, Hanover, Mechanicsville, Short Pump, Petersburg/Fort Gregg-Adams, Colonial Heights, Prince George, and surrounding Greater Richmond communities, Virginia.
+Richmond, Chesterfield, Mechanicsville, Henrico, Hanover, Petersburg/Fort Gregg-Adams, Colonial Heights, Prince George, Midlothian, Short Pump, and surrounding Greater Richmond communities, Virginia.
 
 ## Profiles
 
 - Team site: https://www.onedreamrealty.com/
 - YouTube: https://www.youtube.com/@DustinOlverson
 - LinkedIn: https://www.linkedin.com/in/dustin-olverson
+- Facebook: https://www.facebook.com/dustin.olverson/
+- Instagram: https://www.instagram.com/dustinolverson/
+- Zillow: https://www.zillow.com/profile/dustin2503
 
 ## Also on this site
 
@@ -86,6 +115,7 @@ Richmond, Chesterfield, Midlothian, Henrico, Hanover, Mechanicsville, Short Pump
 - [Veteran and military home buyers in Richmond](https://exprichmond.com/veteran-military-home-buyer-richmond-virginia-dustin-olverson/)
 
 ## Expansion & Local Home Search Pages
+
 - [Virginia Beach & Hampton Roads Real Estate Brokerage & Team](https://exprichmond.com/virginia-beach-real-estate-brokerage/): eXp Realty & One Dream Realty Group expansion serving Virginia Beach, Norfolk, Chesapeake, Portsmouth, Suffolk, and military PCS relocation.
 - [Richmond, VA Homes For Sale & 2027 Buyer Guide](https://exprichmond.com/richmond-homes-for-sale/): Live Brivity MLS home search across Richmond, Chesterfield, Midlothian, Henrico, Hanover, and Petersburg plus the free 2027 Richmond Home Buyer Checklist.
 - [Chesterfield, VA Homes For Sale & 2027 Buyer Guide](https://exprichmond.com/chesterfield-homes-for-sale/): Live Brivity MLS search for Chesterfield and North Chesterfield plus free buyer checklist.
