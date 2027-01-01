@@ -14,67 +14,6 @@
 }</script>
 <!-- exprichmond:page-hero-photo -->-dustin
 <style>main section:has(img[alt='Dustin Olverson']){position:relative;background-image:linear-gradient(90deg,rgba(7,16,30,.94) 0%,rgba(7,16,30,.86) 55%,rgba(7,16,30,.70) 100%),url('/images/stock/agent-showing-modern-home.jpg') !important;background-size:cover !important;background-position:right center !important;background-repeat:no-repeat !important;}</style>
-<!-- exprichmond:playbook-promo-script -->
-<script>
-(function(){
-  var MARKER = 'exprichmond-playbook-promo';
-  function buildPromo() {
-    var s = document.createElement('section');
-    s.id = MARKER;
-    s.setAttribute('data-persistent', '1');
-    s.className = 'bg-obsidian text-ivory px-5 py-12 md:px-8 md:py-16';
-    s.innerHTML = [
-      '<div class="mx-auto max-w-5xl">',
-      '  <div style="border:1px solid rgba(201,164,102,0.35);border-radius:8px;background:linear-gradient(180deg,rgba(11,25,51,0.65),rgba(11,25,51,0.95));padding:24px;" class="md:p-10">',
-      '    <div class="grid gap-6 md:gap-10 md:grid-cols-[180px_1fr] items-center">',
-      '      <a href="/investor-agent-playbook/" style="display:block;justify-self:center;">',
-      '        <img src="/downloads/cover/agent-investor-playbook-cover.jpg" alt="The Agent Investor Playbook by Dustin Olverson" style="width:100%;max-width:180px;height:auto;display:block;box-shadow:0 12px 30px rgba(0,0,0,0.5),0 0 0 1px rgba(201,164,102,0.4);border-radius:3px;" loading="lazy"/>',
-      '      </a>',
-      '      <div>',
-      '        <p style="margin:0 0 8px 0;font:bold 10px/1 Arial,sans-serif;letter-spacing:2.5px;color:#C9A466;text-transform:uppercase;">Free resource for agents</p>',
-      '        <h2 class="font-serif" style="margin:0 0 10px 0;font-size:26px;line-height:1.2;color:#F7F1E3;">The Agent Investor Playbook</h2>',
-      '        <p style="margin:0 0 14px 0;font-size:14px;line-height:1.55;color:rgba(247,241,227,0.78);">15-page practical guide to finding off-market deals, underwriting in 15 minutes, and building a book of repeat investor clients. Free download.</p>',
-      '        <a href="/investor-agent-playbook/" style="display:inline-block;background:#C9A466;color:#0B1933;padding:10px 20px;font:bold 11px/1 Arial,sans-serif;letter-spacing:1.5px;text-decoration:none;text-transform:uppercase;border-radius:2px;">Get your free copy →</a>',
-      '        <p style="margin:12px 0 0 0;font-size:11px;color:rgba(247,241,227,0.5);">By Dustin Olverson &middot; 2026 eXp ICON Award recipient</p>',
-      '      </div>',
-      '    </div>',
-      '  </div>',
-      '</div>'
-    ].join('');
-    return s;
-  }
-  function insertPromo() {
-    if (document.getElementById(MARKER)) return;
-    var main = document.getElementById('main');
-    if (!main) return;
-    var sections = main.querySelectorAll(':scope > section');
-    if (sections.length === 0) {
-      main.appendChild(buildPromo());
-      return;
-    }
-    // Insert near the bottom: after the second-to-last section
-    var insertAfter = sections[sections.length - 1];
-    insertAfter.parentNode.insertBefore(buildPromo(), insertAfter);
-  }
-  function install() {
-    insertPromo();
-    var main = document.getElementById('main');
-    if (!main) return;
-    var obs = new MutationObserver(function(){
-      if (!document.getElementById(MARKER)) insertPromo();
-    });
-    obs.observe(main, { childList: true, subtree: false });
-  }
-  if (document.readyState === 'loading') {
-    document.addEventListener('DOMContentLoaded', install);
-  } else {
-    install();
-  }
-  setTimeout(install, 500);
-  setTimeout(install, 1500);
-  setTimeout(install, 3000);
-})();
-</script>
 <!-- exprichmond:home-hero-force -->
 <style>
 /* Home hero background — forced with high specificity to beat any cached CSS */
