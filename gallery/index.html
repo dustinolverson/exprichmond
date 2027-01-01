@@ -65,6 +65,19 @@
     var obs = new MutationObserver(run);
     obs.observe(document.documentElement, { childList: true, subtree: true });
   }
-  document.addEventListener("click", function () { setTimeout(run, 0); });
+  document.addEventListener("click", function (event) {
+    var link = event.target && event.target.closest ? event.target.closest("a") : null;
+    if (link) {
+      var href = link.getAttribute("href");
+      var inMenu = link.closest("header") || link.closest("#mobile-nav");
+      var path = location.pathname;
+      if (inMenu && href === "/" && path !== "/" && path !== "/index.html") {
+        event.preventDefault();
+        location.assign("/");
+        return;
+      }
+    }
+    setTimeout(run, 0);
+  }, true);
 })();
 </script></body></html>
