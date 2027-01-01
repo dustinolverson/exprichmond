@@ -124,12 +124,14 @@ section.signature{background:var(--obsidian-soft);padding:60px 0;border-top:1px 
 footer.site-footer{background:var(--obsidian);color:#fff;padding:36px 0 24px;border-top:1px solid rgba(201,164,102,0.15);font-size:12.5px;color:rgba(247,241,227,0.55);line-height:1.6;text-align:center}
 footer.site-footer a{color:var(--champagne);text-decoration:none}
 </style>
+<style id="exprichmond-lux-header-nav">.site-header-lux nav.lux-header-nav{display:none}@media(min-width:1100px){.site-header-lux .wrap,.site-header-lux .wrap-wide{flex-wrap:nowrap}.site-header-lux nav.lux-header-nav{display:flex;flex:1;justify-content:flex-end;min-width:0}.site-header-lux nav.lux-header-nav a{padding:8px 8px;font-size:10px;letter-spacing:1.2px}}</style>
 </head>
 <body>
 
 <header class="site-header-lux">
 <div class="wrap">
 <a href="/" class="brand-lux">exprichmond.com<small>Greater Richmond, Virginia</small></a>
+<nav class="lux-header-nav" aria-label="Primary"><a href="/">Home</a><a href="/find-your-path/">For Agents</a><a href="/calculator/">Calculator</a><a href="/guides/">Guides</a><a href="/buy-or-sell/">Buy or Sell</a><a href="/about-dustin/">About Dustin</a><a href="/videos/">Videos</a><a href="/gallery/">Gallery</a><a href="/investor-agent-playbook/">Playbook</a></nav>
 <button class="menu-btn-lux" type="button" aria-label="Open menu" aria-controls="menuDrawer" aria-expanded="false" onclick="var b=document.body;var o=b.classList.toggle('menu-open');this.setAttribute('aria-expanded',o);document.getElementById('menuDrawer').setAttribute('aria-hidden',!o);"><span class="icon"><span></span><span></span><span></span></span><span class="label-open">Menu</span><span class="label-close">Close</span></button>
 </div>
 </header>
@@ -137,7 +139,7 @@ footer.site-footer a{color:var(--champagne);text-decoration:none}
 <div class="menu-drawer-lux" id="menuDrawer" role="dialog" aria-label="Site menu" aria-hidden="true">
 <div class="drawer-inner">
 <nav class="drawer-primary" aria-label="Primary">
-<a href="/">Home</a>
+<a href="/">Home</a><a href="/investor-agent-playbook/">Playbook</a>
 <a href="/find-your-path/">For Agents</a>
 <a href="/calculator/">Calculator</a>
 <a href="/guides/">Guides</a>
